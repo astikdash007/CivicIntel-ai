@@ -1,0 +1,47 @@
+{
+    "engine": "CivicIntel Semantic Embedding Engine",
+    "engine_number": 1,
+    "status": "validated",
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "embedding_dimension": 1024,
+    "dtype": "float32",
+    "normalized_embeddings": true,
+    "implementation_validation": {
+        "model_loading": "passed",
+        "single_embedding": "passed",
+        "batch_embedding": "passed",
+        "cosine_similarity": "passed",
+        "input_validation": "passed",
+        "embedding_validation": "passed",
+        "model_caching": "passed",
+        "health_check": "passed"
+    },
+    "health_check": {
+        "status": "healthy",
+        "dimension": 1024,
+        "dtype": "float32",
+        "normalized": true,
+        "norm": 1.0
+    },
+    "evaluation": {
+        "semantic_benchmark": "completed",
+        "real_world_benchmark": "completed",
+        "threshold_sweep": "completed",
+        "error_analysis": "completed"
+    },
+    "threshold_calibration": {
+        "best_f1_threshold": 0.46,
+        "accuracy": 0.6912,
+        "precision": 0.5845697329376854,
+        "recall": 0.788,
+        "f1": 0.6712095400340715
+    },
+    "production_threshold": {
+        "status": "not_finalized",
+        "reason": "The benchmark identifies 0.46 as the best F1 threshold, but production threshold selection depends on the desired precision-recall tradeoff."
+    },
+    "conclusion": {
+        "engine_1_ready_for_next_stage": true,
+        "note": "Engine 1 implementation and evaluation pipeline have been validated. Threshold calibration has been completed, but the production threshold remains an explicit deployment decision."
+    }
+}
