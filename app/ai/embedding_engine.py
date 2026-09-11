@@ -9,6 +9,7 @@ from functools import lru_cache
 from typing import Any, Sequence
 
 import numpy as np
+# pyrefly: ignore [missing-import]
 from sentence_transformers import SentenceTransformer
 
 # Model configuration constants
@@ -99,6 +100,9 @@ def _validate_embedding_matrix(embeddings: np.ndarray, expected_count: int) -> n
     return matrix.astype(np.float32, copy=False)
 
 
+_EMBEDDING_CACHE: dict[str, np.ndarray] = {}
+
+
 def embed_text(text: str) -> np.ndarray:
     """
     Generate normalized float32 semantic vector for a single text input.
@@ -110,6 +114,9 @@ def embed_text(text: str) -> np.ndarray:
         np.ndarray: Normalized vector of shape (1024,).
     """
     _validate_text(text)
+    if text in _EMBEDDING_CACHE:
+        return _EMBEDDING_CACHE[text]
+
     model = get_embedding_model()
     raw_vector = model.encode(
         text,
@@ -117,7 +124,9 @@ def embed_text(text: str) -> np.ndarray:
         convert_to_numpy=True,
         show_progress_bar=False,
     )
-    return _validate_embedding(raw_vector)
+    validated = _validate_embedding(raw_vector)
+    _EMBEDDING_CACHE[text] = validated
+    return validated
 
 
 def embed_texts(texts: Sequence[str], batch_size: int = DEFAULT_BATCH_SIZE) -> np.ndarray:
@@ -137,15 +146,24 @@ def embed_texts(texts: Sequence[str], batch_size: int = DEFAULT_BATCH_SIZE) -> n
     if batch_size <= 0:
         raise ValueError("batch_size must be greater than zero.")
 
-    model = get_embedding_model()
-    raw_matrix = model.encode(
-        list(texts),
-        batch_size=batch_size,
-        normalize_embeddings=True,
-        convert_to_numpy=True,
-        show_progress_bar=False,
-    )
-    return _validate_embedding_matrix(raw_matrix, expected_count=len(texts))
+    missing_texts = [t for t in texts if t not in _EMBEDDING_CACHE]
+
+    if missing_texts:
+        model = get_embedding_model()
+        raw_matrix = model.encode(
+            missing_texts,
+            batch_size=batch_size,
+            normalize_embeddings=True,
+            convert_to_numpy=True,
+            show_progress_bar=False,
+        )
+        validated_matrix = _validate_embedding_matrix(raw_matrix, expected_count=len(missing_texts))
+        for text, vec in zip(missing_texts, validated_matrix):
+            _EMBEDDING_CACHE[text] = vec
+
+    result_matrix = np.vstack([_EMBEDDING_CACHE[t] for t in texts]).astype(np.float32, copy=False)
+    return result_matrix
+
 
 
 def cosine_similarity(embedding_a: np.ndarray, embedding_b: np.ndarray) -> float:

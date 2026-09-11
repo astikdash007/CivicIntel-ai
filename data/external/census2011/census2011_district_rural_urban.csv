@@ -1,0 +1,1281 @@
+State,District,Name,TRU,Population_2011
+1,1,Kupwara,Rural,765625
+1,1,Kupwara,Urban,104729
+1,2,Badgam,Rural,655833
+1,2,Badgam,Urban,97912
+1,3,Leh(Ladakh),Rural,87816
+1,3,Leh(Ladakh),Urban,45671
+1,4,Kargil,Rural,124464
+1,4,Kargil,Urban,16338
+1,5,Punch,Rural,438205
+1,5,Punch,Urban,38630
+1,6,Rajouri,Rural,590101
+1,6,Rajouri,Urban,52314
+1,7,Kathua,Rural,526722
+1,7,Kathua,Urban,89713
+1,8,Baramula,Rural,825539
+1,8,Baramula,Urban,182500
+1,9,Bandipore,Rural,326871
+1,9,Bandipore,Urban,65361
+1,10,Srinagar,Rural,17313
+1,10,Srinagar,Urban,1219516
+1,11,Ganderbal,Rural,250407
+1,11,Ganderbal,Urban,47039
+1,12,Pulwama,Rural,479978
+1,12,Pulwama,Urban,80462
+1,13,Shupiyan,Rural,249855
+1,13,Shupiyan,Urban,16360
+1,14,Anantnag,Rural,795805
+1,14,Anantnag,Urban,282887
+1,15,Kulgam,Rural,343870
+1,15,Kulgam,Urban,80613
+1,16,Doda,Rural,377247
+1,16,Doda,Urban,32689
+1,17,Ramban,Rural,271902
+1,17,Ramban,Urban,11811
+1,18,Kishtwar,Rural,215831
+1,18,Kishtwar,Urban,14865
+1,19,Udhampur,Rural,446777
+1,19,Udhampur,Urban,108208
+1,20,Reasi,Rural,287671
+1,20,Reasi,Urban,26996
+1,21,Jammu,Rural,764945
+1,21,Jammu,Urban,765013
+1,22,Samba,Rural,265283
+1,22,Samba,Urban,53615
+2,23,Chamba,Rural,482972
+2,23,Chamba,Urban,36108
+2,24,Kangra,Rural,1423794
+2,24,Kangra,Urban,86281
+2,25,Lahul & Spiti,Rural,31564
+2,25,Lahul & Spiti,Urban,0
+2,26,Kullu,Rural,396512
+2,26,Kullu,Urban,41391
+2,27,Mandi,Rural,937140
+2,27,Mandi,Urban,62637
+2,28,Hamirpur,Rural,423338
+2,28,Hamirpur,Urban,31430
+2,29,Una,Rural,476260
+2,29,Una,Urban,44913
+2,30,Bilaspur,Rural,356827
+2,30,Bilaspur,Urban,25129
+2,31,Solan,Rural,478173
+2,31,Solan,Urban,102147
+2,32,Sirmaur,Rural,472690
+2,32,Sirmaur,Urban,57165
+2,33,Shimla,Rural,612659
+2,33,Shimla,Urban,201351
+2,34,Kinnaur,Rural,84121
+2,34,Kinnaur,Urban,0
+3,35,Gurdaspur,Rural,1639004
+3,35,Gurdaspur,Urban,659319
+3,36,Kapurthala,Rural,532706
+3,36,Kapurthala,Urban,282462
+3,37,Jalandhar,Rural,1032419
+3,37,Jalandhar,Urban,1161171
+3,38,Hoshiarpur,Rural,1251656
+3,38,Hoshiarpur,Urban,334969
+3,39,Shahid Bhagat Singh Nagar,Rural,486894
+3,39,Shahid Bhagat Singh Nagar,Urban,125416
+3,40,Fatehgarh Sahib,Rural,414681
+3,40,Fatehgarh Sahib,Urban,185482
+3,41,Ludhiana,Rural,1429031
+3,41,Ludhiana,Urban,2069708
+3,42,Moga,Rural,768500
+3,42,Moga,Urban,227246
+3,43,Firozpur,Rural,1476518
+3,43,Firozpur,Urban,552556
+3,44,Muktsar,Rural,649705
+3,44,Muktsar,Urban,252191
+3,45,Faridkot,Rural,400457
+3,45,Faridkot,Urban,217051
+3,46,Bathinda,Rural,889308
+3,46,Bathinda,Urban,499217
+3,47,Mansa,Rural,606147
+3,47,Mansa,Urban,163604
+3,48,Patiala,Rural,1132406
+3,48,Patiala,Urban,763280
+3,49,Amritsar,Rural,1156045
+3,49,Amritsar,Urban,1334611
+3,50,Tarn Taran,Rural,977832
+3,50,Tarn Taran,Urban,141795
+3,51,Rupnagar,Rural,506820
+3,51,Rupnagar,Urban,177807
+3,52,Sahibzada Ajit Singh Nagar,Rural,450017
+3,52,Sahibzada Ajit Singh Nagar,Urban,544611
+3,53,Sangrur,Rural,1139204
+3,53,Sangrur,Urban,515965
+3,54,Barnala,Rural,404842
+3,54,Barnala,Urban,190685
+4,55,Chandigarh,Rural,28991
+4,55,Chandigarh,Urban,1026459
+5,56,Uttarkashi,Rural,305781
+5,56,Uttarkashi,Urban,24305
+5,57,Chamoli,Rural,332209
+5,57,Chamoli,Urban,59396
+5,58,Rudraprayag,Rural,232360
+5,58,Rudraprayag,Urban,9925
+5,59,Tehri Garhwal,Rural,548792
+5,59,Tehri Garhwal,Urban,70139
+5,60,Dehradun,Rural,754753
+5,60,Dehradun,Urban,941941
+5,61,Garhwal,Rural,574568
+5,61,Garhwal,Urban,112703
+5,62,Pithoragarh,Rural,413834
+5,62,Pithoragarh,Urban,69605
+5,63,Bageshwar,Rural,250819
+5,63,Bageshwar,Urban,9079
+5,64,Almora,Rural,560192
+5,64,Almora,Urban,62314
+5,65,Champawat,Rural,221305
+5,65,Champawat,Urban,38343
+5,66,Nainital,Rural,582871
+5,66,Nainital,Urban,371734
+5,67,Udham Singh Nagar,Rural,1062142
+5,67,Udham Singh Nagar,Urban,586760
+5,68,Hardwar,Rural,1197328
+5,68,Hardwar,Urban,693094
+6,69,Panchkula,Rural,248063
+6,69,Panchkula,Urban,313230
+6,70,Ambala,Rural,627576
+6,70,Ambala,Urban,500774
+6,71,Yamunanagar,Rural,741376
+6,71,Yamunanagar,Urban,472829
+6,72,Kurukshetra,Rural,685430
+6,72,Kurukshetra,Urban,279225
+6,73,Kaithal,Rural,838293
+6,73,Kaithal,Urban,236011
+6,74,Karnal,Rural,1050514
+6,74,Karnal,Urban,454810
+6,75,Panipat,Rural,650352
+6,75,Panipat,Urban,555085
+6,76,Sonipat,Rural,996637
+6,76,Sonipat,Urban,453364
+6,77,Jind,Rural,1028569
+6,77,Jind,Urban,305583
+6,78,Fatehabad,Rural,762423
+6,78,Fatehabad,Urban,179588
+6,79,Sirsa,Rural,975941
+6,79,Sirsa,Urban,319248
+6,80,Hisar,Rural,1190443
+6,80,Hisar,Urban,553488
+6,81,Bhiwani,Rural,1313123
+6,81,Bhiwani,Urban,321322
+6,82,Rohtak,Rural,615040
+6,82,Rohtak,Urban,446164
+6,83,Jhajjar,Rural,715066
+6,83,Jhajjar,Urban,243339
+6,84,Mahendragarh,Rural,789233
+6,84,Mahendragarh,Urban,132855
+6,85,Rewari,Rural,666902
+6,85,Rewari,Urban,233430
+6,86,Gurgaon,Rural,472179
+6,86,Gurgaon,Urban,1042253
+6,87,Mewat,Rural,965157
+6,87,Mewat,Urban,124106
+6,88,Faridabad,Rural,370878
+6,88,Faridabad,Urban,1438855
+6,89,Palwal,Rural,806164
+6,89,Palwal,Urban,236544
+7,90,North West,Rural,213950
+7,90,North West,Urban,3442589
+7,91,North,Rural,17746
+7,91,North,Urban,870232
+7,92,North East,Rural,21527
+7,92,North East,Urban,2220097
+7,93,East,Rural,3530
+7,93,East,Urban,1705816
+7,94,New Delhi,Rural,0
+7,94,New Delhi,Urban,142004
+7,95,Central,Rural,0
+7,95,Central,Urban,582320
+7,96,West,Rural,6420
+7,96,West,Urban,2536823
+7,97,South West,Rural,143676
+7,97,South West,Urban,2149282
+7,98,South,Rural,12193
+7,98,South,Urban,2719736
+8,99,Ganganagar,Rural,1433736
+8,99,Ganganagar,Urban,535432
+8,100,Hanumangarh,Rural,1424228
+8,100,Hanumangarh,Urban,350464
+8,101,Bikaner,Rural,1563553
+8,101,Bikaner,Urban,800384
+8,102,Churu,Rural,1463312
+8,102,Churu,Urban,576235
+8,103,Jhunjhunun,Rural,1647966
+8,103,Jhunjhunun,Urban,489079
+8,104,Alwar,Rural,3019728
+8,104,Alwar,Urban,654451
+8,105,Bharatpur,Rural,2053363
+8,105,Bharatpur,Urban,495099
+8,106,Dhaulpur,Rural,959066
+8,106,Dhaulpur,Urban,247450
+8,107,Karauli,Rural,1240143
+8,107,Karauli,Urban,218105
+8,108,Sawai Madhopur,Rural,1069084
+8,108,Sawai Madhopur,Urban,266467
+8,109,Dausa,Rural,1432616
+8,109,Dausa,Urban,201793
+8,110,Jaipur,Rural,3154331
+8,110,Jaipur,Urban,3471847
+8,111,Sikar,Rural,2043427
+8,111,Sikar,Urban,633906
+8,112,Nagaur,Rural,2670539
+8,112,Nagaur,Urban,637204
+8,113,Jodhpur,Rural,2422551
+8,113,Jodhpur,Urban,1264614
+8,114,Jaisalmer,Rural,580894
+8,114,Jaisalmer,Urban,89025
+8,115,Barmer,Rural,2421914
+8,115,Barmer,Urban,181837
+8,116,Jalor,Rural,1676975
+8,116,Jalor,Urban,151755
+8,117,Sirohi,Rural,827692
+8,117,Sirohi,Urban,208654
+8,118,Pali,Rural,1577567
+8,118,Pali,Urban,460006
+8,119,Ajmer,Rural,1547642
+8,119,Ajmer,Urban,1035410
+8,120,Tonk,Rural,1103603
+8,120,Tonk,Urban,317723
+8,121,Bundi,Rural,888205
+8,121,Bundi,Urban,222701
+8,122,Bhilwara,Rural,1895869
+8,122,Bhilwara,Urban,512654
+8,123,Rajsamand,Rural,972777
+8,123,Rajsamand,Urban,183820
+8,124,Dungarpur,Rural,1299809
+8,124,Dungarpur,Urban,88743
+8,125,Banswara,Rural,1669864
+8,125,Banswara,Urban,127621
+8,126,Chittaurgarh,Rural,1259074
+8,126,Chittaurgarh,Urban,285264
+8,127,Kota,Rural,774410
+8,127,Kota,Urban,1176604
+8,128,Baran,Rural,968541
+8,128,Baran,Urban,254214
+8,129,Jhalawar,Rural,1181838
+8,129,Jhalawar,Urban,229291
+8,130,Udaipur,Rural,2459994
+8,130,Udaipur,Urban,608426
+8,131,Pratapgarh,Rural,796041
+8,131,Pratapgarh,Urban,71807
+9,132,Saharanpur,Rural,2399856
+9,132,Saharanpur,Urban,1066526
+9,133,Muzaffarnagar,Rural,2952200
+9,133,Muzaffarnagar,Urban,1191312
+9,134,Bijnor,Rural,2757401
+9,134,Bijnor,Urban,925312
+9,135,Moradabad,Rural,3198383
+9,135,Moradabad,Urban,1573623
+9,136,Rampur,Rural,1747172
+9,136,Rampur,Urban,588647
+9,137,Jyotiba Phule Nagar,Rural,1381508
+9,137,Jyotiba Phule Nagar,Urban,458713
+9,138,Meerut,Rural,1684507
+9,138,Meerut,Urban,1759182
+9,139,Baghpat,Rural,1028023
+9,139,Baghpat,Urban,275025
+9,140,Ghaziabad,Rural,1519098
+9,140,Ghaziabad,Urban,3162547
+9,141,Gautam Buddha Nagar,Rural,673806
+9,141,Gautam Buddha Nagar,Urban,974309
+9,142,Bulandshahr,Rural,2631742
+9,142,Bulandshahr,Urban,867429
+9,143,Aligarh,Rural,2456698
+9,143,Aligarh,Urban,1217191
+9,144,Mahamaya Nagar,Rural,1232015
+9,144,Mahamaya Nagar,Urban,332693
+9,145,Mathura,Rural,1791191
+9,145,Mathura,Urban,755993
+9,146,Agra,Rural,2394602
+9,146,Agra,Urban,2024195
+9,147,Firozabad,Rural,1664987
+9,147,Firozabad,Urban,833169
+9,148,Mainpuri,Rural,1580087
+9,148,Mainpuri,Urban,288442
+9,149,Budaun,Rural,3037301
+9,149,Budaun,Urban,644595
+9,150,Bareilly,Rural,2879950
+9,150,Bareilly,Urban,1568409
+9,151,Pilibhit,Rural,1679592
+9,151,Pilibhit,Urban,351415
+9,152,Shahjahanpur,Rural,2412446
+9,152,Shahjahanpur,Urban,594092
+9,153,Kheri,Rural,3560208
+9,153,Kheri,Urban,461035
+9,154,Sitapur,Rural,3953208
+9,154,Sitapur,Urban,530784
+9,155,Hardoi,Rural,3551039
+9,155,Hardoi,Urban,541806
+9,156,Unnao,Rural,2576721
+9,156,Unnao,Urban,531646
+9,157,Lucknow,Rural,1550842
+9,157,Lucknow,Urban,3038996
+9,158,Rae Bareli,Rural,3097564
+9,158,Rae Bareli,Urban,307995
+9,159,Farrukhabad,Rural,1469019
+9,159,Farrukhabad,Urban,416185
+9,160,Kannauj,Rural,1375775
+9,160,Kannauj,Urban,280841
+9,161,Etawah,Rural,1215511
+9,161,Etawah,Urban,366299
+9,162,Auraiya,Rural,1145323
+9,162,Auraiya,Urban,234222
+9,163,Kanpur Dehat,Rural,1622761
+9,163,Kanpur Dehat,Urban,173423
+9,164,Kanpur Nagar,Rural,1565623
+9,164,Kanpur Nagar,Urban,3015645
+9,165,Jalaun,Rural,1271074
+9,165,Jalaun,Urban,418900
+9,166,Jhansi,Rural,1165119
+9,166,Jhansi,Urban,833484
+9,167,Lalitpur,Rural,1046214
+9,167,Lalitpur,Urban,175378
+9,168,Hamirpur,Rural,894437
+9,168,Hamirpur,Urban,209848
+9,169,Mahoba,Rural,690577
+9,169,Mahoba,Urban,185381
+9,170,Banda,Rural,1523655
+9,170,Banda,Urban,275755
+9,171,Chitrakoot,Rural,895398
+9,171,Chitrakoot,Urban,96332
+9,172,Fatehpur,Rural,2310740
+9,172,Fatehpur,Urban,321993
+9,173,Pratapgarh,Rural,3033899
+9,173,Pratapgarh,Urban,175242
+9,174,Kaushambi,Rural,1475140
+9,174,Kaushambi,Urban,124456
+9,175,Allahabad,Rural,4481518
+9,175,Allahabad,Urban,1472873
+9,176,Bara Banki,Rural,2929896
+9,176,Bara Banki,Urban,330803
+9,177,Faizabad,Rural,2130743
+9,177,Faizabad,Urban,340253
+9,178,Ambedkar Nagar,Rural,2117158
+9,178,Ambedkar Nagar,Urban,280730
+9,179,Sultanpur,Rural,3597201
+9,179,Sultanpur,Urban,199916
+9,180,Bahraich,Rural,3203687
+9,180,Bahraich,Urban,284044
+9,181,Shrawasti,Rural,1078712
+9,181,Shrawasti,Urban,38649
+9,182,Balrampur,Rural,1982274
+9,182,Balrampur,Urban,166391
+9,183,Gonda,Rural,3208890
+9,183,Gonda,Urban,225029
+9,184,Siddharthnagar,Rural,2398606
+9,184,Siddharthnagar,Urban,160691
+9,185,Basti,Rural,2326367
+9,185,Basti,Urban,138097
+9,186,Sant Kabir Nagar,Rural,1586652
+9,186,Sant Kabir Nagar,Urban,128531
+9,187,Mahrajganj,Rural,2549973
+9,187,Mahrajganj,Urban,134730
+9,188,Gorakhpur,Rural,3604766
+9,188,Gorakhpur,Urban,836129
+9,189,Kushinagar,Rural,3396437
+9,189,Kushinagar,Urban,168107
+9,190,Deoria,Rural,2784143
+9,190,Deoria,Urban,316803
+9,191,Azamgarh,Rural,4220512
+9,191,Azamgarh,Urban,393401
+9,192,Mau,Rural,1706760
+9,192,Mau,Urban,499208
+9,193,Ballia,Rural,2935665
+9,193,Ballia,Urban,304109
+9,194,Jaunpur,Rural,4147624
+9,194,Jaunpur,Urban,346580
+9,195,Ghazipur,Rural,3345908
+9,195,Ghazipur,Urban,274360
+9,196,Chandauli,Rural,1710203
+9,196,Chandauli,Urban,242553
+9,197,Varanasi,Rural,2079790
+9,197,Varanasi,Urban,1597051
+9,198,Sant Ravidas Nagar (Bhadohi),Rural,1348911
+9,198,Sant Ravidas Nagar (Bhadohi),Urban,229302
+9,199,Mirzapur,Rural,2149403
+9,199,Mirzapur,Urban,347567
+9,200,Sonbhadra,Rural,1548217
+9,200,Sonbhadra,Urban,314342
+9,201,Etah,Rural,1506338
+9,201,Etah,Urban,268142
+9,202,Kanshiram Nagar,Rural,1148512
+9,202,Kanshiram Nagar,Urban,288207
+10,203,Pashchim Champaran,Rural,3541877
+10,203,Pashchim Champaran,Urban,393165
+10,204,Purba Champaran,Rural,4698028
+10,204,Purba Champaran,Urban,401343
+10,205,Sheohar,Rural,628130
+10,205,Sheohar,Urban,28116
+10,206,Sitamarhi,Rural,3233076
+10,206,Sitamarhi,Urban,190498
+10,207,Madhubani,Rural,4325884
+10,207,Madhubani,Urban,161495
+10,208,Supaul,Rural,2123518
+10,208,Supaul,Urban,105558
+10,209,Araria,Rural,2642792
+10,209,Araria,Urban,168777
+10,210,Kishanganj,Rural,1529277
+10,210,Kishanganj,Urban,161123
+10,211,Purnia,Rural,2921614
+10,211,Purnia,Urban,343005
+10,212,Katihar,Rural,2797207
+10,212,Katihar,Urban,273822
+10,213,Madhepura,Rural,1913301
+10,213,Madhepura,Urban,88461
+10,214,Saharsa,Rural,1744121
+10,214,Saharsa,Urban,156540
+10,215,Darbhanga,Rural,3554057
+10,215,Darbhanga,Urban,383328
+10,216,Muzaffarpur,Rural,4327625
+10,216,Muzaffarpur,Urban,473437
+10,217,Gopalganj,Rural,2399207
+10,217,Gopalganj,Urban,162805
+10,218,Siwan,Rural,3147551
+10,218,Siwan,Urban,182913
+10,219,Saran,Rural,3598660
+10,219,Saran,Urban,353202
+10,220,Vaishali,Rural,3261942
+10,220,Vaishali,Urban,233079
+10,221,Samastipur,Rural,4113769
+10,221,Samastipur,Urban,147797
+10,222,Begusarai,Rural,2400718
+10,222,Begusarai,Urban,569823
+10,223,Khagaria,Rural,1579727
+10,223,Khagaria,Urban,87159
+10,224,Bhagalpur,Rural,2435234
+10,224,Bhagalpur,Urban,602532
+10,225,Banka,Rural,1963450
+10,225,Banka,Urban,71313
+10,226,Munger,Rural,987645
+10,226,Munger,Urban,380120
+10,227,Lakhisarai,Rural,857901
+10,227,Lakhisarai,Urban,143011
+10,228,Sheikhpura,Rural,527340
+10,228,Sheikhpura,Urban,109002
+10,229,Nalanda,Rural,2419759
+10,229,Nalanda,Urban,457894
+10,230,Patna,Rural,3323875
+10,230,Patna,Urban,2514590
+10,231,Bhojpur,Rural,2338546
+10,231,Bhojpur,Urban,389861
+10,232,Buxar,Rural,1541853
+10,232,Buxar,Urban,164499
+10,233,Kaimur (Bhabua),Rural,1560813
+10,233,Kaimur (Bhabua),Urban,65571
+10,234,Rohtas,Rural,2532153
+10,234,Rohtas,Urban,427765
+10,235,Aurangabad,Rural,2303219
+10,235,Aurangabad,Urban,236854
+10,236,Gaya,Rural,3809817
+10,236,Gaya,Urban,581601
+10,237,Nawada,Rural,2003567
+10,237,Nawada,Urban,215579
+10,238,Jamui,Rural,1615072
+10,238,Jamui,Urban,145333
+10,239,Jehanabad,Rural,990117
+10,239,Jehanabad,Urban,135196
+10,240,Arwal,Rural,648994
+10,240,Arwal,Urban,51849
+11,241,North  District,Rural,39065
+11,241,North  District,Urban,4644
+11,242,West District,Rural,131187
+11,242,West District,Urban,5248
+11,243,South District,Rural,125651
+11,243,South District,Urban,21199
+11,244,East District,Rural,161096
+11,244,East District,Urban,122487
+12,245,Tawang,Rural,38775
+12,245,Tawang,Urban,11202
+12,246,West Kameng,Rural,68015
+12,246,West Kameng,Urban,15932
+12,247,East Kameng,Rural,60340
+12,247,East Kameng,Urban,18350
+12,248,Papum Pare,Rural,79610
+12,248,Papum Pare,Urban,96963
+12,249,Upper Subansiri,Rural,70043
+12,249,Upper Subansiri,Urban,13405
+12,250,West Siang,Rural,87306
+12,250,West Siang,Urban,24968
+12,251,East Siang,Rural,71579
+12,251,East Siang,Urban,27635
+12,252,Upper Siang,Rural,28780
+12,252,Upper Siang,Urban,6540
+12,253,Changlang,Rural,128998
+12,253,Changlang,Urban,19228
+12,254,Tirap,Rural,91165
+12,254,Tirap,Urban,20810
+12,255,Lower Subansiri,Rural,70224
+12,255,Lower Subansiri,Urban,12806
+12,256,Kurung Kumey,Rural,89731
+12,256,Kurung Kumey,Urban,2345
+12,257,Dibang Valley,Rural,5620
+12,257,Dibang Valley,Urban,2384
+12,258,Lower Dibang Valley,Rural,42691
+12,258,Lower Dibang Valley,Urban,11389
+12,259,Lohit,Rural,113296
+12,259,Lohit,Urban,32430
+12,260,Anjaw,Rural,20185
+12,260,Anjaw,Urban,982
+13,261,Mon,Rural,215816
+13,261,Mon,Urban,34444
+13,262,Mokokchung,Rural,138897
+13,262,Mokokchung,Urban,55725
+13,263,Zunheboto,Rural,113160
+13,263,Zunheboto,Urban,27597
+13,264,Wokha,Rural,131339
+13,264,Wokha,Urban,35004
+13,265,Dimapur,Rural,180942
+13,265,Dimapur,Urban,197869
+13,266,Phek,Rural,138843
+13,266,Phek,Urban,24575
+13,267,Tuensang,Rural,159822
+13,267,Tuensang,Urban,36774
+13,268,Longleng,Rural,42871
+13,268,Longleng,Urban,7613
+13,269,Kiphire,Rural,57517
+13,269,Kiphire,Urban,16487
+13,270,Kohima,Rural,146900
+13,270,Kohima,Urban,121088
+13,271,Peren,Rural,81429
+13,271,Peren,Urban,13790
+14,272,Senapati,Rural,471672
+14,272,Senapati,Urban,7476
+14,273,Tamenglong,Rural,121288
+14,273,Tamenglong,Urban,19363
+14,274,Churachandpur,Rural,255786
+14,274,Churachandpur,Urban,18357
+14,275,Bishnupur,Rural,149894
+14,275,Bishnupur,Urban,87505
+14,276,Thoubal,Rural,270835
+14,276,Thoubal,Urban,151333
+14,277,Imphal West,Rural,195113
+14,277,Imphal West,Urban,322879
+14,278,Imphal East,Rural,272906
+14,278,Imphal East,Urban,183207
+14,279,Ukhrul,Rural,156811
+14,279,Ukhrul,Urban,27187
+14,280,Chandel,Rural,127335
+14,280,Chandel,Urban,16847
+15,281,Mamit,Rural,71465
+15,281,Mamit,Urban,14899
+15,282,Kolasib,Rural,37077
+15,282,Kolasib,Urban,46878
+15,283,Aizawl,Rural,85555
+15,283,Aizawl,Urban,314754
+15,284,Champhai,Rural,77216
+15,284,Champhai,Urban,48529
+15,285,Serchhip,Rural,32918
+15,285,Serchhip,Urban,32019
+15,286,Lunglei,Rural,92676
+15,286,Lunglei,Urban,68752
+15,287,Lawngtlai,Rural,97064
+15,287,Lawngtlai,Urban,20830
+15,288,Saiha,Rural,31464
+15,288,Saiha,Urban,25110
+16,289,West Tripura,Rural,1048101
+16,289,West Tripura,Urban,677638
+16,290,South Tripura,Rural,752970
+16,290,South Tripura,Urban,123031
+16,291,Dhalai,Rural,337731
+16,291,Dhalai,Urban,40499
+16,292,North Tripura,Rural,573662
+16,292,North Tripura,Urban,120285
+17,293,West Garo Hills,Rural,568433
+17,293,West Garo Hills,Urban,74858
+17,294,East Garo Hills,Rural,273725
+17,294,East Garo Hills,Urban,44192
+17,295,South Garo Hills,Rural,129203
+17,295,South Garo Hills,Urban,13131
+17,296,West Khasi Hills,Rural,340356
+17,296,West Khasi Hills,Urban,43105
+17,297,Ribhoi,Rural,233587
+17,297,Ribhoi,Urban,25253
+17,298,East Khasi Hills,Rural,459441
+17,298,East Khasi Hills,Urban,366481
+17,299,Jaintia Hills,Rural,366694
+17,299,Jaintia Hills,Urban,28430
+18,300,Kokrajhar,Rural,832201
+18,300,Kokrajhar,Urban,54941
+18,301,Dhubri,Rural,1745557
+18,301,Dhubri,Urban,203701
+18,302,Goalpara,Rural,870121
+18,302,Goalpara,Urban,138062
+18,303,Barpeta,Rural,1546269
+18,303,Barpeta,Urban,147353
+18,304,Morigaon,Rural,884125
+18,304,Morigaon,Urban,73298
+18,305,Nagaon,Rural,2454234
+18,305,Nagaon,Urban,369534
+18,306,Sonitpur,Rural,1750265
+18,306,Sonitpur,Urban,173845
+18,307,Lakhimpur,Rural,950804
+18,307,Lakhimpur,Urban,91333
+18,308,Dhemaji,Rural,637848
+18,308,Dhemaji,Urban,48285
+18,309,Tinsukia,Rural,1063186
+18,309,Tinsukia,Urban,264743
+18,310,Dibrugarh,Rural,1082605
+18,310,Dibrugarh,Urban,243730
+18,311,Sivasagar,Rural,1040954
+18,311,Sivasagar,Urban,110096
+18,312,Jorhat,Rural,871722
+18,312,Jorhat,Urban,220534
+18,313,Golaghat,Rural,969152
+18,313,Golaghat,Urban,97736
+18,314,Karbi Anglong,Rural,843347
+18,314,Karbi Anglong,Urban,112966
+18,315,Dima Hasao,Rural,151613
+18,315,Dima Hasao,Urban,62489
+18,316,Cachar,Rural,1421153
+18,316,Cachar,Urban,315464
+18,317,Karimganj,Rural,1118986
+18,317,Karimganj,Urban,109700
+18,318,Hailakandi,Rural,611156
+18,318,Hailakandi,Urban,48140
+18,319,Bongaigaon,Rural,628994
+18,319,Bongaigaon,Urban,109810
+18,320,Chirang,Rural,446825
+18,320,Chirang,Urban,35337
+18,321,Kamrup,Rural,1375148
+18,321,Kamrup,Urban,142394
+18,322,Kamrup Metropolitan,Rural,216927
+18,322,Kamrup Metropolitan,Urban,1037011
+18,323,Nalbari,Rural,688909
+18,323,Nalbari,Urban,82730
+18,324,Baksa,Rural,937833
+18,324,Baksa,Urban,12242
+18,325,Darrang,Rural,873006
+18,325,Darrang,Urban,55494
+18,326,Udalguri,Rural,794094
+18,326,Udalguri,Urban,37574
+19,327,Darjiling,Rural,1118860
+19,327,Darjiling,Urban,727963
+19,328,Jalpaiguri,Rural,2812495
+19,328,Jalpaiguri,Urban,1060351
+19,329,Koch Bihar,Rural,2529652
+19,329,Koch Bihar,Urban,289434
+19,330,Uttar Dinajpur,Rural,2644906
+19,330,Uttar Dinajpur,Urban,362228
+19,331,Dakshin Dinajpur,Rural,1439981
+19,331,Dakshin Dinajpur,Urban,236295
+19,332,Maldah,Rural,3447185
+19,332,Maldah,Urban,541660
+19,333,Murshidabad,Rural,5703115
+19,333,Murshidabad,Urban,1400692
+19,334,Birbhum,Rural,3052956
+19,334,Birbhum,Urban,449448
+19,335,Barddhaman,Rural,4639264
+19,335,Barddhaman,Urban,3078299
+19,336,Nadia,Rural,3728727
+19,336,Nadia,Urban,1438873
+19,337,North Twenty Four Parganas,Rural,4277619
+19,337,North Twenty Four Parganas,Urban,5732162
+19,338,Hugli,Rural,3390646
+19,338,Hugli,Urban,2128499
+19,339,Bankura,Rural,3296901
+19,339,Bankura,Urban,299773
+19,340,Puruliya,Rural,2556801
+19,340,Puruliya,Urban,373314
+19,341,Haora,Rural,1775885
+19,341,Haora,Urban,3074144
+19,342,Kolkata,Rural,0
+19,342,Kolkata,Urban,4496694
+19,343,South Twenty Four Parganas,Rural,6074188
+19,343,South Twenty Four Parganas,Urban,2087773
+19,344,Paschim Medinipur,Rural,5190771
+19,344,Paschim Medinipur,Urban,722686
+19,345,Purba Medinipur,Rural,4503161
+19,345,Purba Medinipur,Urban,592714
+20,346,Garhwa,Rural,1253114
+20,346,Garhwa,Urban,69670
+20,347,Chatra,Rural,979932
+20,347,Chatra,Urban,62954
+20,348,Kodarma,Rural,575013
+20,348,Kodarma,Urban,141246
+20,349,Giridih,Rural,2237450
+20,349,Giridih,Urban,208024
+20,350,Deoghar,Rural,1233712
+20,350,Deoghar,Urban,258361
+20,351,Godda,Rural,1249132
+20,351,Godda,Urban,64419
+20,352,Sahibganj,Rural,990901
+20,352,Sahibganj,Urban,159666
+20,353,Pakur,Rural,832910
+20,353,Pakur,Urban,67512
+20,354,Dhanbad,Rural,1124093
+20,354,Dhanbad,Urban,1560394
+20,355,Bokaro,Rural,1078686
+20,355,Bokaro,Urban,983644
+20,356,Lohardaga,Rural,404379
+20,356,Lohardaga,Urban,57411
+20,357,Purbi Singhbhum,Rural,1019328
+20,357,Purbi Singhbhum,Urban,1274591
+20,358,Palamu,Rural,1713866
+20,358,Palamu,Urban,226003
+20,359,Latehar,Rural,675120
+20,359,Latehar,Urban,51858
+20,360,Hazaribagh,Rural,1459188
+20,360,Hazaribagh,Urban,275307
+20,361,Ramgarh,Rural,530488
+20,361,Ramgarh,Urban,418955
+20,362,Dumka,Rural,1231264
+20,362,Dumka,Urban,90178
+20,363,Jamtara,Rural,715296
+20,363,Jamtara,Urban,75746
+20,364,Ranchi,Rural,1656918
+20,364,Ranchi,Urban,1257335
+20,365,Khunti,Rural,486903
+20,365,Khunti,Urban,44982
+20,366,Gumla,Rural,960132
+20,366,Gumla,Urban,65081
+20,367,Simdega,Rural,556634
+20,367,Simdega,Urban,42944
+20,368,Pashchimi Singhbhum,Rural,1284304
+20,368,Pashchimi Singhbhum,Urban,218034
+20,369,Saraikela-Kharsawan,Rural,806310
+20,369,Saraikela-Kharsawan,Urban,258746
+21,370,Bargarh,Rural,1331145
+21,370,Bargarh,Urban,150110
+21,371,Jharsuguda,Rural,348340
+21,371,Jharsuguda,Urban,231165
+21,372,Sambalpur,Rural,733006
+21,372,Sambalpur,Urban,308093
+21,373,Debagarh,Rural,290130
+21,373,Debagarh,Urban,22390
+21,374,Sundargarh,Rural,1355340
+21,374,Sundargarh,Urban,738097
+21,375,Kendujhar,Rural,1548674
+21,375,Kendujhar,Urban,253059
+21,376,Mayurbhanj,Rural,2326842
+21,376,Mayurbhanj,Urban,192896
+21,377,Baleshwar,Rural,2067236
+21,377,Baleshwar,Urban,253293
+21,378,Bhadrak,Rural,1320499
+21,378,Bhadrak,Urban,185838
+21,379,Kendrapara,Rural,1356827
+21,379,Kendrapara,Urban,83534
+21,380,Jagatsinghapur,Rural,1020991
+21,380,Jagatsinghapur,Urban,115980
+21,381,Cuttack,Rural,1888423
+21,381,Cuttack,Urban,736047
+21,382,Jajapur,Rural,1692095
+21,382,Jajapur,Urban,135097
+21,383,Dhenkanal,Rural,1075305
+21,383,Dhenkanal,Urban,117506
+21,384,Anugul,Rural,1067275
+21,384,Anugul,Urban,206546
+21,385,Nayagarh,Rural,883051
+21,385,Nayagarh,Urban,79738
+21,386,Khordha,Rural,1167357
+21,386,Khordha,Urban,1084316
+21,387,Puri,Rural,1433800
+21,387,Puri,Urban,264930
+21,388,Ganjam,Rural,2761030
+21,388,Ganjam,Urban,768001
+21,389,Gajapati,Rural,507151
+21,389,Gajapati,Urban,70666
+21,390,Kandhamal,Rural,660831
+21,390,Kandhamal,Urban,72279
+21,391,Baudh,Rural,420738
+21,391,Baudh,Urban,20424
+21,392,Subarnapur,Rural,560242
+21,392,Subarnapur,Urban,49941
+21,393,Balangir,Rural,1451616
+21,393,Balangir,Urban,197381
+21,394,Nuapada,Rural,576328
+21,394,Nuapada,Urban,34054
+21,395,Kalahandi,Rural,1454882
+21,395,Kalahandi,Urban,121987
+21,396,Rayagada,Rural,820945
+21,396,Rayagada,Urban,146966
+21,397,Nabarangapur,Rural,1133321
+21,397,Nabarangapur,Urban,87625
+21,398,Koraput,Rural,1153478
+21,398,Koraput,Urban,226169
+21,399,Malkangiri,Rural,563664
+21,399,Malkangiri,Urban,49528
+22,400,Koriya,Rural,453618
+22,400,Koriya,Urban,205299
+22,401,Surguja,Rural,2116965
+22,401,Surguja,Urban,242921
+22,402,Jashpur,Rural,775677
+22,402,Jashpur,Urban,75992
+22,403,Raigarh,Rural,1247682
+22,403,Raigarh,Urban,246302
+22,404,Korba,Rural,760350
+22,404,Korba,Urban,446290
+22,405,Janjgir - Champa,Rural,1394646
+22,405,Janjgir - Champa,Urban,225061
+22,406,Bilaspur,Rural,1983759
+22,406,Bilaspur,Urban,679870
+22,407,Kabeerdham,Rural,735131
+22,407,Kabeerdham,Urban,87395
+22,408,Rajnandgaon,Rural,1264621
+22,408,Rajnandgaon,Urban,272512
+22,409,Durg,Rural,2059107
+22,409,Durg,Urban,1284765
+22,410,Raipur,Rural,2580583
+22,410,Raipur,Urban,1483289
+22,411,Mahasamund,Rural,912602
+22,411,Mahasamund,Urban,120152
+22,412,Dhamtari,Rural,650586
+22,412,Dhamtari,Urban,149195
+22,413,Uttar Bastar Kanker,Rural,672180
+22,413,Uttar Bastar Kanker,Urban,76761
+22,414,Bastar,Rural,1219705
+22,414,Bastar,Urban,193494
+22,415,Narayanpur,Rural,117714
+22,415,Narayanpur,Urban,22106
+22,416,Dakshin Bastar Dantewada,Rural,437405
+22,416,Dakshin Bastar Dantewada,Urban,96233
+22,417,Bijapur,Rural,225630
+22,417,Bijapur,Urban,29600
+23,418,Sheopur,Rural,580509
+23,418,Sheopur,Urban,107352
+23,419,Morena,Rural,1495508
+23,419,Morena,Urban,470462
+23,420,Bhind,Rural,1270083
+23,420,Bhind,Urban,432922
+23,421,Gwalior,Rural,758244
+23,421,Gwalior,Urban,1273792
+23,422,Datia,Rural,604772
+23,422,Datia,Urban,181982
+23,423,Shivpuri,Rural,1430627
+23,423,Shivpuri,Urban,295423
+23,424,Tikamgarh,Rural,1195293
+23,424,Tikamgarh,Urban,249873
+23,425,Chhatarpur,Rural,1363359
+23,425,Chhatarpur,Urban,399016
+23,426,Panna,Rural,891185
+23,426,Panna,Urban,125335
+23,427,Sagar,Rural,1669662
+23,427,Sagar,Urban,708796
+23,428,Damoh,Rural,1013668
+23,428,Damoh,Urban,250551
+23,429,Satna,Rural,1754517
+23,429,Satna,Urban,474418
+23,430,Rewa,Rural,1969321
+23,430,Rewa,Urban,395785
+23,431,Umaria,Rural,534214
+23,431,Umaria,Urban,110544
+23,432,Neemuch,Rural,580837
+23,432,Neemuch,Urban,245230
+23,433,Mandsaur,Rural,1062807
+23,433,Mandsaur,Urban,277604
+23,434,Ratlam,Rural,1020038
+23,434,Ratlam,Urban,435031
+23,435,Ujjain,Rural,1207651
+23,435,Ujjain,Urban,779213
+23,436,Shajapur,Rural,1219133
+23,436,Shajapur,Urban,293548
+23,437,Dewas,Rural,1111956
+23,437,Dewas,Urban,451759
+23,438,Dhar,Rural,1772572
+23,438,Dhar,Urban,413221
+23,439,Indore,Rural,848988
+23,439,Indore,Urban,2427709
+23,440,Khargone (West Nimar),Rural,1574190
+23,440,Khargone (West Nimar),Urban,298856
+23,441,Barwani,Rural,1181812
+23,441,Barwani,Urban,204069
+23,442,Rajgarh,Rural,1269357
+23,442,Rajgarh,Urban,276457
+23,443,Vidisha,Rural,1119257
+23,443,Vidisha,Urban,339618
+23,444,Bhopal,Rural,454010
+23,444,Bhopal,Urban,1917051
+23,445,Sehore,Rural,1062870
+23,445,Sehore,Urban,248462
+23,446,Raisen,Rural,1028172
+23,446,Raisen,Urban,303425
+23,447,Betul,Rural,1266211
+23,447,Betul,Urban,309151
+23,448,Harda,Rural,451101
+23,448,Harda,Urban,119364
+23,449,Hoshangabad,Rural,851364
+23,449,Hoshangabad,Urban,389986
+23,450,Katni,Rural,1028499
+23,450,Katni,Urban,263543
+23,451,Jabalpur,Rural,1023255
+23,451,Jabalpur,Urban,1440034
+23,452,Narsimhapur,Rural,888314
+23,452,Narsimhapur,Urban,203540
+23,453,Dindori,Rural,672206
+23,453,Dindori,Urban,32318
+23,454,Mandla,Rural,924716
+23,454,Mandla,Urban,130189
+23,455,Chhindwara,Rural,1585739
+23,455,Chhindwara,Urban,505183
+23,456,Seoni,Rural,1215241
+23,456,Seoni,Urban,163890
+23,457,Balaghat,Rural,1456882
+23,457,Balaghat,Urban,244816
+23,458,Guna,Rural,928844
+23,458,Guna,Urban,312675
+23,459,Ashoknagar,Rural,691387
+23,459,Ashoknagar,Urban,153684
+23,460,Shahdol,Rural,846463
+23,460,Shahdol,Urban,219600
+23,461,Anuppur,Rural,543996
+23,461,Anuppur,Urban,205241
+23,462,Sidhi,Rural,1033912
+23,462,Sidhi,Urban,93121
+23,463,Singrauli,Rural,951487
+23,463,Singrauli,Urban,226786
+23,464,Jhabua,Rural,933065
+23,464,Jhabua,Urban,91983
+23,465,Alirajpur,Rural,671925
+23,465,Alirajpur,Urban,57074
+23,466,Khandwa (East Nimar),Rural,1050625
+23,466,Khandwa (East Nimar),Urban,259436
+23,467,Burhanpur,Rural,497560
+23,467,Burhanpur,Urban,260287
+24,468,Kachchh,Rural,1363836
+24,468,Kachchh,Urban,728535
+24,469,Banas Kantha,Rural,2705591
+24,469,Banas Kantha,Urban,414915
+24,470,Patan,Rural,1062653
+24,470,Patan,Urban,281081
+24,471,Mahesana,Rural,1520734
+24,471,Mahesana,Urban,514330
+24,472,Sabar Kantha,Rural,2064869
+24,472,Sabar Kantha,Urban,363720
+24,473,Gandhinagar,Rural,791126
+24,473,Gandhinagar,Urban,600627
+24,474,Ahmadabad,Rural,1151178
+24,474,Ahmadabad,Urban,6063047
+24,475,Surendranagar,Rural,1259352
+24,475,Surendranagar,Urban,496916
+24,476,Rajkot,Rural,1590508
+24,476,Rajkot,Urban,2214050
+24,477,Jamnagar,Rural,1189054
+24,477,Jamnagar,Urban,971065
+24,478,Porbandar,Rural,299775
+24,478,Porbandar,Urban,285674
+24,479,Junagadh,Rural,1836670
+24,479,Junagadh,Urban,906412
+24,480,Amreli,Rural,1127555
+24,480,Amreli,Urban,386635
+24,481,Bhavnagar,Rural,1697964
+24,481,Bhavnagar,Urban,1182401
+24,482,Anand,Rural,1457758
+24,482,Anand,Urban,634987
+24,483,Kheda,Rural,1776276
+24,483,Kheda,Urban,523609
+24,484,Panch Mahals,Rural,2055949
+24,484,Panch Mahals,Urban,334827
+24,485,Dohad,Rural,1935461
+24,485,Dohad,Urban,191625
+24,486,Vadodara,Rural,2099855
+24,486,Vadodara,Urban,2065771
+24,487,Narmada,Rural,528425
+24,487,Narmada,Urban,61872
+24,488,Bharuch,Rural,1026060
+24,488,Bharuch,Urban,524959
+24,489,The Dangs,Rural,203604
+24,489,The Dangs,Urban,24687
+24,490,Navsari,Rural,920535
+24,490,Navsari,Urban,409137
+24,491,Valsad,Rural,1070177
+24,491,Valsad,Urban,635501
+24,492,Surat,Rural,1232109
+24,492,Surat,Urban,4849213
+24,493,Tapi,Rural,727535
+24,493,Tapi,Urban,79487
+25,494,Diu,Rural,28083
+25,494,Diu,Urban,23991
+25,495,Daman,Rural,32313
+25,495,Daman,Urban,158860
+26,496,Dadra & Nagar Haveli,Rural,183114
+26,496,Dadra & Nagar Haveli,Urban,160595
+27,497,Nandurbar,Rural,1372821
+27,497,Nandurbar,Urban,275474
+27,498,Dhule,Rural,1479826
+27,498,Dhule,Urban,571036
+27,499,Jalgaon,Rural,2887206
+27,499,Jalgaon,Urban,1342711
+27,500,Buldana,Rural,2037398
+27,500,Buldana,Urban,548860
+27,501,Akola,Rural,1094165
+27,501,Akola,Urban,719741
+27,502,Washim,Rural,985747
+27,502,Washim,Urban,211413
+27,503,Amravati,Rural,1851158
+27,503,Amravati,Urban,1037287
+27,504,Wardha,Rural,877474
+27,504,Wardha,Urban,423300
+27,505,Nagpur,Rural,1474811
+27,505,Nagpur,Urban,3178759
+27,506,Bhandara,Rural,966503
+27,506,Bhandara,Urban,233831
+27,507,Gondiya,Rural,1096577
+27,507,Gondiya,Urban,225930
+27,508,Gadchiroli,Rural,954909
+27,508,Gadchiroli,Urban,118033
+27,509,Chandrapur,Rural,1428929
+27,509,Chandrapur,Urban,775378
+27,510,Yavatmal,Rural,2174195
+27,510,Yavatmal,Urban,598153
+27,511,Nanded,Rural,2447394
+27,511,Nanded,Urban,913898
+27,512,Hingoli,Rural,998612
+27,512,Hingoli,Urban,178733
+27,513,Parbhani,Rural,1266280
+27,513,Parbhani,Urban,569806
+27,514,Jalna,Rural,1581617
+27,514,Jalna,Urban,377429
+27,515,Aurangabad,Rural,2081112
+27,515,Aurangabad,Urban,1620170
+27,516,Nashik,Rural,3509814
+27,516,Nashik,Urban,2597373
+27,517,Thane,Rural,2545470
+27,517,Thane,Urban,8514678
+27,518,Mumbai Suburban,Rural,0
+27,518,Mumbai Suburban,Urban,9356962
+27,519,Mumbai,Rural,0
+27,519,Mumbai,Urban,3085411
+27,520,Raigarh,Rural,1664005
+27,520,Raigarh,Urban,970195
+27,521,Pune,Rural,3678226
+27,521,Pune,Urban,5751182
+27,522,Ahmadnagar,Rural,3630542
+27,522,Ahmadnagar,Urban,912617
+27,523,Bid,Rural,2070751
+27,523,Bid,Urban,514298
+27,524,Latur,Rural,1829216
+27,524,Latur,Urban,624980
+27,525,Osmanabad,Rural,1376519
+27,525,Osmanabad,Urban,281057
+27,526,Solapur,Rural,2918665
+27,526,Solapur,Urban,1399091
+27,527,Satara,Rural,2433363
+27,527,Satara,Urban,570378
+27,528,Ratnagiri,Rural,1351346
+27,528,Ratnagiri,Urban,263723
+27,529,Sindhudurg,Rural,742645
+27,529,Sindhudurg,Urban,107006
+27,530,Kolhapur,Rural,2645992
+27,530,Kolhapur,Urban,1230009
+27,531,Sangli,Rural,2102786
+27,531,Sangli,Urban,719357
+28,532,Adilabad,Rural,1980980
+28,532,Adilabad,Urban,760259
+28,533,Nizamabad,Rural,1962963
+28,533,Nizamabad,Urban,588372
+28,534,Karimnagar,Rural,2825044
+28,534,Karimnagar,Urban,951225
+28,535,Medak,Rural,2305417
+28,535,Medak,Urban,727871
+28,536,Hyderabad,Rural,0
+28,536,Hyderabad,Urban,3943323
+28,537,Rangareddy,Rural,1577569
+28,537,Rangareddy,Urban,3719172
+28,538,Mahbubnagar,Rural,3445336
+28,538,Mahbubnagar,Urban,607692
+28,539,Nalgonda,Rural,2826302
+28,539,Nalgonda,Urban,662507
+28,540,Warangal,Rural,2520243
+28,540,Warangal,Urban,992333
+28,541,Khammam,Rural,2141459
+28,541,Khammam,Urban,655911
+28,542,Srikakulam,Rural,2266411
+28,542,Srikakulam,Urban,436703
+28,543,Vizianagaram,Rural,1853563
+28,543,Vizianagaram,Urban,490911
+28,544,Visakhapatnam,Rural,2254667
+28,544,Visakhapatnam,Urban,2035922
+28,545,East Godavari,Rural,3840324
+28,545,East Godavari,Urban,1313972
+28,546,West Godavari,Rural,3128189
+28,546,West Godavari,Urban,808777
+28,547,Krishna,Rural,2673738
+28,547,Krishna,Urban,1843660
+28,548,Guntur,Rural,3235075
+28,548,Guntur,Urban,1652738
+28,549,Prakasam,Rural,2732866
+28,549,Prakasam,Urban,664582
+28,550,Sri Potti Sriramulu Nellore,Rural,2105927
+28,550,Sri Potti Sriramulu Nellore,Urban,857630
+28,551,Y.S.R.,Rural,1903337
+28,551,Y.S.R.,Urban,979132
+28,552,Kurnool,Rural,2904177
+28,552,Kurnool,Urban,1149286
+28,553,Anantapur,Rural,2935437
+28,553,Anantapur,Urban,1145711
+28,554,Chittoor,Rural,2942678
+28,554,Chittoor,Urban,1231386
+29,555,Belgaum,Rural,3568466
+29,555,Belgaum,Urban,1211195
+29,556,Bagalkot,Rural,1291906
+29,556,Bagalkot,Urban,597846
+29,557,Bijapur,Rural,1675353
+29,557,Bijapur,Urban,501978
+29,558,Bidar,Rural,1277348
+29,558,Bidar,Urban,425952
+29,559,Raichur,Rural,1438464
+29,559,Raichur,Urban,490348
+29,560,Koppal,Rural,1156216
+29,560,Koppal,Urban,233704
+29,561,Gadag,Rural,685261
+29,561,Gadag,Urban,379309
+29,562,Dharwad,Rural,797484
+29,562,Dharwad,Urban,1049539
+29,563,Uttara Kannada,Rural,1018188
+29,563,Uttara Kannada,Urban,418981
+29,564,Haveri,Rural,1242167
+29,564,Haveri,Urban,355501
+29,565,Bellary,Rural,1532356
+29,565,Bellary,Urban,920239
+29,566,Chitradurga,Rural,1329923
+29,566,Chitradurga,Urban,329533
+29,567,Davanagere,Rural,1316487
+29,567,Davanagere,Urban,629010
+29,568,Shimoga,Rural,1129026
+29,568,Shimoga,Urban,623727
+29,569,Udupi,Rural,843300
+29,569,Udupi,Urban,334061
+29,570,Chikmagalur,Rural,898453
+29,570,Chikmagalur,Urban,239508
+29,571,Tumkur,Rural,2079902
+29,571,Tumkur,Urban,599078
+29,572,Bangalore,Rural,871607
+29,572,Bangalore,Urban,8749944
+29,573,Mandya,Rural,1497407
+29,573,Mandya,Urban,308362
+29,574,Hassan,Rural,1399658
+29,574,Hassan,Urban,376763
+29,575,Dakshina Kannada,Rural,1093563
+29,575,Dakshina Kannada,Urban,996086
+29,576,Kodagu,Rural,473531
+29,576,Kodagu,Urban,80988
+29,577,Mysore,Rural,1755714
+29,577,Mysore,Urban,1245413
+29,578,Chamarajanagar,Rural,845817
+29,578,Chamarajanagar,Urban,174974
+29,579,Gulbarga,Rural,1730775
+29,579,Gulbarga,Urban,835551
+29,580,Yadgir,Rural,953594
+29,580,Yadgir,Urban,220677
+29,581,Kolar,Rural,1056328
+29,581,Kolar,Urban,480073
+29,582,Chikkaballapura,Rural,973985
+29,582,Chikkaballapura,Urban,281119
+29,583,Bangalore Rural,Rural,722179
+29,583,Bangalore Rural,Urban,268744
+29,584,Ramanagara,Rural,814877
+29,584,Ramanagara,Urban,267759
+30,585,North Goa,Rural,324927
+30,585,North Goa,Urban,493081
+30,586,South Goa,Rural,226804
+30,586,South Goa,Urban,413733
+31,587,Lakshadweep,Rural,14141
+31,587,Lakshadweep,Urban,50332
+32,588,Kasaragod,Rural,798328
+32,588,Kasaragod,Urban,509047
+32,589,Kannur,Rural,882017
+32,589,Kannur,Urban,1640986
+32,590,Wayanad,Rural,785840
+32,590,Wayanad,Urban,31580
+32,591,Kozhikode,Rural,1013721
+32,591,Kozhikode,Urban,2072572
+32,592,Malappuram,Rural,2295709
+32,592,Malappuram,Urban,1817211
+32,593,Palakkad,Rural,2133124
+32,593,Palakkad,Urban,676810
+32,594,Thrissur,Rural,1024794
+32,594,Thrissur,Urban,2096406
+32,595,Ernakulam,Rural,1048025
+32,595,Ernakulam,Urban,2234363
+32,596,Idukki,Rural,1056929
+32,596,Idukki,Urban,52045
+32,597,Kottayam,Rural,1409158
+32,597,Kottayam,Urban,565393
+32,598,Alappuzha,Rural,979643
+32,598,Alappuzha,Urban,1148146
+32,599,Pathanamthitta,Rural,1065799
+32,599,Pathanamthitta,Urban,131613
+32,600,Kollam,Rural,1448217
+32,600,Kollam,Urban,1187158
+32,601,Thiruvananthapuram,Rural,1529831
+32,601,Thiruvananthapuram,Urban,1771596
+33,602,Thiruvallur,Rural,1299709
+33,602,Thiruvallur,Urban,2428395
+33,603,Chennai,Rural,0
+33,603,Chennai,Urban,4646732
+33,604,Kancheepuram,Rural,1459916
+33,604,Kancheepuram,Urban,2538336
+33,605,Vellore,Rural,2234344
+33,605,Vellore,Urban,1701987
+33,606,Tiruvannamalai,Rural,1969930
+33,606,Tiruvannamalai,Urban,494945
+33,607,Viluppuram,Rural,2939785
+33,607,Viluppuram,Urban,519088
+33,608,Salem,Rural,1707934
+33,608,Salem,Urban,1774122
+33,609,Namakkal,Rural,1030476
+33,609,Namakkal,Urban,696125
+33,610,Erode,Rural,1093768
+33,610,Erode,Urban,1157976
+33,611,The Nilgiris,Rural,299739
+33,611,The Nilgiris,Urban,435655
+33,612,Dindigul,Rural,1351735
+33,612,Dindigul,Urban,808040
+33,613,Karur,Rural,629976
+33,613,Karur,Urban,434517
+33,614,Tiruchirappalli,Rural,1384257
+33,614,Tiruchirappalli,Urban,1338033
+33,615,Perambalur,Rural,468060
+33,615,Perambalur,Urban,97163
+33,616,Ariyalur,Rural,671100
+33,616,Ariyalur,Urban,83794
+33,617,Cuddalore,Rural,1720725
+33,617,Cuddalore,Urban,885189
+33,618,Nagapattinam,Rural,1251826
+33,618,Nagapattinam,Urban,364624
+33,619,Thiruvarur,Rural,1006482
+33,619,Thiruvarur,Urban,257795
+33,620,Thanjavur,Rural,1554531
+33,620,Thanjavur,Urban,851359
+33,621,Pudukkottai,Rural,1301991
+33,621,Pudukkottai,Urban,316354
+33,622,Sivaganga,Rural,926256
+33,622,Sivaganga,Urban,412845
+33,623,Madurai,Rural,1191451
+33,623,Madurai,Urban,1846801
+33,624,Theni,Rural,575418
+33,624,Theni,Urban,670481
+33,625,Virudhunagar,Rural,962062
+33,625,Virudhunagar,Urban,980226
+33,626,Ramanathapuram,Rural,942746
+33,626,Ramanathapuram,Urban,410699
+33,627,Thoothukkudi,Rural,873374
+33,627,Thoothukkudi,Urban,876802
+33,628,Tirunelveli,Rural,1557004
+33,628,Tirunelveli,Urban,1520229
+33,629,Kanniyakumari,Rural,330572
+33,629,Kanniyakumari,Urban,1539802
+33,630,Dharmapuri,Rural,1245931
+33,630,Dharmapuri,Urban,260912
+33,631,Krishnagiri,Rural,1451446
+33,631,Krishnagiri,Urban,428363
+33,632,Coimbatore,Rural,839105
+33,632,Coimbatore,Urban,2618940
+33,633,Tiruppur,Rural,957941
+33,633,Tiruppur,Urban,1521111
+34,634,Yanam,Rural,0
+34,634,Yanam,Urban,55626
+34,635,Puducherry,Rural,293080
+34,635,Puducherry,Urban,657209
+34,636,Mahe,Rural,0
+34,636,Mahe,Urban,41816
+34,637,Karaikal,Rural,102120
+34,637,Karaikal,Urban,98102
+35,638,Nicobars,Rural,36842
+35,638,Nicobars,Urban,0
+35,639,North  & Middle Andaman,Rural,102856
+35,639,North  & Middle Andaman,Urban,2741
+35,640,South Andaman,Rural,97395
+35,640,South Andaman,Urban,140747

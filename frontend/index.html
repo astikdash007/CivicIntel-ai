@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicIntel — AI-Powered Civic Intelligence & Development Planning</title>
+    <meta name="description" content="India's Multi-Dimensional AI Civic Intelligence & Benchmark Selection Platform">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/frontend/css/style.css">
+</head>
+<body>
+
+    <!-- TOP HEADER -->
+    <header class="topbar" id="app-header">
+        <div class="header-container">
+            <div class="brand">
+                <div class="brand-logo">CI</div>
+                <div class="brand-text">
+                    <h1>CivicIntel</h1>
+                    <p>AI-Powered Civic Intelligence & Development Planning Platform</p>
+                </div>
+            </div>
+            <div class="header-meta">
+                <div class="badge badge-pulse" id="system-status-badge">
+                    <span class="dot green"></span> Engine Active
+                </div>
+                <div class="badge badge-outline" id="repository-counter-badge">
+                    781 Census Districts Loaded
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <!-- TARGET DISTRICT SELECTOR & CONTROLS -->
+        <section class="card selector-card" id="district-selector-section">
+            <div class="selector-grid">
+                <div class="input-group">
+                    <label for="district-select">Target District / City</label>
+                    <select id="district-select" class="form-control">
+                        <option value="Koraput">Koraput, Odisha (Ideal City Match Target)</option>
+                        <option value="Nuh">Nuh, Haryana</option>
+                        <option value="Gajapati">Gajapati, Odisha</option>
+                        <option value="Bastar">Bastar, Chhattisgarh</option>
+                        <option value="Anantnag">Anantnag, Jammu & Kashmir</option>
+                        <option value="Kodagu">Kodagu (Coorg), Karnataka</option>
+                        <option value="Bangalore Urban">Bangalore Urban, Karnataka</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="budget-input">Portfolio Budget Limit (₹ Crore)</label>
+                    <input type="number" id="budget-input" class="form-control" value="500" min="10" step="50">
+                </div>
+
+                <div class="input-group">
+                    <label for="max-interventions-input">Max Interventions</label>
+                    <input type="number" id="max-interventions-input" class="form-control" value="5" min="1" max="10">
+                </div>
+
+                <div class="button-group">
+                    <button id="run-pipeline-btn" class="btn btn-primary">
+                        <span class="btn-text">Run Intelligence Engine</span>
+                        <span class="spinner" id="pipeline-spinner" hidden></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- QUICK TARGET PIPPERS -->
+            <div class="quick-picks">
+                <span class="quick-picks-label">Preset Targets:</span>
+                <button class="chip" onclick="selectPreset('Koraput')">Koraput (Odisha)</button>
+                <button class="chip" onclick="selectPreset('Nuh')">Nuh (Haryana)</button>
+                <button class="chip" onclick="selectPreset('Gajapati')">Gajapati (Odisha)</button>
+                <button class="chip" onclick="selectPreset('Bastar')">Bastar (Chhattisgarh)</button>
+                <button class="chip" onclick="selectPreset('Anantnag')">Anantnag (J&K)</button>
+            </div>
+        </section>
+
+        <!-- ACTIVE RUN SUMMARY & PIPELINE STATUS -->
+        <div id="pipeline-banner" class="pipeline-banner" hidden>
+            <div class="banner-content">
+                <span id="run-id-display">Run ID: -</span> &bull; 
+                <span id="target-display">Target: -</span> &bull; 
+                <span id="timestamp-display">Time: -</span>
+            </div>
+        </div>
+
+        <!-- SECTION 1: CIVIC DEMAND -->
+        <section class="section-block" id="section-civic-demand">
+            <div class="section-header">
+                <h2>1. Civic Demand Snapshot</h2>
+                <span class="section-tag" id="demand-data-status-tag">Status</span>
+            </div>
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-title">Total Citizen Complaints</div>
+                    <div class="kpi-value" id="kpi-total-complaints">0</div>
+                    <div class="kpi-sub" id="kpi-complaint-source">iChangeMyCity Intake</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">Demand Strength Score</div>
+                    <div class="kpi-value highlight-cyan" id="kpi-demand-strength">0.00</div>
+                    <div class="kpi-sub">Normalized Demand Index</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">Average Urgency</div>
+                    <div class="kpi-value highlight-orange" id="kpi-urgency-score">0.00</div>
+                    <div class="kpi-sub">Citizen Priority Weight</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">Demand per 100k Pop</div>
+                    <div class="kpi-value" id="kpi-pop-adj-demand">N/A</div>
+                    <div class="kpi-sub">Population Normalized</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: THEMATIC INTELLIGENCE -->
+        <section class="section-block" id="section-thematic">
+            <div class="section-header">
+                <h2>2. Thematic Intelligence (Qwen Semantic Clustering)</h2>
+            </div>
+            <div class="card table-card">
+                <table class="data-table" id="themes-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Theme Name</th>
+                            <th>Category</th>
+                            <th>Complaints</th>
+                            <th>Share</th>
+                            <th>Confidence</th>
+                            <th>Keywords / Examples</th>
+                        </tr>
+                    </thead>
+                    <tbody id="themes-tbody">
+                        <tr><td colspan="7" class="text-muted">Run pipeline to extract themes...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 3: HOTSPOT INTELLIGENCE -->
+        <section class="section-block" id="section-hotspots">
+            <div class="section-header">
+                <h2>3. Geographic Hotspot Intelligence (DBSCAN / Spatial Aggregation)</h2>
+            </div>
+            <div class="card table-card">
+                <table class="data-table" id="hotspots-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Location / Ward</th>
+                            <th>Primary Sector</th>
+                            <th>Hotspot Score</th>
+                            <th>Demand Vol</th>
+                            <th>Urgency</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody id="hotspots-tbody">
+                        <tr><td colspan="7" class="text-muted">Run pipeline to identify hotspots...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 4: DISTRICT INTELLIGENCE PROFILE -->
+        <section class="section-block" id="section-district-profile">
+            <div class="section-header">
+                <h2>4. Fused District Intelligence Profile (Census 2011 + Master Layer)</h2>
+                <span class="badge badge-outline" id="profile-district-name">Target</span>
+            </div>
+            <div class="profile-grid">
+                <div class="card profile-card">
+                    <h3>Demographics & Geography</h3>
+                    <ul class="meta-list" id="demographics-list">
+                        <li><span class="label">Population:</span> <span class="val" id="prof-pop">-</span></li>
+                        <li><span class="label">Literacy Rate:</span> <span class="val" id="prof-lit">-</span></li>
+                        <li><span class="label">Terrain:</span> <span class="val" id="prof-terrain">-</span></li>
+                        <li><span class="label">Climate:</span> <span class="val" id="prof-climate">-</span></li>
+                        <li><span class="label">Occupations:</span> <span class="val" id="prof-occupations">-</span></li>
+                    </ul>
+                </div>
+                <div class="card profile-card">
+                    <h3>Development & Infrastructure</h3>
+                    <ul class="meta-list" id="infra-list">
+                        <li><span class="label">Infrastructure Index:</span> <span class="val" id="prof-infra">-</span></li>
+                        <li><span class="label">Health Index:</span> <span class="val" id="prof-health">-</span></li>
+                        <li><span class="label">Education Index:</span> <span class="val" id="prof-edu">-</span></li>
+                        <li><span class="label">Natural Resources:</span> <span class="val" id="prof-resources">-</span></li>
+                        <li><span class="label">Cultural Context:</span> <span class="val" id="prof-cultural">-</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: BENCHMARK DISCOVERY (MODULE 1) -->
+        <section class="section-block" id="section-benchmark">
+            <div class="section-header">
+                <h2>5. Ideal City Benchmark Discovery (Module 1 Engine)</h2>
+            </div>
+            
+            <!-- SELECTED BENCHMARK HERO CARD -->
+            <div class="card benchmark-hero" id="benchmark-hero-card">
+                <div class="hero-left">
+                    <span class="badge badge-accent">Selected Benchmark Match</span>
+                    <h3 id="bm-name">Kodagu (Coorg), Karnataka</h3>
+                    <p id="bm-match-score-text">Overall Development Compatibility: <strong>0.842</strong></p>
+                </div>
+                <div class="hero-scores">
+                    <div class="mini-kpi">
+                        <span class="lbl">Semantic Sim</span>
+                        <span class="val" id="bm-semantic-sim">0.785</span>
+                    </div>
+                    <div class="mini-kpi">
+                        <span class="lbl">Structured Sim</span>
+                        <span class="val" id="bm-structured-sim">0.890</span>
+                    </div>
+                    <div class="mini-kpi">
+                        <span class="lbl">Confidence</span>
+                        <span class="val" id="bm-confidence">0.820</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GROUNDING EXPLANATIONS & TRANSFERABILITY -->
+            <div class="grid-2col margin-top">
+                <div class="card explanation-card">
+                    <h3>Why Kodagu is Comparable</h3>
+                    <ul class="bullet-list" id="bm-why-list">
+                        <li>Loading benchmark explanations...</li>
+                    </ul>
+                </div>
+                <div class="card explanation-card">
+                    <h3>Key Differences & Constraints</h3>
+                    <ul class="bullet-list" id="bm-diff-list">
+                        <li>Loading difference notes...</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- TOP 5 BENCHMARKS TABLE -->
+            <div class="card table-card margin-top">
+                <h3>Top Comparable Benchmark Candidates</h3>
+                <table class="data-table" id="benchmarks-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Benchmark District</th>
+                            <th>State</th>
+                            <th>Overall Match</th>
+                            <th>Semantic Sim</th>
+                            <th>Structured Sim</th>
+                            <th>Coverage</th>
+                        </tr>
+                    </thead>
+                    <tbody id="benchmarks-tbody">
+                        <tr><td colspan="7" class="text-muted">Loading benchmark candidate pool...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 6: PRIORITY POLICIES -->
+        <section class="section-block" id="section-policies">
+            <div class="section-header">
+                <h2>6. Priority Policy Proposals (Multi-Dimensional Ranking)</h2>
+            </div>
+            <div class="card table-card">
+                <table class="data-table" id="policies-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Priority Score</th>
+                            <th>Policy Title</th>
+                            <th>Sector</th>
+                            <th>Demand</th>
+                            <th>Need</th>
+                            <th>Feasibility</th>
+                            <th>Est. Cost</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody id="policies-tbody">
+                        <tr><td colspan="9" class="text-muted">Run pipeline to generate priority policies...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 7: OPTIMIZED PORTFOLIO -->
+        <section class="section-block" id="section-portfolio">
+            <div class="section-header">
+                <h2>7. Portfolio Optimization (Engine 5 CP-SAT Exact Solver)</h2>
+            </div>
+            
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-title">Allocated Budget</div>
+                    <div class="kpi-value" id="port-budget">₹500.0 Cr</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">Selected Interventions Cost</div>
+                    <div class="kpi-value highlight-cyan" id="port-cost">₹0.0 Cr</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">Budget Remaining</div>
+                    <div class="kpi-value" id="port-remaining">₹500.0 Cr</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">Total Portfolio Utility</div>
+                    <div class="kpi-value highlight-green" id="port-utility">0.00</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">Avg Confidence</div>
+                    <div class="kpi-value" id="port-avg-conf">0.00</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-title">Avg Risk Score</div>
+                    <div class="kpi-value" id="port-avg-risk">0.00</div>
+                </div>
+            </div>
+
+            <!-- SELECTED INTERVENTIONS CARDS -->
+            <div class="margin-top">
+                <h3>Selected Portfolio Interventions</h3>
+                <div class="portfolio-grid" id="portfolio-interventions-container">
+                    <div class="card text-muted">No portfolio selected yet.</div>
+                </div>
+            </div>
+
+            <!-- OPTIMIZATION TRANSPARENCY -->
+            <div class="grid-2col margin-top">
+                <div class="card explanation-card">
+                    <h3>Optimization Rationale</h3>
+                    <p id="port-explanation">Run optimization to view trade-off analysis.</p>
+                </div>
+                <div class="card explanation-card">
+                    <h3>Naive Top-N vs Optimal Portfolio</h3>
+                    <p id="port-naive-diff">Comparison details will appear here.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: EVIDENCE & PROVENANCE -->
+        <section class="section-block" id="section-provenance">
+            <div class="section-header">
+                <h2>8. Data Provenance & Grounding Audit</h2>
+            </div>
+            <div class="card table-card">
+                <table class="data-table" id="provenance-table">
+                    <thead>
+                        <tr>
+                            <th>Field Name</th>
+                            <th>Value</th>
+                            <th>Source System</th>
+                            <th>Year</th>
+                            <th>Unit</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="provenance-tbody">
+                        <tr><td colspan="6" class="text-muted">Run pipeline to inspect provenance audit...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>CivicIntel AI Engine &bull; Designed for India-Scale Multi-Dimensional Development Planning</p>
+    </footer>
+
+    <script src="/frontend/js/app.js"></script>
+</body>
+</html>

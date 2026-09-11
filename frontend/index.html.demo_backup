@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CivicIntel — District Intelligence</title>
+
+    <link
+        rel="stylesheet"
+        href="/frontend/css/style.css"
+    >
+</head>
+
+<body>
+
+    <!-- =========================================================
+         HEADER
+    ========================================================== -->
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-mark">C</div>
+
+            <div>
+                <h1>CivicIntel</h1>
+                <p>India's District Intelligence Platform</p>
+            </div>
+        </div>
+
+        <div class="status-pill">
+            <span class="status-dot"></span>
+            LIVE ENGINE DEMO
+        </div>
+    </header>
+
+
+    <!-- =========================================================
+         MAIN
+    ========================================================== -->
+
+    <main class="container">
+
+        <!-- =====================================================
+             HERO / SEARCH
+        ====================================================== -->
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <span class="eyebrow">
+                    ENGINE 3 + ENGINE 4
+                </span>
+
+                <h2>
+                    Understand any Indian district.
+                    Find comparable districts.
+                </h2>
+
+                <p>
+                    Select a district to generate its intelligence
+                    profile and discover comparable districts using
+                    CivicIntel's AI matching engine.
+                </p>
+
+            </div>
+
+
+            <div class="search-panel">
+
+                <label for="districtSearch">
+                    Search District
+                </label>
+
+                <div class="search-row">
+
+                    <input
+                        id="districtSearch"
+                        type="text"
+                        placeholder="Search for a district..."
+                        autocomplete="off"
+                    >
+
+                    <button
+                        id="analyzeButton"
+                        type="button"
+                    >
+                        Analyze District
+                    </button>
+
+                </div>
+
+                <div
+                    id="searchResults"
+                    class="search-results hidden"
+                ></div>
+
+                <p class="search-hint">
+                    Try: Koraput, Raipur, Anantnag, Baramulla or Nuh
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             LOADING
+        ====================================================== -->
+
+        <section
+            id="loadingState"
+            class="loading-state hidden"
+        >
+            <div class="loader"></div>
+
+            <h3>Analyzing district...</h3>
+
+            <p>
+                Running Engine 3 and Engine 4 on the live
+                India-wide district dataset.
+            </p>
+        </section>
+
+
+        <!-- =====================================================
+             ERROR
+        ====================================================== -->
+
+        <section
+            id="errorState"
+            class="error-state hidden"
+        >
+            <h3>Unable to analyze district</h3>
+
+            <p id="errorMessage">
+                Something went wrong.
+            </p>
+        </section>
+
+
+        <!-- =====================================================
+             ENGINE 3 — DISTRICT PROFILE
+        ====================================================== -->
+
+        <section
+            id="profileSection"
+            class="dashboard-section hidden"
+        >
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">
+                        ENGINE 3
+                    </span>
+
+                    <h2>District Intelligence Profile</h2>
+                </div>
+
+                <div
+                    id="profileLocation"
+                    class="location-badge"
+                >
+                    —
+                </div>
+
+            </div>
+
+
+            <!-- District identity -->
+
+            <div class="district-header">
+
+                <div>
+                    <h3 id="districtName">
+                        —
+                    </h3>
+
+                    <p id="districtState">
+                        —
+                    </p>
+                </div>
+
+                <div class="district-id">
+                    <span>District ID</span>
+                    <strong id="districtId">
+                        —
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <!-- Primary metrics -->
+
+            <div class="metrics-grid">
+
+                <div class="metric-card">
+                    <span class="metric-label">
+                        Population
+                    </span>
+
+                    <strong id="populationMetric">
+                        —
+                    </strong>
+
+                    <span class="metric-source">
+                        2011 Census baseline
+                    </span>
+                </div>
+
+
+                <div class="metric-card">
+                    <span class="metric-label">
+                        Literacy
+                    </span>
+
+                    <strong id="literacyMetric">
+                        —
+                    </strong>
+
+                    <span class="metric-source">
+                        Historical baseline
+                    </span>
+                </div>
+
+
+                <div class="metric-card">
+                    <span class="metric-label">
+                        Rural Population
+                    </span>
+
+                    <strong id="ruralMetric">
+                        —
+                    </strong>
+
+                    <span class="metric-source">
+                        Census 2011
+                    </span>
+                </div>
+
+
+                <div class="metric-card">
+                    <span class="metric-label">
+                        Urban Population
+                    </span>
+
+                    <strong id="urbanMetric">
+                        —
+                    </strong>
+
+                    <span class="metric-source">
+                        Census 2011
+                    </span>
+                </div>
+
+
+                <div class="metric-card">
+                    <span class="metric-label">
+                        Scheduled Tribe
+                    </span>
+
+                    <strong id="stMetric">
+                        —
+                    </strong>
+
+                    <span class="metric-source">
+                        Census 2011
+                    </span>
+                </div>
+
+
+                <div class="metric-card">
+                    <span class="metric-label">
+                        Scheduled Caste
+                    </span>
+
+                    <strong id="scMetric">
+                        —
+                    </strong>
+
+                    <span class="metric-source">
+                        Census 2011
+                    </span>
+                </div>
+
+            </div>
+
+
+            <!-- Data coverage -->
+
+            <div class="coverage-card">
+
+                <div class="coverage-header">
+
+                    <div>
+                        <span class="metric-label">
+                            Structured Data Availability
+                        </span>
+
+                        <strong id="coverageText">
+                            —
+                        </strong>
+                    </div>
+
+                    <span id="coverageBadge">
+                        —
+                    </span>
+
+                </div>
+
+                <div class="progress-track">
+                    <div
+                        id="coverageBar"
+                        class="progress-bar"
+                    ></div>
+                </div>
+
+                <p>
+                    CivicIntel shows unavailable information as
+                    unavailable rather than inventing values.
+                </p>
+
+            </div>
+
+
+            <!-- Data provenance -->
+
+            <details class="details-card">
+
+                <summary>
+                    Data provenance &amp; technical details
+                </summary>
+
+                <div class="details-content">
+
+                    <div class="detail-row">
+                        <span>Source</span>
+                        <strong id="sourceValue">
+                            —
+                        </strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Reference year</span>
+                        <strong id="yearValue">
+                            —
+                        </strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Census status</span>
+                        <strong id="censusStatusValue">
+                            —
+                        </strong>
+                    </div>
+
+                </div>
+
+            </details>
+
+        </section>
+
+
+        <!-- =====================================================
+             ENGINE 4 — MATCHING
+        ====================================================== -->
+
+        <section
+            id="matchingSection"
+            class="dashboard-section hidden"
+        >
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">
+                        ENGINE 4
+                    </span>
+
+                    <h2>AI District Matching</h2>
+
+                    <p>
+                        Districts with similar demographic and
+                        development characteristics.
+                    </p>
+                </div>
+
+                <div class="benchmark-count">
+                    <span id="benchmarkUniverse">
+                        —
+                    </span>
+                    district universe
+                </div>
+
+            </div>
+
+
+            <div
+                id="matchingResults"
+                class="matching-results"
+            ></div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================================
+         ENGINE 4B — BENCHMARK & TRANSFER INTELLIGENCE
+    ========================================================== -->
+
+    <main class="container">
+
+        <section
+            id="engine4bSection"
+            class="dashboard-section hidden"
+        >
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">
+                        ENGINE 4B
+                    </span>
+
+                    <h2>Benchmark &amp; Transfer Intelligence</h2>
+
+                    <p>
+                        Documented development interventions from comparable
+                        districts. Feasibility and transfer decisions are
+                        derived assessments — not official recommendations.
+                    </p>
+                </div>
+
+                <div class="benchmark-count">
+                    <span id="e4bTotalInterventions">—</span>
+                    documented interventions
+                </div>
+
+            </div>
+
+            <div
+                id="engine4bResults"
+                class="engine4b-results"
+            ></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+
+    <footer class="footer">
+
+        <p>
+            CivicIntel — India-scale civic intelligence
+        </p>
+
+        <span>
+            Engine 3 + Engine 4 + Engine 4B
+        </span>
+
+    </footer>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="/frontend/js/app.js"></script>
+
+</body>
+</html>

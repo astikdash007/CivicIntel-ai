@@ -1,0 +1,158 @@
+"""
+CivicIntel — Portfolio Optimizer (Engine 5)
+
+Purpose
+-------
+Select a budget-constrained portfolio of evidence-backed policy proposals.
+
+Design principles
+-----------------
+1. Only proposals with documented costs enter the numerical optimizer.
+2. Uncosted proposals are never assigned fabricated costs.
+3. Uncosted proposals are explicitly reported as requiring manual costing.
+4. The optimization objective is confidence until genuine impact data exists.
+5. CP-SAT coefficients are scaled to integers.
+"""
+
+from __future__ import annotations
+
+from ortools.sat.python import cp_model
+
+from app.models.decision import PolicyProposal, Portfolio
+
+
+_COST_SCALE = 100
+_VALUE_SCALE = 1000
+
+
+def optimize_portfolio(
+    proposals: list[PolicyProposal],
+    budget: float,
+) -> Portfolio:
+    """
+    Select the subset of costed proposals that maximizes confidence
+    under the supplied budget.
+
+    Uncosted proposals remain visible through the constraints list and
+    are never assigned a fabricated cost.
+    """
+
+    if budget < 0:
+        raise ValueError("Budget cannot be negative.")
+
+    costed: list[PolicyProposal] = []
+    uncosted: list[PolicyProposal] = []
+
+    for proposal in proposals:
+        if proposal.estimated_cost is None:
+            uncosted.append(proposal)
+        else:
+            costed.append(proposal)
+
+    constraints: list[str] = []
+
+    if uncosted:
+        constraints.append(
+            f"{len(uncosted)} proposal(s) excluded from numerical "
+            "optimization because documented cost data is unavailable: "
+            + ", ".join(
+                proposal.proposal_id
+                for proposal in uncosted
+            )
+        )
+
+    if not costed:
+        constraints.append(
+            "No proposals have documented cost data. "
+            "Portfolio optimization requires documented costs."
+        )
+
+        return Portfolio(
+            selected_proposals=[],
+            budget=budget,
+            estimated_cost=0.0,
+            remaining_budget=round(budget, 2),
+            constraints=constraints,
+        )
+
+    model = cp_model.CpModel()
+
+    costs = [
+        round(
+            float(proposal.estimated_cost) * _COST_SCALE
+        )
+        for proposal in costed
+    ]
+
+    budget_scaled = round(
+        float(budget) * _COST_SCALE
+    )
+
+    values = [
+        round(
+            float(proposal.confidence or 0.0) * _VALUE_SCALE
+        )
+        for proposal in costed
+    ]
+
+    selection_vars = [
+        model.NewBoolVar(f"select_{index}")
+        for index in range(len(costed))
+    ]
+
+    model.Add(
+        sum(
+            costs[index] * selection_vars[index]
+            for index in range(len(costed))
+        )
+        <= budget_scaled
+    )
+
+    model.Maximize(
+        sum(
+            values[index] * selection_vars[index]
+            for index in range(len(costed))
+        )
+    )
+
+    solver = cp_model.CpSolver()
+
+    # Keep this deterministic and fast for demo/runtime purposes.
+    solver.parameters.num_search_workers = 1
+
+    status = solver.Solve(model)
+
+    selected_proposals: list[str] = []
+    total_cost = 0.0
+
+    if status in (
+        cp_model.OPTIMAL,
+        cp_model.FEASIBLE,
+    ):
+        for index, proposal in enumerate(costed):
+            if solver.Value(selection_vars[index]):
+                selected_proposals.append(
+                    proposal.proposal_id
+                )
+                total_cost += float(
+                    proposal.estimated_cost or 0.0
+                )
+
+    else:
+        constraints.append(
+            "Portfolio solver did not find a feasible allocation "
+            f"(status: {solver.StatusName(status)})."
+        )
+
+    remaining_budget = max(
+        0.0,
+        float(budget) - total_cost,
+    )
+
+    return Portfolio(
+        selected_proposals=selected_proposals,
+        budget=float(budget),
+        estimated_cost=round(total_cost, 2),
+        remaining_budget=round(remaining_budget, 2),
+        constraints=constraints,
+    )

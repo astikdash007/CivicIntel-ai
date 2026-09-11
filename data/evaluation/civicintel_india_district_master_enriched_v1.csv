@@ -1,0 +1,782 @@
+state_code,state_name,district_code,district_name,_key,Baseline,Population,Rural_Pct,Urban_Pct,Literacy_Pct,Area_sq_km,Density_per_sq_km,Development_Source,Value_Status,CivicIntel_District_ID
+1,Jammu And Kashmir,1,Anantnag,jammu and kashmir|anantnag,,,,,,,,,,01-0001
+1,Jammu And Kashmir,2,Budgam,jammu and kashmir|budgam,,,,,,,,,,01-0002
+1,Jammu And Kashmir,3,Baramulla,jammu and kashmir|baramulla,2011 Census baseline,1008035.0,81.9,18.1,64.63,4588.0,305.0,NITI ADP/Census 2011,Official Baseline,01-0003
+1,Jammu And Kashmir,4,Doda,jammu and kashmir|doda,,,,,,,,,,01-0004
+1,Jammu And Kashmir,5,Jammu,jammu and kashmir|jammu,,,,,,,,,,01-0005
+1,Jammu And Kashmir,7,Kathua,jammu and kashmir|kathua,,,,,,,,,,01-0007
+1,Jammu And Kashmir,8,Kupwara,jammu and kashmir|kupwara,2011 Census baseline,870354.0,88.0,12.0,64.51,2379.0,366.0,NITI ADP/Census 2011,Official Baseline,01-0008
+1,Jammu And Kashmir,10,Poonch,jammu and kashmir|poonch,,,,,,,,,,01-0010
+1,Jammu And Kashmir,11,Pulwama,jammu and kashmir|pulwama,,,,,,,,,,01-0011
+1,Jammu And Kashmir,12,Rajouri,jammu and kashmir|rajouri,,,,,,,,,,01-0012
+1,Jammu And Kashmir,13,Srinagar,jammu and kashmir|srinagar,,,,,,,,,,01-0013
+1,Jammu And Kashmir,14,Udhampur,jammu and kashmir|udhampur,,,,,,,,,,01-0014
+1,Jammu And Kashmir,620,Kishtwar,jammu and kashmir|kishtwar,,,,,,,,,,01-0620
+1,Jammu And Kashmir,621,Ramban,jammu and kashmir|ramban,2011 Census baseline,283713.0,95.8,4.2,54.27,1329.0,213.0,NITI ADP/Census 2011,Official Baseline,01-0621
+1,Jammu And Kashmir,622,Kulgam,jammu and kashmir|kulgam,,,,,,,,,,01-0622
+1,Jammu And Kashmir,623,Bandipora,jammu and kashmir|bandipora,,,,,,,,,,01-0623
+1,Jammu And Kashmir,624,Samba,jammu and kashmir|samba,,,,,,,,,,01-0624
+1,Jammu And Kashmir,625,Shopian,jammu and kashmir|shopian,,,,,,,,,,01-0625
+1,Jammu And Kashmir,626,Ganderbal,jammu and kashmir|ganderbal,,,,,,,,,,01-0626
+1,Jammu And Kashmir,627,Reasi,jammu and kashmir|reasi,,,,,,,,,,01-0627
+2,Himachal Pradesh,15,Bilaspur,himachal pradesh|bilaspur,,,,,,,,,,02-0015
+2,Himachal Pradesh,16,Chamba,himachal pradesh|chamba,2011 Census baseline,519080.0,93.0,7.0,72.17,6522.0,80.0,NITI ADP/Census 2011,Official Baseline,02-0016
+2,Himachal Pradesh,17,Hamirpur,himachal pradesh|hamirpur,,,,,,,,,,02-0017
+2,Himachal Pradesh,18,Kangra,himachal pradesh|kangra,,,,,,,,,,02-0018
+2,Himachal Pradesh,19,Kinnaur,himachal pradesh|kinnaur,,,,,,,,,,02-0019
+2,Himachal Pradesh,20,Kullu,himachal pradesh|kullu,,,,,,,,,,02-0020
+2,Himachal Pradesh,21,Lahaul And Spiti,himachal pradesh|lahaul and spiti,,,,,,,,,,02-0021
+2,Himachal Pradesh,22,Mandi,himachal pradesh|mandi,,,,,,,,,,02-0022
+2,Himachal Pradesh,23,Shimla,himachal pradesh|shimla,2011 Census baseline,814010.0,75.3,24.7,83.64,5131.0,159.0,Census of India 2011,Official Baseline,02-0023
+2,Himachal Pradesh,24,Sirmaur,himachal pradesh|sirmaur,,,,,,,,,,02-0024
+2,Himachal Pradesh,25,Solan,himachal pradesh|solan,,,,,,,,,,02-0025
+2,Himachal Pradesh,26,Una,himachal pradesh|una,,,,,,,,,,02-0026
+3,Punjab,27,Amritsar,punjab|amritsar,,,,,,,,,,03-0027
+3,Punjab,28,Bathinda,punjab|bathinda,,,,,,,,,,03-0028
+3,Punjab,29,Faridkot,punjab|faridkot,,,,,,,,,,03-0029
+3,Punjab,30,Fatehgarh Sahib,punjab|fatehgarh sahib,,,,,,,,,,03-0030
+3,Punjab,31,Ferozepur,punjab|ferozepur,,,,,,,,,,03-0031
+3,Punjab,32,Gurdaspur,punjab|gurdaspur,,,,,,,,,,03-0032
+3,Punjab,33,Hoshiarpur,punjab|hoshiarpur,,,,,,,,,,03-0033
+3,Punjab,34,Jalandhar,punjab|jalandhar,,,,,,,,,,03-0034
+3,Punjab,35,Kapurthala,punjab|kapurthala,,,,,,,,,,03-0035
+3,Punjab,36,Ludhiana,punjab|ludhiana,2011 Census baseline,3498739.0,40.8,59.2,82.2,3705.0,978.0,Census of India 2011,Official Baseline,03-0036
+3,Punjab,37,Mansa,punjab|mansa,,,,,,,,,,03-0037
+3,Punjab,38,Moga,punjab|moga,2011 Census baseline,995746.0,77.2,22.8,70.68,2216.0,449.0,NITI ADP/Census 2011,Official Baseline,03-0038
+3,Punjab,39,Sri Muktsar Sahib,punjab|sri muktsar sahib,,,,,,,,,,03-0039
+3,Punjab,40,Shahid Bhagat Singh Nagar,punjab|shahid bhagat singh nagar,,,,,,,,,,03-0040
+3,Punjab,41,Patiala,punjab|patiala,,,,,,,,,,03-0041
+3,Punjab,42,Rupnagar,punjab|rupnagar,,,,,,,,,,03-0042
+3,Punjab,43,Sangrur,punjab|sangrur,,,,,,,,,,03-0043
+3,Punjab,605,Barnala,punjab|barnala,,,,,,,,,,03-0605
+3,Punjab,608,S.A.S Nagar,punjab|s.a.s nagar,,,,,,,,,,03-0608
+3,Punjab,609,Tarn Taran,punjab|tarn taran,,,,,,,,,,03-0609
+3,Punjab,651,Fazilka,punjab|fazilka,,,,,,,,,,03-0651
+3,Punjab,662,Pathankot,punjab|pathankot,,,,,,,,,,03-0662
+3,Punjab,737,Malerkotla,punjab|malerkotla,,,,,,,,,,03-0737
+5,Uttarakhand,45,Almora,uttarakhand|almora,,,,,,,,,,05-0045
+5,Uttarakhand,46,Bageshwar,uttarakhand|bageshwar,,,,,,,,,,05-0046
+5,Uttarakhand,47,Chamoli,uttarakhand|chamoli,,,,,,,,,,05-0047
+5,Uttarakhand,48,Champawat,uttarakhand|champawat,,,,,,,,,,05-0048
+5,Uttarakhand,49,Dehradun,uttarakhand|dehradun,,,,,,,,,,05-0049
+5,Uttarakhand,50,Haridwar,uttarakhand|haridwar,2011 Census baseline,1890422.0,63.3,36.7,73.43,2360.0,801.0,NITI ADP/Census 2011,Official Baseline,05-0050
+5,Uttarakhand,51,Nainital,uttarakhand|nainital,,,,,,,,,,05-0051
+5,Uttarakhand,52,Pauri Garhwal,uttarakhand|pauri garhwal,,,,,,,,,,05-0052
+5,Uttarakhand,53,Pithoragarh,uttarakhand|pithoragarh,,,,,,,,,,05-0053
+5,Uttarakhand,54,Rudraprayag,uttarakhand|rudraprayag,,,,,,,,,,05-0054
+5,Uttarakhand,55,Tehri Garhwal,uttarakhand|tehri garhwal,,,,,,,,,,05-0055
+5,Uttarakhand,56,Udham Singh Nagar,uttarakhand|udham singh nagar,2011 Census baseline,1648902.0,64.4,35.6,73.44,2542.0,649.0,NITI ADP/Census 2011,Official Baseline,05-0056
+5,Uttarakhand,57,Uttarkashi,uttarakhand|uttarkashi,,,,,,,,,,05-0057
+6,Haryana,58,Ambala,haryana|ambala,,,,,,,,,,06-0058
+6,Haryana,59,Bhiwani,haryana|bhiwani,,,,,,,,,,06-0059
+6,Haryana,60,Faridabad,haryana|faridabad,,,,,,,,,,06-0060
+6,Haryana,61,Fatehabad,haryana|fatehabad,,,,,,,,,,06-0061
+6,Haryana,62,Gurugram,haryana|gurugram,2011 Census baseline,1514432.0,31.2,68.8,84.7,1258.0,1204.0,Census of India 2011,Official Baseline,06-0062
+6,Haryana,63,Hisar,haryana|hisar,,,,,,,,,,06-0063
+6,Haryana,64,Jhajjar,haryana|jhajjar,,,,,,,,,,06-0064
+6,Haryana,65,Jind,haryana|jind,,,,,,,,,,06-0065
+6,Haryana,66,Kaithal,haryana|kaithal,,,,,,,,,,06-0066
+6,Haryana,67,Karnal,haryana|karnal,,,,,,,,,,06-0067
+6,Haryana,68,Kurukshetra,haryana|kurukshetra,,,,,,,,,,06-0068
+6,Haryana,69,Mahendragarh,haryana|mahendragarh,,,,,,,,,,06-0069
+6,Haryana,70,Panchkula,haryana|panchkula,,,,,,,,,,06-0070
+6,Haryana,71,Panipat,haryana|panipat,,,,,,,,,,06-0071
+6,Haryana,72,Rewari,haryana|rewari,,,,,,,,,,06-0072
+6,Haryana,73,Rohtak,haryana|rohtak,,,,,,,,,,06-0073
+6,Haryana,74,Sirsa,haryana|sirsa,,,,,,,,,,06-0074
+6,Haryana,75,Sonipat,haryana|sonipat,,,,,,,,,,06-0075
+6,Haryana,76,Yamunanagar,haryana|yamunanagar,,,,,,,,,,06-0076
+6,Haryana,604,Nuh,haryana|nuh,,,,,,,,,,06-0604
+6,Haryana,619,Palwal,haryana|palwal,,,,,,,,,,06-0619
+6,Haryana,701,Charkhi Dadri,haryana|charkhi dadri,,,,,,,,,,06-0701
+6,Haryana,792,Hansi,haryana|hansi,,,,,,,,,,06-0792
+7,Delhi,77,Central,delhi|central,,,,,,,,,,07-0077
+7,Delhi,78,East,delhi|east,,,,,,,,,,07-0078
+7,Delhi,79,New Delhi,delhi|new delhi,,,,,,,,,,07-0079
+7,Delhi,80,North,delhi|north,,,,,,,,,,07-0080
+7,Delhi,81,North East,delhi|north east,,,,,,,,,,07-0081
+7,Delhi,82,North West,delhi|north west,,,,,,,,,,07-0082
+7,Delhi,83,South,delhi|south,,,,,,,,,,07-0083
+7,Delhi,84,South West,delhi|south west,,,,,,,,,,07-0084
+7,Delhi,85,West,delhi|west,,,,,,,,,,07-0085
+7,Delhi,670,South East,delhi|south east,,,,,,,,,,07-0670
+7,Delhi,794,Outer North,delhi|outer north,,,,,,,,,,07-0794
+7,Delhi,795,Old Delhi,delhi|old delhi,,,,,,,,,,07-0795
+7,Delhi,796,Central North,delhi|central north,,,,,,,,,,07-0796
+8,Rajasthan,86,Ajmer,rajasthan|ajmer,,,,,,,,,,08-0086
+8,Rajasthan,87,Alwar,rajasthan|alwar,,,,,,,,,,08-0087
+8,Rajasthan,88,Banswara,rajasthan|banswara,,,,,,,,,,08-0088
+8,Rajasthan,89,Baran,rajasthan|baran,2011 Census baseline,1222747.0,79.2,20.8,66.68,6992.0,175.0,NITI ADP/Census 2011,Official Baseline,08-0089
+8,Rajasthan,90,Barmer,rajasthan|barmer,,,,,,,,,,08-0090
+8,Rajasthan,91,Bharatpur,rajasthan|bharatpur,,,,,,,,,,08-0091
+8,Rajasthan,92,Bhilwara,rajasthan|bhilwara,,,,,,,,,,08-0092
+8,Rajasthan,93,Bikaner,rajasthan|bikaner,,,,,,,,,,08-0093
+8,Rajasthan,94,Bundi,rajasthan|bundi,,,,,,,,,,08-0094
+8,Rajasthan,95,Chittorgarh,rajasthan|chittorgarh,,,,,,,,,,08-0095
+8,Rajasthan,96,Churu,rajasthan|churu,,,,,,,,,,08-0096
+8,Rajasthan,97,Dausa,rajasthan|dausa,,,,,,,,,,08-0097
+8,Rajasthan,98,Dholpur,rajasthan|dholpur,2011 Census baseline,1206516.0,79.5,20.5,69.08,3033.0,398.0,NITI ADP/Census 2011,Official Baseline,08-0098
+8,Rajasthan,99,Dungarpur,rajasthan|dungarpur,,,,,,,,,,08-0099
+8,Rajasthan,100,Ganganagar,rajasthan|ganganagar,,,,,,,,,,08-0100
+8,Rajasthan,101,Hanumangarh,rajasthan|hanumangarh,,,,,,,,,,08-0101
+8,Rajasthan,102,Jaipur,rajasthan|jaipur,,,,,,,,,,08-0102
+8,Rajasthan,103,Jaisalmer,rajasthan|jaisalmer,2011 Census baseline,669919.0,86.7,13.3,57.22,38401.0,17.0,NITI ADP/Census 2011,Official Baseline,08-0103
+8,Rajasthan,104,Jalore,rajasthan|jalore,,,,,,,,,,08-0104
+8,Rajasthan,105,Jhalawar,rajasthan|jhalawar,,,,,,,,,,08-0105
+8,Rajasthan,106,Jhunjhunu,rajasthan|jhunjhunu,,,,,,,,,,08-0106
+8,Rajasthan,107,Jodhpur,rajasthan|jodhpur,,,,,,,,,,08-0107
+8,Rajasthan,108,Karauli,rajasthan|karauli,2011 Census baseline,1458248.0,85.0,15.0,66.17,5058.0,288.0,NITI ADP/Census 2011,Official Baseline,08-0108
+8,Rajasthan,109,Kota,rajasthan|kota,,,,,,,,,,08-0109
+8,Rajasthan,110,Nagaur,rajasthan|nagaur,,,,,,,,,,08-0110
+8,Rajasthan,111,Pali,rajasthan|pali,,,,,,,,,,08-0111
+8,Rajasthan,112,Rajsamand,rajasthan|rajsamand,,,,,,,,,,08-0112
+8,Rajasthan,113,Sawai Madhopur,rajasthan|sawai madhopur,,,,,,,,,,08-0113
+8,Rajasthan,114,Sikar,rajasthan|sikar,,,,,,,,,,08-0114
+8,Rajasthan,115,Sirohi,rajasthan|sirohi,2011 Census baseline,1036346.0,79.9,20.1,55.25,5136.0,202.0,NITI ADP/Census 2011,Official Baseline,08-0115
+8,Rajasthan,116,Tonk,rajasthan|tonk,,,,,,,,,,08-0116
+8,Rajasthan,117,Udaipur,rajasthan|udaipur,,,,,,,,,,08-0117
+8,Rajasthan,629,Pratapgarh,rajasthan|pratapgarh,,,,,,,,,,08-0629
+8,Rajasthan,767,Deeg,rajasthan|deeg,,,,,,,,,,08-0767
+8,Rajasthan,768,Didwana-Kuchaman,rajasthan|didwana-kuchaman,,,,,,,,,,08-0768
+8,Rajasthan,770,Khairthal-Tijara,rajasthan|khairthal-tijara,,,,,,,,,,08-0770
+8,Rajasthan,772,Phalodi,rajasthan|phalodi,,,,,,,,,,08-0772
+8,Rajasthan,774,Beawar,rajasthan|beawar,,,,,,,,,,08-0774
+8,Rajasthan,775,Balotra,rajasthan|balotra,,,,,,,,,,08-0775
+8,Rajasthan,777,Salumbar,rajasthan|salumbar,,,,,,,,,,08-0777
+8,Rajasthan,782,Kotputli-Behror,rajasthan|kotputli-behror,,,,,,,,,,08-0782
+9,Uttar Pradesh,118,Agra,uttar pradesh|agra,,,,,,,,,,09-0118
+9,Uttar Pradesh,119,Aligarh,uttar pradesh|aligarh,,,,,,,,,,09-0119
+9,Uttar Pradesh,120,Prayagraj,uttar pradesh|prayagraj,,,,,,,,,,09-0120
+9,Uttar Pradesh,121,Ambedkar Nagar,uttar pradesh|ambedkar nagar,,,,,,,,,,09-0121
+9,Uttar Pradesh,122,Auraiya,uttar pradesh|auraiya,,,,,,,,,,09-0122
+9,Uttar Pradesh,123,Azamgarh,uttar pradesh|azamgarh,,,,,,,,,,09-0123
+9,Uttar Pradesh,124,Baghpat,uttar pradesh|baghpat,,,,,,,,,,09-0124
+9,Uttar Pradesh,125,Bahraich,uttar pradesh|bahraich,2011 Census baseline,3487731.0,91.3,8.7,49.36,5217.0,668.0,NITI ADP/Census 2011,Official Baseline,09-0125
+9,Uttar Pradesh,126,Ballia,uttar pradesh|ballia,,,,,,,,,,09-0126
+9,Uttar Pradesh,127,Balrampur,uttar pradesh|balrampur,2011 Census baseline,2148665.0,92.3,7.7,49.51,3349.0,642.0,NITI ADP/Census 2011,Official Baseline,09-0127
+9,Uttar Pradesh,128,Banda,uttar pradesh|banda,,,,,,,,,,09-0128
+9,Uttar Pradesh,129,Bara Banki,uttar pradesh|bara banki,,,,,,,,,,09-0129
+9,Uttar Pradesh,130,Bareilly,uttar pradesh|bareilly,,,,,,,,,,09-0130
+9,Uttar Pradesh,131,Basti,uttar pradesh|basti,,,,,,,,,,09-0131
+9,Uttar Pradesh,132,Bijnor,uttar pradesh|bijnor,,,,,,,,,,09-0132
+9,Uttar Pradesh,133,Budaun,uttar pradesh|budaun,,,,,,,,,,09-0133
+9,Uttar Pradesh,134,Bulandshahr,uttar pradesh|bulandshahr,,,,,,,,,,09-0134
+9,Uttar Pradesh,135,Chandauli,uttar pradesh|chandauli,,,,,,,,,,09-0135
+9,Uttar Pradesh,136,Chitrakoot,uttar pradesh|chitrakoot,,,,,,,,,,09-0136
+9,Uttar Pradesh,137,Deoria,uttar pradesh|deoria,,,,,,,,,,09-0137
+9,Uttar Pradesh,138,Etah,uttar pradesh|etah,,,,,,,,,,09-0138
+9,Uttar Pradesh,139,Etawah,uttar pradesh|etawah,,,,,,,,,,09-0139
+9,Uttar Pradesh,140,Ayodhya,uttar pradesh|ayodhya,,,,,,,,,,09-0140
+9,Uttar Pradesh,141,Farrukhabad,uttar pradesh|farrukhabad,,,,,,,,,,09-0141
+9,Uttar Pradesh,142,Fatehpur,uttar pradesh|fatehpur,,,,,,,,,,09-0142
+9,Uttar Pradesh,143,Firozabad,uttar pradesh|firozabad,,,,,,,,,,09-0143
+9,Uttar Pradesh,144,Gautam Buddha Nagar,uttar pradesh|gautam buddha nagar,,,,,,,,,,09-0144
+9,Uttar Pradesh,145,Ghaziabad,uttar pradesh|ghaziabad,,,,,,,,,,09-0145
+9,Uttar Pradesh,146,Ghazipur,uttar pradesh|ghazipur,,,,,,,,,,09-0146
+9,Uttar Pradesh,147,Gonda,uttar pradesh|gonda,,,,,,,,,,09-0147
+9,Uttar Pradesh,148,Gorakhpur,uttar pradesh|gorakhpur,,,,,,,,,,09-0148
+9,Uttar Pradesh,149,Hamirpur,uttar pradesh|hamirpur,,,,,,,,,,09-0149
+9,Uttar Pradesh,150,Hardoi,uttar pradesh|hardoi,,,,,,,,,,09-0150
+9,Uttar Pradesh,151,Jalaun,uttar pradesh|jalaun,,,,,,,,,,09-0151
+9,Uttar Pradesh,152,Jaunpur,uttar pradesh|jaunpur,,,,,,,,,,09-0152
+9,Uttar Pradesh,153,Jhansi,uttar pradesh|jhansi,,,,,,,,,,09-0153
+9,Uttar Pradesh,154,Amroha,uttar pradesh|amroha,,,,,,,,,,09-0154
+9,Uttar Pradesh,155,Kannauj,uttar pradesh|kannauj,,,,,,,,,,09-0155
+9,Uttar Pradesh,156,Kanpur Dehat,uttar pradesh|kanpur dehat,,,,,,,,,,09-0156
+9,Uttar Pradesh,157,Kanpur Nagar,uttar pradesh|kanpur nagar,,,,,,,,,,09-0157
+9,Uttar Pradesh,158,Kaushambi,uttar pradesh|kaushambi,,,,,,,,,,09-0158
+9,Uttar Pradesh,159,Kheri,uttar pradesh|kheri,,,,,,,,,,09-0159
+9,Uttar Pradesh,160,Kushinagar,uttar pradesh|kushinagar,,,,,,,,,,09-0160
+9,Uttar Pradesh,161,Lalitpur,uttar pradesh|lalitpur,,,,,,,,,,09-0161
+9,Uttar Pradesh,162,Lucknow,uttar pradesh|lucknow,2011 Census baseline,4589838.0,33.8,66.2,77.29,2528.0,1816.0,Census of India 2011,Official Baseline,09-0162
+9,Uttar Pradesh,163,Hathras,uttar pradesh|hathras,,,,,,,,,,09-0163
+9,Uttar Pradesh,164,Mahrajganj,uttar pradesh|mahrajganj,,,,,,,,,,09-0164
+9,Uttar Pradesh,165,Mahoba,uttar pradesh|mahoba,,,,,,,,,,09-0165
+9,Uttar Pradesh,166,Mainpuri,uttar pradesh|mainpuri,,,,,,,,,,09-0166
+9,Uttar Pradesh,167,Mathura,uttar pradesh|mathura,,,,,,,,,,09-0167
+9,Uttar Pradesh,168,Mau,uttar pradesh|mau,,,,,,,,,,09-0168
+9,Uttar Pradesh,169,Meerut,uttar pradesh|meerut,,,,,,,,,,09-0169
+9,Uttar Pradesh,170,Mirzapur,uttar pradesh|mirzapur,,,,,,,,,,09-0170
+9,Uttar Pradesh,171,Moradabad,uttar pradesh|moradabad,,,,,,,,,,09-0171
+9,Uttar Pradesh,172,Muzaffarnagar,uttar pradesh|muzaffarnagar,,,,,,,,,,09-0172
+9,Uttar Pradesh,173,Pilibhit,uttar pradesh|pilibhit,,,,,,,,,,09-0173
+9,Uttar Pradesh,174,Pratapgarh,uttar pradesh|pratapgarh,,,,,,,,,,09-0174
+9,Uttar Pradesh,175,Rae Bareli,uttar pradesh|rae bareli,,,,,,,,,,09-0175
+9,Uttar Pradesh,176,Rampur,uttar pradesh|rampur,,,,,,,,,,09-0176
+9,Uttar Pradesh,177,Saharanpur,uttar pradesh|saharanpur,,,,,,,,,,09-0177
+9,Uttar Pradesh,178,Sant Kabir Nagar,uttar pradesh|sant kabir nagar,,,,,,,,,,09-0178
+9,Uttar Pradesh,179,Bhadohi,uttar pradesh|bhadohi,,,,,,,,,,09-0179
+9,Uttar Pradesh,180,Shahjahanpur,uttar pradesh|shahjahanpur,,,,,,,,,,09-0180
+9,Uttar Pradesh,181,Shrawasti,uttar pradesh|shrawasti,,,,,,,,,,09-0181
+9,Uttar Pradesh,182,Siddharthnagar,uttar pradesh|siddharthnagar,,,,,,,,,,09-0182
+9,Uttar Pradesh,183,Sitapur,uttar pradesh|sitapur,,,,,,,,,,09-0183
+9,Uttar Pradesh,184,Sonbhadra,uttar pradesh|sonbhadra,,,,,,,,,,09-0184
+9,Uttar Pradesh,185,Sultanpur,uttar pradesh|sultanpur,,,,,,,,,,09-0185
+9,Uttar Pradesh,186,Unnao,uttar pradesh|unnao,,,,,,,,,,09-0186
+9,Uttar Pradesh,187,Varanasi,uttar pradesh|varanasi,,,,,,,,,,09-0187
+9,Uttar Pradesh,633,Kasganj,uttar pradesh|kasganj,,,,,,,,,,09-0633
+9,Uttar Pradesh,640,Amethi,uttar pradesh|amethi,,,,,,,,,,09-0640
+9,Uttar Pradesh,659,Sambhal,uttar pradesh|sambhal,,,,,,,,,,09-0659
+9,Uttar Pradesh,660,Shamli,uttar pradesh|shamli,,,,,,,,,,09-0660
+9,Uttar Pradesh,661,Hapur,uttar pradesh|hapur,,,,,,,,,,09-0661
+10,Bihar,188,Araria,bihar|araria,2011 Census baseline,2811569.0,94.0,6.0,53.53,2830.0,993.0,NITI ADP/Census 2011,Official Baseline,10-0188
+10,Bihar,189,Aurangabad,bihar|aurangabad,,,,,,,,,,10-0189
+10,Bihar,190,Banka,bihar|banka,,,,,,,,,,10-0190
+10,Bihar,191,Begusarai,bihar|begusarai,,,,,,,,,,10-0191
+10,Bihar,192,Bhagalpur,bihar|bhagalpur,,,,,,,,,,10-0192
+10,Bihar,193,Bhojpur,bihar|bhojpur,,,,,,,,,,10-0193
+10,Bihar,194,Buxar,bihar|buxar,,,,,,,,,,10-0194
+10,Bihar,195,Darbhanga,bihar|darbhanga,,,,,,,,,,10-0195
+10,Bihar,196,Gaya,bihar|gaya,2011 Census baseline,4391418.0,86.8,13.2,63.67,4976.0,883.0,NITI ADP/Census 2011,Official Baseline,10-0196
+10,Bihar,197,Gopalganj,bihar|gopalganj,,,,,,,,,,10-0197
+10,Bihar,198,Jamui,bihar|jamui,,,,,,,,,,10-0198
+10,Bihar,199,Jehanabad,bihar|jehanabad,,,,,,,,,,10-0199
+10,Bihar,200,Kaimur (Bhabua),bihar|kaimur (bhabua),,,,,,,,,,10-0200
+10,Bihar,201,Katihar,bihar|katihar,,,,,,,,,,10-0201
+10,Bihar,202,Khagaria,bihar|khagaria,,,,,,,,,,10-0202
+10,Bihar,203,Kishanganj,bihar|kishanganj,,,,,,,,,,10-0203
+10,Bihar,204,Lakhisarai,bihar|lakhisarai,,,,,,,,,,10-0204
+10,Bihar,205,Madhepura,bihar|madhepura,,,,,,,,,,10-0205
+10,Bihar,206,Madhubani,bihar|madhubani,,,,,,,,,,10-0206
+10,Bihar,207,Munger,bihar|munger,,,,,,,,,,10-0207
+10,Bihar,208,Muzaffarpur,bihar|muzaffarpur,2011 Census baseline,4801062.0,90.1,9.9,63.43,3172.0,1514.0,NITI ADP/Census 2011,Official Baseline,10-0208
+10,Bihar,209,Nalanda,bihar|nalanda,,,,,,,,,,10-0209
+10,Bihar,210,Nawada,bihar|nawada,,,,,,,,,,10-0210
+10,Bihar,211,Pashchim Champaran,bihar|pashchim champaran,,,,,,,,,,10-0211
+10,Bihar,212,Patna,bihar|patna,2011 Census baseline,5838465.0,55.9,44.1,70.68,3202.0,1823.0,Census of India 2011,Official Baseline,10-0212
+10,Bihar,213,Purbi Champaran,bihar|purbi champaran,,,,,,,,,,10-0213
+10,Bihar,214,Purnia,bihar|purnia,,,,,,,,,,10-0214
+10,Bihar,215,Rohtas,bihar|rohtas,,,,,,,,,,10-0215
+10,Bihar,216,Saharsa,bihar|saharsa,,,,,,,,,,10-0216
+10,Bihar,217,Samastipur,bihar|samastipur,,,,,,,,,,10-0217
+10,Bihar,218,Saran,bihar|saran,,,,,,,,,,10-0218
+10,Bihar,219,Sheikhpura,bihar|sheikhpura,,,,,,,,,,10-0219
+10,Bihar,220,Sheohar,bihar|sheohar,,,,,,,,,,10-0220
+10,Bihar,221,Sitamarhi,bihar|sitamarhi,,,,,,,,,,10-0221
+10,Bihar,222,Siwan,bihar|siwan,,,,,,,,,,10-0222
+10,Bihar,223,Supaul,bihar|supaul,,,,,,,,,,10-0223
+10,Bihar,224,Vaishali,bihar|vaishali,,,,,,,,,,10-0224
+10,Bihar,611,Arwal,bihar|arwal,,,,,,,,,,10-0611
+11,Sikkim,225,Gangtok,sikkim|gangtok,,,,,,,,,,11-0225
+11,Sikkim,226,Mangan,sikkim|mangan,,,,,,,,,,11-0226
+11,Sikkim,227,Namchi,sikkim|namchi,,,,,,,,,,11-0227
+11,Sikkim,228,Gyalshing,sikkim|gyalshing,,,,,,,,,,11-0228
+11,Sikkim,741,Pakyong,sikkim|pakyong,,,,,,,,,,11-0741
+11,Sikkim,742,Soreng,sikkim|soreng,,,,,,,,,,11-0742
+12,Arunachal Pradesh,229,Changlang,arunachal pradesh|changlang,,,,,,,,,,12-0229
+12,Arunachal Pradesh,230,Dibang Valley,arunachal pradesh|dibang valley,,,,,,,,,,12-0230
+12,Arunachal Pradesh,231,East Kameng,arunachal pradesh|east kameng,,,,,,,,,,12-0231
+12,Arunachal Pradesh,232,East Siang,arunachal pradesh|east siang,,,,,,,,,,12-0232
+12,Arunachal Pradesh,233,Kurung Kumey,arunachal pradesh|kurung kumey,,,,,,,,,,12-0233
+12,Arunachal Pradesh,234,Lohit,arunachal pradesh|lohit,,,,,,,,,,12-0234
+12,Arunachal Pradesh,235,Lower Dibang Valley,arunachal pradesh|lower dibang valley,,,,,,,,,,12-0235
+12,Arunachal Pradesh,236,Lower Subansiri,arunachal pradesh|lower subansiri,,,,,,,,,,12-0236
+12,Arunachal Pradesh,237,Papum Pare,arunachal pradesh|papum pare,2011 Census baseline,176573.0,42.1,57.9,79.95,2875.0,61.0,Census of India 2011,Official Baseline,12-0237
+12,Arunachal Pradesh,238,Tawang,arunachal pradesh|tawang,,,,,,,,,,12-0238
+12,Arunachal Pradesh,239,Tirap,arunachal pradesh|tirap,,,,,,,,,,12-0239
+12,Arunachal Pradesh,240,Upper Siang,arunachal pradesh|upper siang,,,,,,,,,,12-0240
+12,Arunachal Pradesh,241,Upper Subansiri,arunachal pradesh|upper subansiri,,,,,,,,,,12-0241
+12,Arunachal Pradesh,242,West Kameng,arunachal pradesh|west kameng,,,,,,,,,,12-0242
+12,Arunachal Pradesh,243,West Siang,arunachal pradesh|west siang,,,,,,,,,,12-0243
+12,Arunachal Pradesh,628,Anjaw,arunachal pradesh|anjaw,,,,,,,,,,12-0628
+12,Arunachal Pradesh,666,Longding,arunachal pradesh|longding,,,,,,,,,,12-0666
+12,Arunachal Pradesh,677,Kra Daadi,arunachal pradesh|kra daadi,,,,,,,,,,12-0677
+12,Arunachal Pradesh,678,Namsai,arunachal pradesh|namsai,2011 Census baseline,95950.0,86.8,13.2,54.4,1587.0,60.0,NITI ADP/Census 2011,Official Baseline,12-0678
+12,Arunachal Pradesh,679,Siang,arunachal pradesh|siang,,,,,,,,,,12-0679
+12,Arunachal Pradesh,718,Kamle,arunachal pradesh|kamle,,,,,,,,,,12-0718
+12,Arunachal Pradesh,719,Lower Siang,arunachal pradesh|lower siang,,,,,,,,,,12-0719
+12,Arunachal Pradesh,723,Pakke Kessang,arunachal pradesh|pakke kessang,,,,,,,,,,12-0723
+12,Arunachal Pradesh,724,Leparada,arunachal pradesh|leparada,,,,,,,,,,12-0724
+12,Arunachal Pradesh,725,Shi Yomi,arunachal pradesh|shi yomi,,,,,,,,,,12-0725
+12,Arunachal Pradesh,786,Keyi Panyor,arunachal pradesh|keyi panyor,,,,,,,,,,12-0786
+12,Arunachal Pradesh,787,Bichom,arunachal pradesh|bichom,,,,,,,,,,12-0787
+13,Nagaland,244,Dimapur,nagaland|dimapur,,,,,,,,,,13-0244
+13,Nagaland,245,Kohima,nagaland|kohima,,,,,,,,,,13-0245
+13,Nagaland,246,Mokokchung,nagaland|mokokchung,,,,,,,,,,13-0246
+13,Nagaland,247,Mon,nagaland|mon,2011 Census baseline,250260.0,87.4,12.6,56.99,1786.0,140.0,NITI ADP/Census 2011,Official Baseline,13-0247
+13,Nagaland,248,Phek,nagaland|phek,,,,,,,,,,13-0248
+13,Nagaland,249,Tuensang,nagaland|tuensang,2011 Census baseline,196596.0,81.3,18.7,73.08,2536.0,78.0,NITI ADP/Census 2011,Official Baseline,13-0249
+13,Nagaland,250,Wokha,nagaland|wokha,,,,,,,,,,13-0250
+13,Nagaland,251,Zunheboto,nagaland|zunheboto,,,,,,,,,,13-0251
+13,Nagaland,613,Peren,nagaland|peren,,,,,,,,,,13-0613
+13,Nagaland,614,Kiphire,nagaland|kiphire,2011 Census baseline,74004.0,77.8,22.2,69.54,1130.0,65.0,NITI ADP/Census 2011,Official Baseline,13-0614
+13,Nagaland,615,Longleng,nagaland|longleng,,,,,,,,,,13-0615
+13,Nagaland,736,Noklak,nagaland|noklak,,,,,,,,,,13-0736
+13,Nagaland,757,Tseminyu,nagaland|tseminyu,,,,,,,,,,13-0757
+13,Nagaland,758,Chumoukedima,nagaland|chumoukedima,,,,,,,,,,13-0758
+13,Nagaland,764,Niuland,nagaland|niuland,,,,,,,,,,13-0764
+13,Nagaland,765,Shamator,nagaland|shamator,,,,,,,,,,13-0765
+13,Nagaland,788,Meluri,nagaland|meluri,,,,,,,,,,13-0788
+14,Manipur,252,Bishnupur,manipur|bishnupur,,,,,,,,,,14-0252
+14,Manipur,253,Chandel,manipur|chandel,2011 Census baseline,144182.0,83.1,16.9,71.11,3313.0,43.0,NITI ADP/Census 2011,Official Baseline,14-0253
+14,Manipur,254,Churachandpur,manipur|churachandpur,,,,,,,,,,14-0254
+14,Manipur,255,Imphal East,manipur|imphal east,,,,,,,,,,14-0255
+14,Manipur,256,Imphal West,manipur|imphal west,,,,,,,,,,14-0256
+14,Manipur,257,Senapati,manipur|senapati,,,,,,,,,,14-0257
+14,Manipur,258,Tamenglong,manipur|tamenglong,,,,,,,,,,14-0258
+14,Manipur,259,Thoubal,manipur|thoubal,2011 Census baseline,422168.0,64.5,35.5,74.47,514.0,821.0,NITI ADP/Census 2011,Official Baseline,14-0259
+14,Manipur,260,Ukhrul,manipur|ukhrul,,,,,,,,,,14-0260
+14,Manipur,711,Kakching,manipur|kakching,,,,,,,,,,14-0711
+14,Manipur,712,Kangpokpi,manipur|kangpokpi,,,,,,,,,,14-0712
+14,Manipur,713,Jiribam,manipur|jiribam,,,,,,,,,,14-0713
+14,Manipur,714,Noney,manipur|noney,,,,,,,,,,14-0714
+14,Manipur,715,Pherzawl,manipur|pherzawl,,,,,,,,,,14-0715
+14,Manipur,716,Tengnoupal,manipur|tengnoupal,,,,,,,,,,14-0716
+14,Manipur,717,Kamjong,manipur|kamjong,,,,,,,,,,14-0717
+15,Mizoram,261,Aizawl,mizoram|aizawl,,,,,,,,,,15-0261
+15,Mizoram,262,Champhai,mizoram|champhai,,,,,,,,,,15-0262
+15,Mizoram,263,Kolasib,mizoram|kolasib,,,,,,,,,,15-0263
+15,Mizoram,264,Lawngtlai,mizoram|lawngtlai,,,,,,,,,,15-0264
+15,Mizoram,265,Lunglei,mizoram|lunglei,,,,,,,,,,15-0265
+15,Mizoram,266,Mamit,mizoram|mamit,2011 Census baseline,86364.0,82.8,17.2,84.93,3025.0,29.0,NITI ADP/Census 2011,Official Baseline,15-0266
+15,Mizoram,267,Siaha,mizoram|siaha,,,,,,,,,,15-0267
+15,Mizoram,268,Serchhip,mizoram|serchhip,,,,,,,,,,15-0268
+15,Mizoram,726,Hnahthial,mizoram|hnahthial,,,,,,,,,,15-0726
+15,Mizoram,727,Saitual,mizoram|saitual,,,,,,,,,,15-0727
+15,Mizoram,728,Khawzawl,mizoram|khawzawl,,,,,,,,,,15-0728
+16,Tripura,269,Dhalai,tripura|dhalai,2011 Census baseline,378230.0,89.3,10.7,85.72,2400.0,157.0,NITI ADP/Census 2011,Official Baseline,16-0269
+16,Tripura,270,North Tripura,tripura|north tripura,,,,,,,,,,16-0270
+16,Tripura,271,South Tripura,tripura|south tripura,,,,,,,,,,16-0271
+16,Tripura,272,West Tripura,tripura|west tripura,,,,,,,,,,16-0272
+16,Tripura,652,Khowai,tripura|khowai,,,,,,,,,,16-0652
+16,Tripura,653,Sepahijala,tripura|sepahijala,,,,,,,,,,16-0653
+16,Tripura,654,Gomati,tripura|gomati,,,,,,,,,,16-0654
+16,Tripura,655,Unakoti,tripura|unakoti,,,,,,,,,,16-0655
+17,Meghalaya,273,East Garo Hills,meghalaya|east garo hills,,,,,,,,,,17-0273
+17,Meghalaya,274,East Khasi Hills,meghalaya|east khasi hills,,,,,,,,,,17-0274
+17,Meghalaya,275,West Jaintia Hills,meghalaya|west jaintia hills,,,,,,,,,,17-0275
+17,Meghalaya,276,Ri Bhoi,meghalaya|ri bhoi,,,,,,,,,,17-0276
+17,Meghalaya,277,South Garo Hills,meghalaya|south garo hills,,,,,,,,,,17-0277
+17,Meghalaya,278,West Garo Hills,meghalaya|west garo hills,,,,,,,,,,17-0278
+17,Meghalaya,279,West Khasi Hills,meghalaya|west khasi hills,,,,,,,,,,17-0279
+17,Meghalaya,656,North Garo Hills,meghalaya|north garo hills,,,,,,,,,,17-0656
+17,Meghalaya,657,East Jaintia Hills,meghalaya|east jaintia hills,,,,,,,,,,17-0657
+17,Meghalaya,658,South West Khasi Hills,meghalaya|south west khasi hills,,,,,,,,,,17-0658
+17,Meghalaya,663,South West Garo Hills,meghalaya|south west garo hills,,,,,,,,,,17-0663
+17,Meghalaya,740,Eastern West Khasi Hills,meghalaya|eastern west khasi hills,,,,,,,,,,17-0740
+18,Assam,280,Barpeta,assam|barpeta,2011 Census baseline,1693622.0,91.3,8.7,63.81,3245.0,522.0,NITI ADP/Census 2011,Official Baseline,18-0280
+18,Assam,281,Bongaigaon,assam|bongaigaon,,,,,,,,,,18-0281
+18,Assam,282,Cachar,assam|cachar,,,,,,,,,,18-0282
+18,Assam,283,Darrang,assam|darrang,2011 Census baseline,928500.0,94.0,6.0,63.08,1585.0,586.0,NITI ADP/Census 2011,Official Baseline,18-0283
+18,Assam,284,Dhemaji,assam|dhemaji,,,,,,,,,,18-0284
+18,Assam,285,Dhubri,assam|dhubri,2011 Census baseline,1949258.0,89.5,10.5,58.34,2838.0,687.0,NITI ADP/Census 2011,Official Baseline,18-0285
+18,Assam,286,Dibrugarh,assam|dibrugarh,,,,,,,,,,18-0286
+18,Assam,287,Goalpara,assam|goalpara,,,,,,,,,,18-0287
+18,Assam,288,Golaghat,assam|golaghat,,,,,,,,,,18-0288
+18,Assam,289,Hailakandi,assam|hailakandi,,,,,,,,,,18-0289
+18,Assam,290,Jorhat,assam|jorhat,,,,,,,,,,18-0290
+18,Assam,291,Kamrup,assam|kamrup,,,,,,,,,,18-0291
+18,Assam,292,Karbi Anglong,assam|karbi anglong,,,,,,,,,,18-0292
+18,Assam,293,Sribhumi,assam|sribhumi,,,,,,,,,,18-0293
+18,Assam,294,Kokrajhar,assam|kokrajhar,,,,,,,,,,18-0294
+18,Assam,295,Lakhimpur,assam|lakhimpur,,,,,,,,,,18-0295
+18,Assam,296,Marigaon,assam|marigaon,,,,,,,,,,18-0296
+18,Assam,297,Nagaon,assam|nagaon,,,,,,,,,,18-0297
+18,Assam,298,Nalbari,assam|nalbari,,,,,,,,,,18-0298
+18,Assam,299,Dima Hasao,assam|dima hasao,,,,,,,,,,18-0299
+18,Assam,300,Sivasagar,assam|sivasagar,,,,,,,,,,18-0300
+18,Assam,301,Sonitpur,assam|sonitpur,,,,,,,,,,18-0301
+18,Assam,302,Tinsukia,assam|tinsukia,,,,,,,,,,18-0302
+18,Assam,612,Chirang,assam|chirang,,,,,,,,,,18-0612
+18,Assam,616,Baksa,assam|baksa,2011 Census baseline,950075.0,98.7,1.3,69.25,2457.0,387.0,NITI ADP/Census 2011,Official Baseline,18-0616
+18,Assam,617,Udalguri,assam|udalguri,,,,,,,,,,18-0617
+18,Assam,618,Kamrup Metro,assam|kamrup metro,,,,,,,,,,18-0618
+18,Assam,705,Biswanath,assam|biswanath,,,,,,,,,,18-0705
+18,Assam,706,Majuli,assam|majuli,,,,,,,,,,18-0706
+18,Assam,707,South Salmara Mancachar,assam|south salmara mancachar,,,,,,,,,,18-0707
+18,Assam,708,Charaideo,assam|charaideo,,,,,,,,,,18-0708
+18,Assam,709,Hojai,assam|hojai,,,,,,,,,,18-0709
+18,Assam,710,West Karbi Anglong,assam|west karbi anglong,,,,,,,,,,18-0710
+18,Assam,739,Bajali,assam|bajali,,,,,,,,,,18-0739
+18,Assam,756,Tamulpur,assam|tamulpur,,,,,,,,,,18-0756
+19,West Bengal,303,North 24 Parganas,west bengal|north 24 parganas,,,,,,,,,,19-0303
+19,West Bengal,304,South 24 Parganas,west bengal|south 24 parganas,,,,,,,,,,19-0304
+19,West Bengal,305,Bankura,west bengal|bankura,,,,,,,,,,19-0305
+19,West Bengal,306,Purba Bardhaman,west bengal|purba bardhaman,,,,,,,,,,19-0306
+19,West Bengal,307,Birbhum,west bengal|birbhum,,,,,,,,,,19-0307
+19,West Bengal,308,Cooch Behar,west bengal|cooch behar,,,,,,,,,,19-0308
+19,West Bengal,309,Darjeeling,west bengal|darjeeling,,,,,,,,,,19-0309
+19,West Bengal,310,Dakshin Dinajpur,west bengal|dakshin dinajpur,,,,,,,,,,19-0310
+19,West Bengal,311,Uttar Dinajpur,west bengal|uttar dinajpur,,,,,,,,,,19-0311
+19,West Bengal,312,Hooghly,west bengal|hooghly,,,,,,,,,,19-0312
+19,West Bengal,313,Howrah,west bengal|howrah,,,,,,,,,,19-0313
+19,West Bengal,314,Jalpaiguri,west bengal|jalpaiguri,,,,,,,,,,19-0314
+19,West Bengal,316,Malda,west bengal|malda,,,,,,,,,,19-0316
+19,West Bengal,317,Purba Medinipur,west bengal|purba medinipur,,,,,,,,,,19-0317
+19,West Bengal,318,Paschim Medinipur,west bengal|paschim medinipur,,,,,,,,,,19-0318
+19,West Bengal,319,Murshidabad,west bengal|murshidabad,,,,,,,,,,19-0319
+19,West Bengal,320,Nadia,west bengal|nadia,,,,,,,,,,19-0320
+19,West Bengal,321,Purulia,west bengal|purulia,,,,,,,,,,19-0321
+19,West Bengal,664,Alipurduar,west bengal|alipurduar,,,,,,,,,,19-0664
+19,West Bengal,702,Kalimpong,west bengal|kalimpong,,,,,,,,,,19-0702
+19,West Bengal,703,Jhargram,west bengal|jhargram,,,,,,,,,,19-0703
+19,West Bengal,704,Paschim Bardhaman,west bengal|paschim bardhaman,,,,,,,,,,19-0704
+20,Jharkhand,322,Bokaro,jharkhand|bokaro,2011 Census baseline,2062330.0,52.3,47.7,72.01,2883.0,715.0,NITI ADP/Census 2011,Official Baseline,20-0322
+20,Jharkhand,323,Chatra,jharkhand|chatra,,,,,,,,,,20-0323
+20,Jharkhand,324,Deoghar,jharkhand|deoghar,,,,,,,,,,20-0324
+20,Jharkhand,325,Dhanbad,jharkhand|dhanbad,,,,,,,,,,20-0325
+20,Jharkhand,326,Dumka,jharkhand|dumka,,,,,,,,,,20-0326
+20,Jharkhand,327,East Singhbum,jharkhand|east singhbum,,,,,,,,,,20-0327
+20,Jharkhand,328,Garhwa,jharkhand|garhwa,,,,,,,,,,20-0328
+20,Jharkhand,329,Giridih,jharkhand|giridih,,,,,,,,,,20-0329
+20,Jharkhand,330,Godda,jharkhand|godda,,,,,,,,,,20-0330
+20,Jharkhand,331,Gumla,jharkhand|gumla,,,,,,,,,,20-0331
+20,Jharkhand,332,Hazaribagh,jharkhand|hazaribagh,,,,,,,,,,20-0332
+20,Jharkhand,333,Jamtara,jharkhand|jamtara,,,,,,,,,,20-0333
+20,Jharkhand,334,Koderma,jharkhand|koderma,,,,,,,,,,20-0334
+20,Jharkhand,335,Latehar,jharkhand|latehar,,,,,,,,,,20-0335
+20,Jharkhand,336,Lohardaga,jharkhand|lohardaga,,,,,,,,,,20-0336
+20,Jharkhand,337,Pakur,jharkhand|pakur,,,,,,,,,,20-0337
+20,Jharkhand,338,Palamu,jharkhand|palamu,,,,,,,,,,20-0338
+20,Jharkhand,339,Ranchi,jharkhand|ranchi,2011 Census baseline,2914253.0,56.9,43.1,76.06,5097.0,572.0,Census of India 2011,Official Baseline,20-0339
+20,Jharkhand,340,Sahebganj,jharkhand|sahebganj,,,,,,,,,,20-0340
+20,Jharkhand,341,Saraikela Kharsawan,jharkhand|saraikela kharsawan,,,,,,,,,,20-0341
+20,Jharkhand,342,Simdega,jharkhand|simdega,,,,,,,,,,20-0342
+20,Jharkhand,343,West Singhbhum,jharkhand|west singhbhum,,,,,,,,,,20-0343
+20,Jharkhand,606,Khunti,jharkhand|khunti,,,,,,,,,,20-0606
+20,Jharkhand,607,Ramgarh,jharkhand|ramgarh,,,,,,,,,,20-0607
+21,Odisha,344,Angul,odisha|angul,,,,,,,,,,21-0344
+21,Odisha,345,Balangir,odisha|balangir,2011 Census baseline,1648997.0,88.02,11.98,64.7,6575.0,251.0,NITI ADP/Census 2011,Official Baseline,21-0345
+21,Odisha,346,Balasore,odisha|balasore,,,,,,,,,,21-0346
+21,Odisha,347,Bargarh,odisha|bargarh,,,,,,,,,,21-0347
+21,Odisha,348,Bhadrak,odisha|bhadrak,,,,,,,,,,21-0348
+21,Odisha,349,Boudh,odisha|boudh,,,,,,,,,,21-0349
+21,Odisha,350,Cuttack,odisha|cuttack,2011 Census baseline,2624470.0,72.03,27.97,85.53,3932.0,667.0,Census of India 2011,Official Baseline,21-0350
+21,Odisha,351,Deogarh,odisha|deogarh,,,,,,,,,,21-0351
+21,Odisha,352,Dhenkanal,odisha|dhenkanal,,,,,,,,,,21-0352
+21,Odisha,353,Gajapati,odisha|gajapati,,,,,,,,,,21-0353
+21,Odisha,354,Ganjam,odisha|ganjam,,,,,,,,,,21-0354
+21,Odisha,355,Jagatsinghapur,odisha|jagatsinghapur,,,,,,,,,,21-0355
+21,Odisha,356,Jajpur,odisha|jajpur,,,,,,,,,,21-0356
+21,Odisha,357,Jharsuguda,odisha|jharsuguda,,,,,,,,,,21-0357
+21,Odisha,358,Kalahandi,odisha|kalahandi,2011 Census baseline,1576869.0,92.26,7.74,59.22,7920.0,199.0,NITI ADP/Census 2011,Official Baseline,21-0358
+21,Odisha,359,Kandhamal,odisha|kandhamal,2011 Census baseline,733110.0,89.97,10.03,64.13,8021.0,91.0,NITI ADP/Census 2011,Official Baseline,21-0359
+21,Odisha,360,Kendrapara,odisha|kendrapara,,,,,,,,,,21-0360
+21,Odisha,361,Keonjhar,odisha|keonjhar,,,,,,,,,,21-0361
+21,Odisha,362,Khordha,odisha|khordha,2011 Census baseline,2251673.0,51.84,48.16,86.88,2813.0,800.0,Census of India 2011,Official Baseline,21-0362
+21,Odisha,363,Koraput,odisha|koraput,2011 Census baseline,1379647.0,84.39,15.61,49.21,8807.0,157.0,NITI ADP/Census 2011,Official Baseline,21-0363
+21,Odisha,364,Malkangiri,odisha|malkangiri,2011 Census baseline,613192.0,91.21,8.79,48.54,5791.0,106.0,NITI ADP/Census 2011,Official Baseline,21-0364
+21,Odisha,365,Mayurbhanj,odisha|mayurbhanj,,,,,,,,,,21-0365
+21,Odisha,366,Nabarangpur,odisha|nabarangpur,2011 Census baseline,1220946.0,92.83,7.17,46.43,5291.0,231.0,NITI ADP/Census 2011,Official Baseline,21-0366
+21,Odisha,367,Nayagarh,odisha|nayagarh,,,,,,,,,,21-0367
+21,Odisha,368,Nuapada,odisha|nuapada,2011 Census baseline,610382.0,94.42,5.58,57.35,3852.0,158.0,NITI ADP/Census 2011,Official Baseline,21-0368
+21,Odisha,369,Puri,odisha|puri,,,,,,,,,,21-0369
+21,Odisha,370,Rayagada,odisha|rayagada,2011 Census baseline,967911.0,84.82,15.18,49.76,7073.0,137.0,NITI ADP/Census 2011,Official Baseline,21-0370
+21,Odisha,371,Sambalpur,odisha|sambalpur,,,,,,,,,,21-0371
+21,Odisha,372,Sonepur,odisha|sonepur,,,,,,,,,,21-0372
+21,Odisha,373,Sundargarh,odisha|sundargarh,,,,,,,,,,21-0373
+22,Chhattisgarh,374,Bastar,chhattisgarh|bastar,2011 Census baseline,1413199.0,86.2,13.8,54.4,10755.0,131.0,NITI ADP/Census 2011,Official Baseline,22-0374
+22,Chhattisgarh,375,Bilaspur,chhattisgarh|bilaspur,,,,,,,,,,22-0375
+22,Chhattisgarh,376,Dakshin Bastar Dantewada,chhattisgarh|dakshin bastar dantewada,,,,,,,,,,22-0376
+22,Chhattisgarh,377,Dhamtari,chhattisgarh|dhamtari,,,,,,,,,,22-0377
+22,Chhattisgarh,378,Durg,chhattisgarh|durg,,,,,,,,,,22-0378
+22,Chhattisgarh,379,Janjgir-Champa,chhattisgarh|janjgir-champa,,,,,,,,,,22-0379
+22,Chhattisgarh,380,Jashpur,chhattisgarh|jashpur,,,,,,,,,,22-0380
+22,Chhattisgarh,381,Uttar Bastar Kanker,chhattisgarh|uttar bastar kanker,,,,,,,,,,22-0381
+22,Chhattisgarh,382,Kabeerdham,chhattisgarh|kabeerdham,,,,,,,,,,22-0382
+22,Chhattisgarh,383,Korba,chhattisgarh|korba,,,,,,,,,,22-0383
+22,Chhattisgarh,384,Korea,chhattisgarh|korea,,,,,,,,,,22-0384
+22,Chhattisgarh,385,Mahasamund,chhattisgarh|mahasamund,,,,,,,,,,22-0385
+22,Chhattisgarh,386,Raigarh,chhattisgarh|raigarh,,,,,,,,,,22-0386
+22,Chhattisgarh,387,Raipur,chhattisgarh|raipur,2011 Census baseline,4063872.0,51.0,49.0,75.56,13083.0,311.0,Census of India 2011,Official Baseline,22-0387
+22,Chhattisgarh,388,Rajnandgaon,chhattisgarh|rajnandgaon,,,,,,,,,,22-0388
+22,Chhattisgarh,389,Surguja,chhattisgarh|surguja,,,,,,,,,,22-0389
+22,Chhattisgarh,636,Bijapur,chhattisgarh|bijapur,,,,,,,,,,22-0636
+22,Chhattisgarh,637,Narayanpur,chhattisgarh|narayanpur,,,,,,,,,,22-0637
+22,Chhattisgarh,642,Sukma,chhattisgarh|sukma,,,,,,,,,,22-0642
+22,Chhattisgarh,643,Kondagaon,chhattisgarh|kondagaon,,,,,,,,,,22-0643
+22,Chhattisgarh,644,Balodabazar-Bhatapara,chhattisgarh|balodabazar-bhatapara,,,,,,,,,,22-0644
+22,Chhattisgarh,645,Gariyaband,chhattisgarh|gariyaband,,,,,,,,,,22-0645
+22,Chhattisgarh,646,Balod,chhattisgarh|balod,,,,,,,,,,22-0646
+22,Chhattisgarh,647,Mungeli,chhattisgarh|mungeli,,,,,,,,,,22-0647
+22,Chhattisgarh,648,Surajpur,chhattisgarh|surajpur,,,,,,,,,,22-0648
+22,Chhattisgarh,649,Balrampur-Ramanujganj,chhattisgarh|balrampur-ramanujganj,,,,,,,,,,22-0649
+22,Chhattisgarh,650,Bemetara,chhattisgarh|bemetara,,,,,,,,,,22-0650
+22,Chhattisgarh,734,Gaurela-Pendra-Marwahi,chhattisgarh|gaurela-pendra-marwahi,,,,,,,,,,22-0734
+22,Chhattisgarh,759,Khairagarh-Chhuikhadan-Gandai,chhattisgarh|khairagarh-chhuikhadan-gandai,,,,,,,,,,22-0759
+22,Chhattisgarh,760,Manendragarh-Chirmiri-Bharatpur(M C B),chhattisgarh|manendragarh-chirmiri-bharatpur(m c b),,,,,,,,,,22-0760
+22,Chhattisgarh,761,Mohla-Manpur-Ambagarh Chouki,chhattisgarh|mohla-manpur-ambagarh chouki,,,,,,,,,,22-0761
+22,Chhattisgarh,762,Sakti,chhattisgarh|sakti,,,,,,,,,,22-0762
+22,Chhattisgarh,763,Sarangarh-Bilaigarh,chhattisgarh|sarangarh-bilaigarh,,,,,,,,,,22-0763
+23,Madhya Pradesh,390,Anuppur,madhya pradesh|anuppur,,,,,,,,,,23-0390
+23,Madhya Pradesh,391,Ashoknagar,madhya pradesh|ashoknagar,,,,,,,,,,23-0391
+23,Madhya Pradesh,392,Balaghat,madhya pradesh|balaghat,,,,,,,,,,23-0392
+23,Madhya Pradesh,393,Barwani,madhya pradesh|barwani,2011 Census baseline,1385881.0,85.0,15.0,49.08,5427.0,255.0,NITI ADP/Census 2011,Official Baseline,23-0393
+23,Madhya Pradesh,394,Betul,madhya pradesh|betul,,,,,,,,,,23-0394
+23,Madhya Pradesh,395,Bhind,madhya pradesh|bhind,,,,,,,,,,23-0395
+23,Madhya Pradesh,396,Bhopal,madhya pradesh|bhopal,2011 Census baseline,2371022.0,19.1,80.9,80.37,2772.0,855.0,Census of India 2011,Official Baseline,23-0396
+23,Madhya Pradesh,397,Burhanpur,madhya pradesh|burhanpur,,,,,,,,,,23-0397
+23,Madhya Pradesh,398,Chhatarpur,madhya pradesh|chhatarpur,,,,,,,,,,23-0398
+23,Madhya Pradesh,399,Chhindwara,madhya pradesh|chhindwara,,,,,,,,,,23-0399
+23,Madhya Pradesh,400,Damoh,madhya pradesh|damoh,,,,,,,,,,23-0400
+23,Madhya Pradesh,401,Datia,madhya pradesh|datia,,,,,,,,,,23-0401
+23,Madhya Pradesh,402,Dewas,madhya pradesh|dewas,,,,,,,,,,23-0402
+23,Madhya Pradesh,403,Dhar,madhya pradesh|dhar,,,,,,,,,,23-0403
+23,Madhya Pradesh,404,Dindori,madhya pradesh|dindori,,,,,,,,,,23-0404
+23,Madhya Pradesh,405,Khandwa (East Nimar),madhya pradesh|khandwa (east nimar),,,,,,,,,,23-0405
+23,Madhya Pradesh,406,Guna,madhya pradesh|guna,,,,,,,,,,23-0406
+23,Madhya Pradesh,407,Gwalior,madhya pradesh|gwalior,,,,,,,,,,23-0407
+23,Madhya Pradesh,408,Harda,madhya pradesh|harda,,,,,,,,,,23-0408
+23,Madhya Pradesh,409,Narmadapuram,madhya pradesh|narmadapuram,,,,,,,,,,23-0409
+23,Madhya Pradesh,410,Indore,madhya pradesh|indore,,,,,,,,,,23-0410
+23,Madhya Pradesh,411,Jabalpur,madhya pradesh|jabalpur,,,,,,,,,,23-0411
+23,Madhya Pradesh,412,Jhabua,madhya pradesh|jhabua,,,,,,,,,,23-0412
+23,Madhya Pradesh,413,Katni,madhya pradesh|katni,,,,,,,,,,23-0413
+23,Madhya Pradesh,414,Khargone (West Nimar),madhya pradesh|khargone (west nimar),,,,,,,,,,23-0414
+23,Madhya Pradesh,415,Mandla,madhya pradesh|mandla,,,,,,,,,,23-0415
+23,Madhya Pradesh,416,Mandsaur,madhya pradesh|mandsaur,,,,,,,,,,23-0416
+23,Madhya Pradesh,417,Morena,madhya pradesh|morena,,,,,,,,,,23-0417
+23,Madhya Pradesh,418,Narsimhapur,madhya pradesh|narsimhapur,,,,,,,,,,23-0418
+23,Madhya Pradesh,419,Neemuch,madhya pradesh|neemuch,,,,,,,,,,23-0419
+23,Madhya Pradesh,420,Panna,madhya pradesh|panna,,,,,,,,,,23-0420
+23,Madhya Pradesh,421,Raisen,madhya pradesh|raisen,,,,,,,,,,23-0421
+23,Madhya Pradesh,422,Rajgarh,madhya pradesh|rajgarh,,,,,,,,,,23-0422
+23,Madhya Pradesh,423,Ratlam,madhya pradesh|ratlam,,,,,,,,,,23-0423
+23,Madhya Pradesh,424,Rewa,madhya pradesh|rewa,,,,,,,,,,23-0424
+23,Madhya Pradesh,425,Sagar,madhya pradesh|sagar,,,,,,,,,,23-0425
+23,Madhya Pradesh,426,Satna,madhya pradesh|satna,,,,,,,,,,23-0426
+23,Madhya Pradesh,427,Sehore,madhya pradesh|sehore,,,,,,,,,,23-0427
+23,Madhya Pradesh,428,Seoni,madhya pradesh|seoni,,,,,,,,,,23-0428
+23,Madhya Pradesh,429,Shahdol,madhya pradesh|shahdol,,,,,,,,,,23-0429
+23,Madhya Pradesh,430,Shajapur,madhya pradesh|shajapur,,,,,,,,,,23-0430
+23,Madhya Pradesh,431,Sheopur,madhya pradesh|sheopur,,,,,,,,,,23-0431
+23,Madhya Pradesh,432,Shivpuri,madhya pradesh|shivpuri,,,,,,,,,,23-0432
+23,Madhya Pradesh,433,Sidhi,madhya pradesh|sidhi,,,,,,,,,,23-0433
+23,Madhya Pradesh,434,Tikamgarh,madhya pradesh|tikamgarh,,,,,,,,,,23-0434
+23,Madhya Pradesh,435,Ujjain,madhya pradesh|ujjain,,,,,,,,,,23-0435
+23,Madhya Pradesh,436,Umaria,madhya pradesh|umaria,,,,,,,,,,23-0436
+23,Madhya Pradesh,437,Vidisha,madhya pradesh|vidisha,,,,,,,,,,23-0437
+23,Madhya Pradesh,638,Singrauli,madhya pradesh|singrauli,,,,,,,,,,23-0638
+23,Madhya Pradesh,639,Alirajpur,madhya pradesh|alirajpur,,,,,,,,,,23-0639
+23,Madhya Pradesh,667,Agar-Malwa,madhya pradesh|agar-malwa,,,,,,,,,,23-0667
+23,Madhya Pradesh,722,Niwari,madhya pradesh|niwari,,,,,,,,,,23-0722
+23,Madhya Pradesh,766,MAUGANJ,madhya pradesh|mauganj,,,,,,,,,,23-0766
+23,Madhya Pradesh,784,Maihar,madhya pradesh|maihar,,,,,,,,,,23-0784
+23,Madhya Pradesh,785,Pandhurna,madhya pradesh|pandhurna,,,,,,,,,,23-0785
+24,Gujarat,438,Ahmedabad,gujarat|ahmedabad,2011 Census baseline,7214225.0,15.9,84.1,85.31,8707.0,829.0,Census of India 2011,Official Baseline,24-0438
+24,Gujarat,439,Amreli,gujarat|amreli,,,,,,,,,,24-0439
+24,Gujarat,440,Anand,gujarat|anand,,,,,,,,,,24-0440
+24,Gujarat,441,Banas Kantha,gujarat|banas kantha,,,,,,,,,,24-0441
+24,Gujarat,442,Bharuch,gujarat|bharuch,,,,,,,,,,24-0442
+24,Gujarat,443,Bhavnagar,gujarat|bhavnagar,,,,,,,,,,24-0443
+24,Gujarat,444,Dangs,gujarat|dangs,,,,,,,,,,24-0444
+24,Gujarat,445,Dahod,gujarat|dahod,2011 Census baseline,2127086.0,91.0,9.0,58.82,3642.0,584.0,NITI ADP/Census 2011,Official Baseline,24-0445
+24,Gujarat,446,Gandhinagar,gujarat|gandhinagar,,,,,,,,,,24-0446
+24,Gujarat,447,Jamnagar,gujarat|jamnagar,,,,,,,,,,24-0447
+24,Gujarat,448,Junagadh,gujarat|junagadh,,,,,,,,,,24-0448
+24,Gujarat,449,Kachchh,gujarat|kachchh,,,,,,,,,,24-0449
+24,Gujarat,450,Kheda,gujarat|kheda,,,,,,,,,,24-0450
+24,Gujarat,451,Mahesana,gujarat|mahesana,,,,,,,,,,24-0451
+24,Gujarat,452,Narmada,gujarat|narmada,2011 Census baseline,590297.0,89.5,10.5,72.31,2749.0,215.0,NITI ADP/Census 2011,Official Baseline,24-0452
+24,Gujarat,453,Navsari,gujarat|navsari,,,,,,,,,,24-0453
+24,Gujarat,454,Panch Mahals,gujarat|panch mahals,,,,,,,,,,24-0454
+24,Gujarat,455,Patan,gujarat|patan,,,,,,,,,,24-0455
+24,Gujarat,456,Porbandar,gujarat|porbandar,,,,,,,,,,24-0456
+24,Gujarat,457,Rajkot,gujarat|rajkot,,,,,,,,,,24-0457
+24,Gujarat,458,Sabar Kantha,gujarat|sabar kantha,,,,,,,,,,24-0458
+24,Gujarat,459,Surat,gujarat|surat,,,,,,,,,,24-0459
+24,Gujarat,460,Surendranagar,gujarat|surendranagar,,,,,,,,,,24-0460
+24,Gujarat,461,Vadodara,gujarat|vadodara,,,,,,,,,,24-0461
+24,Gujarat,462,Valsad,gujarat|valsad,,,,,,,,,,24-0462
+24,Gujarat,641,Tapi,gujarat|tapi,,,,,,,,,,24-0641
+24,Gujarat,668,Chhotaudepur,gujarat|chhotaudepur,,,,,,,,,,24-0668
+24,Gujarat,669,Mahisagar,gujarat|mahisagar,,,,,,,,,,24-0669
+24,Gujarat,672,Arvalli,gujarat|arvalli,,,,,,,,,,24-0672
+24,Gujarat,673,Morbi,gujarat|morbi,,,,,,,,,,24-0673
+24,Gujarat,674,Devbhumi Dwarka,gujarat|devbhumi dwarka,,,,,,,,,,24-0674
+24,Gujarat,675,Gir Somnath,gujarat|gir somnath,,,,,,,,,,24-0675
+24,Gujarat,676,Botad,gujarat|botad,,,,,,,,,,24-0676
+24,Gujarat,789,Vav-Tharad,gujarat|vav-tharad,,,,,,,,,,24-0789
+27,Maharashtra,466,Ahilyanagar,maharashtra|ahilyanagar,,,,,,,,,,27-0466
+27,Maharashtra,467,Akola,maharashtra|akola,,,,,,,,,,27-0467
+27,Maharashtra,468,Amravati,maharashtra|amravati,,,,,,,,,,27-0468
+27,Maharashtra,469,Chhatrapati Sambhajinagar,maharashtra|chhatrapati sambhajinagar,,,,,,,,,,27-0469
+27,Maharashtra,470,Beed,maharashtra|beed,,,,,,,,,,27-0470
+27,Maharashtra,471,Bhandara,maharashtra|bhandara,,,,,,,,,,27-0471
+27,Maharashtra,472,Buldhana,maharashtra|buldhana,,,,,,,,,,27-0472
+27,Maharashtra,473,Chandrapur,maharashtra|chandrapur,,,,,,,,,,27-0473
+27,Maharashtra,474,Dhule,maharashtra|dhule,,,,,,,,,,27-0474
+27,Maharashtra,475,Gadchiroli,maharashtra|gadchiroli,2011 Census baseline,1072942.0,89.0,11.0,74.36,14412.0,74.0,NITI ADP/Census 2011,Official Baseline,27-0475
+27,Maharashtra,476,Gondia,maharashtra|gondia,,,,,,,,,,27-0476
+27,Maharashtra,477,Hingoli,maharashtra|hingoli,,,,,,,,,,27-0477
+27,Maharashtra,478,Jalgaon,maharashtra|jalgaon,,,,,,,,,,27-0478
+27,Maharashtra,479,Jalna,maharashtra|jalna,,,,,,,,,,27-0479
+27,Maharashtra,480,Kolhapur,maharashtra|kolhapur,,,,,,,,,,27-0480
+27,Maharashtra,481,Latur,maharashtra|latur,,,,,,,,,,27-0481
+27,Maharashtra,483,Mumbai Suburban,maharashtra|mumbai suburban,,,,,,,,,,27-0483
+27,Maharashtra,484,Nagpur,maharashtra|nagpur,,,,,,,,,,27-0484
+27,Maharashtra,485,Nanded,maharashtra|nanded,,,,,,,,,,27-0485
+27,Maharashtra,486,Nandurbar,maharashtra|nandurbar,,,,,,,,,,27-0486
+27,Maharashtra,487,Nashik,maharashtra|nashik,,,,,,,,,,27-0487
+27,Maharashtra,488,Dharashiv,maharashtra|dharashiv,,,,,,,,,,27-0488
+27,Maharashtra,489,Parbhani,maharashtra|parbhani,,,,,,,,,,27-0489
+27,Maharashtra,490,Pune,maharashtra|pune,,,,,,,,,,27-0490
+27,Maharashtra,491,Raigad,maharashtra|raigad,,,,,,,,,,27-0491
+27,Maharashtra,492,Ratnagiri,maharashtra|ratnagiri,,,,,,,,,,27-0492
+27,Maharashtra,493,Sangli,maharashtra|sangli,,,,,,,,,,27-0493
+27,Maharashtra,494,Satara,maharashtra|satara,,,,,,,,,,27-0494
+27,Maharashtra,495,Sindhudurg,maharashtra|sindhudurg,,,,,,,,,,27-0495
+27,Maharashtra,496,Solapur,maharashtra|solapur,,,,,,,,,,27-0496
+27,Maharashtra,497,Thane,maharashtra|thane,,,,,,,,,,27-0497
+27,Maharashtra,498,Wardha,maharashtra|wardha,,,,,,,,,,27-0498
+27,Maharashtra,499,Washim,maharashtra|washim,,,,,,,,,,27-0499
+27,Maharashtra,500,Yavatmal,maharashtra|yavatmal,,,,,,,,,,27-0500
+27,Maharashtra,665,Palghar,maharashtra|palghar,,,,,,,,,,27-0665
+28,Andhra Pradesh,502,Ananthapuramu,andhra pradesh|ananthapuramu,,,,,,,,,,28-0502
+28,Andhra Pradesh,503,Chittoor,andhra pradesh|chittoor,,,,,,,,,,28-0503
+28,Andhra Pradesh,504,Y.S.R. Kadapa,andhra pradesh|y.s.r. kadapa,2011 Census baseline,2882469.0,65.0,35.0,67.3,15359.0,188.0,NITI ADP/Census 2011,Official Baseline,28-0504
+28,Andhra Pradesh,505,East Godavari,andhra pradesh|east godavari,,,,,,,,,,28-0505
+28,Andhra Pradesh,506,Guntur,andhra pradesh|guntur,,,,,,,,,,28-0506
+28,Andhra Pradesh,510,Krishna,andhra pradesh|krishna,,,,,,,,,,28-0510
+28,Andhra Pradesh,511,Kurnool,andhra pradesh|kurnool,,,,,,,,,,28-0511
+28,Andhra Pradesh,515,Sri Potti Sriramulu Nellore,andhra pradesh|sri potti sriramulu nellore,,,,,,,,,,28-0515
+28,Andhra Pradesh,517,Prakasam,andhra pradesh|prakasam,,,,,,,,,,28-0517
+28,Andhra Pradesh,519,Srikakulam,andhra pradesh|srikakulam,2011 Census baseline,2703114.0,83.8,16.2,61.74,5837.0,463.0,NITI ADP/Census 2011,Official Baseline,28-0519
+28,Andhra Pradesh,520,Visakhapatnam,andhra pradesh|visakhapatnam,2011 Census baseline,4290589.0,52.6,47.4,66.91,11161.0,384.0,NITI ADP/Census 2011,Official Baseline,28-0520
+28,Andhra Pradesh,521,Vizianagaram,andhra pradesh|vizianagaram,2011 Census baseline,2344474.0,79.1,20.9,58.89,6539.0,359.0,NITI ADP/Census 2011,Official Baseline,28-0521
+28,Andhra Pradesh,523,West Godavari,andhra pradesh|west godavari,,,,,,,,,,28-0523
+28,Andhra Pradesh,743,Parvathipuram Manyam,andhra pradesh|parvathipuram manyam,,,,,,,,,,28-0743
+28,Andhra Pradesh,744,Anakapalli,andhra pradesh|anakapalli,,,,,,,,,,28-0744
+28,Andhra Pradesh,745,Alluri Sitharama Raju,andhra pradesh|alluri sitharama raju,,,,,,,,,,28-0745
+28,Andhra Pradesh,746,Kakinada,andhra pradesh|kakinada,,,,,,,,,,28-0746
+28,Andhra Pradesh,747,Dr. B.R. Ambedkar Konaseema,andhra pradesh|dr. b.r. ambedkar konaseema,,,,,,,,,,28-0747
+28,Andhra Pradesh,748,Eluru,andhra pradesh|eluru,,,,,,,,,,28-0748
+28,Andhra Pradesh,749,Ntr,andhra pradesh|ntr,,,,,,,,,,28-0749
+28,Andhra Pradesh,750,Bapatla,andhra pradesh|bapatla,,,,,,,,,,28-0750
+28,Andhra Pradesh,751,Palnadu,andhra pradesh|palnadu,,,,,,,,,,28-0751
+28,Andhra Pradesh,752,Tirupati,andhra pradesh|tirupati,,,,,,,,,,28-0752
+28,Andhra Pradesh,753,Annamayya,andhra pradesh|annamayya,,,,,,,,,,28-0753
+28,Andhra Pradesh,754,Sri Sathya Sai,andhra pradesh|sri sathya sai,,,,,,,,,,28-0754
+28,Andhra Pradesh,755,Nandyal,andhra pradesh|nandyal,,,,,,,,,,28-0755
+28,Andhra Pradesh,790,Markapuram,andhra pradesh|markapuram,,,,,,,,,,28-0790
+28,Andhra Pradesh,791,Polavaram,andhra pradesh|polavaram,,,,,,,,,,28-0791
+29,Karnataka,524,Bagalkote,karnataka|bagalkote,,,,,,,,,,29-0524
+29,Karnataka,525,Bengaluru Urban,karnataka|bengaluru urban,2011 Census baseline,9621551.0,9.1,90.9,87.67,2196.0,4381.0,Census of India 2011,Official Baseline,29-0525
+29,Karnataka,526,Bengaluru Rural,karnataka|bengaluru rural,,,,,,,,,,29-0526
+29,Karnataka,527,Belagavi,karnataka|belagavi,,,,,,,,,,29-0527
+29,Karnataka,528,Ballari,karnataka|ballari,,,,,,,,,,29-0528
+29,Karnataka,529,Bidar,karnataka|bidar,,,,,,,,,,29-0529
+29,Karnataka,530,Vijayapura,karnataka|vijayapura,,,,,,,,,,29-0530
+29,Karnataka,531,Chamarajanagar,karnataka|chamarajanagar,,,,,,,,,,29-0531
+29,Karnataka,532,Chikkamagaluru,karnataka|chikkamagaluru,,,,,,,,,,29-0532
+29,Karnataka,533,Chitradurga,karnataka|chitradurga,,,,,,,,,,29-0533
+29,Karnataka,534,Dakshina Kannada,karnataka|dakshina kannada,,,,,,,,,,29-0534
+29,Karnataka,535,Davanagere,karnataka|davanagere,,,,,,,,,,29-0535
+29,Karnataka,536,Dharwad,karnataka|dharwad,,,,,,,,,,29-0536
+29,Karnataka,537,Gadag,karnataka|gadag,,,,,,,,,,29-0537
+29,Karnataka,538,Kalaburagi,karnataka|kalaburagi,,,,,,,,,,29-0538
+29,Karnataka,539,Hassan,karnataka|hassan,,,,,,,,,,29-0539
+29,Karnataka,540,Haveri,karnataka|haveri,,,,,,,,,,29-0540
+29,Karnataka,541,Kodagu,karnataka|kodagu,,,,,,,,,,29-0541
+29,Karnataka,542,Kolar,karnataka|kolar,,,,,,,,,,29-0542
+29,Karnataka,543,Koppal,karnataka|koppal,,,,,,,,,,29-0543
+29,Karnataka,544,Mandya,karnataka|mandya,,,,,,,,,,29-0544
+29,Karnataka,545,Mysuru,karnataka|mysuru,,,,,,,,,,29-0545
+29,Karnataka,546,Raichur,karnataka|raichur,2011 Census baseline,1928812.0,74.6,25.4,59.56,8440.0,228.0,NITI ADP/Census 2011,Official Baseline,29-0546
+29,Karnataka,547,Shivamogga,karnataka|shivamogga,,,,,,,,,,29-0547
+29,Karnataka,548,Tumakuru,karnataka|tumakuru,,,,,,,,,,29-0548
+29,Karnataka,549,Udupi,karnataka|udupi,,,,,,,,,,29-0549
+29,Karnataka,550,Uttara Kannada,karnataka|uttara kannada,,,,,,,,,,29-0550
+29,Karnataka,630,Chikkaballapura,karnataka|chikkaballapura,,,,,,,,,,29-0630
+29,Karnataka,631,Bengaluru South,karnataka|bengaluru south,,,,,,,,,,29-0631
+29,Karnataka,635,Yadgir,karnataka|yadgir,,,,,,,,,,29-0635
+29,Karnataka,738,Vijayanagara,karnataka|vijayanagara,,,,,,,,,,29-0738
+30,Goa,551,North Goa,goa|north goa,,,,,,,,,,30-0551
+30,Goa,552,South Goa,goa|south goa,,,,,,,,,,30-0552
+30,Goa,793,Kushavati,goa|kushavati,,,,,,,,,,30-0793
+31,Lakshadweep,553,Lakshadweep District,lakshadweep|lakshadweep district,,,,,,,,,,31-0553
+32,Kerala,554,Alappuzha,kerala|alappuzha,,,,,,,,,,32-0554
+32,Kerala,555,Ernakulam,kerala|ernakulam,,,,,,,,,,32-0555
+32,Kerala,556,Idukki,kerala|idukki,,,,,,,,,,32-0556
+32,Kerala,557,Kannur,kerala|kannur,,,,,,,,,,32-0557
+32,Kerala,558,Kasaragod,kerala|kasaragod,,,,,,,,,,32-0558
+32,Kerala,559,Kollam,kerala|kollam,,,,,,,,,,32-0559
+32,Kerala,560,Kottayam,kerala|kottayam,,,,,,,,,,32-0560
+32,Kerala,561,Kozhikode,kerala|kozhikode,,,,,,,,,,32-0561
+32,Kerala,562,Malappuram,kerala|malappuram,,,,,,,,,,32-0562
+32,Kerala,563,Palakkad,kerala|palakkad,,,,,,,,,,32-0563
+32,Kerala,564,Pathanamthitta,kerala|pathanamthitta,,,,,,,,,,32-0564
+32,Kerala,565,Thiruvananthapuram,kerala|thiruvananthapuram,2011 Census baseline,3301427.0,46.2,53.8,93.02,2192.0,1509.0,Census of India 2011,Official Baseline,32-0565
+32,Kerala,566,Thrissur,kerala|thrissur,,,,,,,,,,32-0566
+32,Kerala,567,Wayanad,kerala|wayanad,2011 Census baseline,817420.0,96.1,3.9,89.03,2131.0,384.0,NITI ADP/Census 2011,Official Baseline,32-0567
+33,Tamil Nadu,568,Chennai,tamil nadu|chennai,2011 Census baseline,4646732.0,0.0,100.0,90.18,175.0,26553.0,Census of India 2011,Official Baseline,33-0568
+33,Tamil Nadu,569,Coimbatore,tamil nadu|coimbatore,,,,,,,,,,33-0569
+33,Tamil Nadu,570,Cuddalore,tamil nadu|cuddalore,,,,,,,,,,33-0570
+33,Tamil Nadu,571,Dharmapuri,tamil nadu|dharmapuri,,,,,,,,,,33-0571
+33,Tamil Nadu,572,Dindigul,tamil nadu|dindigul,,,,,,,,,,33-0572
+33,Tamil Nadu,573,Erode,tamil nadu|erode,,,,,,,,,,33-0573
+33,Tamil Nadu,574,Kancheepuram,tamil nadu|kancheepuram,,,,,,,,,,33-0574
+33,Tamil Nadu,575,Kanniyakumari,tamil nadu|kanniyakumari,,,,,,,,,,33-0575
+33,Tamil Nadu,576,Karur,tamil nadu|karur,,,,,,,,,,33-0576
+33,Tamil Nadu,577,Krishnagiri,tamil nadu|krishnagiri,,,,,,,,,,33-0577
+33,Tamil Nadu,578,Madurai,tamil nadu|madurai,,,,,,,,,,33-0578
+33,Tamil Nadu,579,Nagapattinam,tamil nadu|nagapattinam,,,,,,,,,,33-0579
+33,Tamil Nadu,580,Namakkal,tamil nadu|namakkal,,,,,,,,,,33-0580
+33,Tamil Nadu,581,Perambalur,tamil nadu|perambalur,,,,,,,,,,33-0581
+33,Tamil Nadu,582,Pudukkottai,tamil nadu|pudukkottai,,,,,,,,,,33-0582
+33,Tamil Nadu,583,Ramanathapuram,tamil nadu|ramanathapuram,2011 Census baseline,1353445.0,69.7,30.3,80.72,4123.0,328.0,NITI ADP/Census 2011,Official Baseline,33-0583
+33,Tamil Nadu,584,Salem,tamil nadu|salem,,,,,,,,,,33-0584
+33,Tamil Nadu,585,Sivaganga,tamil nadu|sivaganga,,,,,,,,,,33-0585
+33,Tamil Nadu,586,Thanjavur,tamil nadu|thanjavur,,,,,,,,,,33-0586
+33,Tamil Nadu,587,The Nilgiris,tamil nadu|the nilgiris,,,,,,,,,,33-0587
+33,Tamil Nadu,588,Theni,tamil nadu|theni,,,,,,,,,,33-0588
+33,Tamil Nadu,589,Thiruvallur,tamil nadu|thiruvallur,,,,,,,,,,33-0589
+33,Tamil Nadu,590,Thiruvarur,tamil nadu|thiruvarur,,,,,,,,,,33-0590
+33,Tamil Nadu,591,Tiruchirappalli,tamil nadu|tiruchirappalli,,,,,,,,,,33-0591
+33,Tamil Nadu,592,Tirunelveli,tamil nadu|tirunelveli,,,,,,,,,,33-0592
+33,Tamil Nadu,593,Tiruvannamalai,tamil nadu|tiruvannamalai,,,,,,,,,,33-0593
+33,Tamil Nadu,594,Thoothukkudi,tamil nadu|thoothukkudi,,,,,,,,,,33-0594
+33,Tamil Nadu,595,Vellore,tamil nadu|vellore,,,,,,,,,,33-0595
+33,Tamil Nadu,596,Viluppuram,tamil nadu|viluppuram,,,,,,,,,,33-0596
+33,Tamil Nadu,597,Virudhunagar,tamil nadu|virudhunagar,,,,,,,,,,33-0597
+33,Tamil Nadu,610,Ariyalur,tamil nadu|ariyalur,,,,,,,,,,33-0610
+33,Tamil Nadu,634,Tiruppur,tamil nadu|tiruppur,,,,,,,,,,33-0634
+33,Tamil Nadu,729,Kallakurichi,tamil nadu|kallakurichi,,,,,,,,,,33-0729
+33,Tamil Nadu,730,Chengalpattu,tamil nadu|chengalpattu,,,,,,,,,,33-0730
+33,Tamil Nadu,731,Ranipet,tamil nadu|ranipet,,,,,,,,,,33-0731
+33,Tamil Nadu,732,Tirupathur,tamil nadu|tirupathur,,,,,,,,,,33-0732
+33,Tamil Nadu,733,Tenkasi,tamil nadu|tenkasi,,,,,,,,,,33-0733
+33,Tamil Nadu,735,Mayiladuthurai,tamil nadu|mayiladuthurai,,,,,,,,,,33-0735
+34,Puducherry,598,Karaikal,puducherry|karaikal,,,,,,,,,,34-0598
+34,Puducherry,600,Puducherry,puducherry|puducherry,2011 Census baseline,950289.0,30.8,69.2,85.44,293.0,3231.0,Census of India 2011,Official Baseline,34-0600
+35,Andaman And Nicobar Islands,602,South Andamans,andaman and nicobar islands|south andamans,,,,,,,,,,35-0602
+35,Andaman And Nicobar Islands,603,Nicobars,andaman and nicobar islands|nicobars,2011 Census baseline,36842.0,100.0,0.0,78.06,1841.0,20.0,Census of India 2011,Official Baseline,35-0603
+35,Andaman And Nicobar Islands,632,North And Middle Andaman,andaman and nicobar islands|north and middle andaman,2011 Census baseline,105597.0,97.43,2.57,84.25,3736.0,28.0,Census of India 2011,Official Baseline,35-0632
+36,Telangana,501,Adilabad,telangana|adilabad,,,,,,,,,,36-0501
+36,Telangana,507,Hyderabad,telangana|hyderabad,,,,,,,,,,36-0507
+36,Telangana,508,Karimnagar,telangana|karimnagar,,,,,,,,,,36-0508
+36,Telangana,509,Khammam,telangana|khammam,2011 Census baseline,1401639.0,77.4,22.6,65.95,4361.0,321.0,NITI ADP/Census 2011,Official Baseline,36-0509
+36,Telangana,512,Mahabubnagar,telangana|mahabubnagar,,,,,,,,,,36-0512
+36,Telangana,513,Medak,telangana|medak,,,,,,,,,,36-0513
+36,Telangana,514,Nalgonda,telangana|nalgonda,,,,,,,,,,36-0514
+36,Telangana,516,Nizamabad,telangana|nizamabad,,,,,,,,,,36-0516
+36,Telangana,518,Ranga Reddy,telangana|ranga reddy,,,,,,,,,,36-0518
+36,Telangana,522,Warangal,telangana|warangal,,,,,,,,,,36-0522
+36,Telangana,680,Nirmal,telangana|nirmal,,,,,,,,,,36-0680
+36,Telangana,681,Jagitial,telangana|jagitial,,,,,,,,,,36-0681
+36,Telangana,682,Peddapalli,telangana|peddapalli,,,,,,,,,,36-0682
+36,Telangana,683,Rajanna Sircilla,telangana|rajanna sircilla,,,,,,,,,,36-0683
+36,Telangana,684,Mancherial,telangana|mancherial,,,,,,,,,,36-0684
+36,Telangana,685,Kamareddy,telangana|kamareddy,,,,,,,,,,36-0685
+36,Telangana,686,Hanumakonda,telangana|hanumakonda,,,,,,,,,,36-0686
+36,Telangana,687,Jayashankar Bhupalapally,telangana|jayashankar bhupalapally,,,,,,,,,,36-0687
+36,Telangana,688,Mahabubabad,telangana|mahabubabad,,,,,,,,,,36-0688
+36,Telangana,689,Jangoan,telangana|jangoan,,,,,,,,,,36-0689
+36,Telangana,690,Bhadradri Kothagudem,telangana|bhadradri kothagudem,2011 Census baseline,1069261.0,68.3,31.7,66.4,7483.0,143.0,NITI ADP/Census 2011,Official Baseline,36-0690
+36,Telangana,691,Sangareddy,telangana|sangareddy,,,,,,,,,,36-0691
+36,Telangana,692,Siddipet,telangana|siddipet,,,,,,,,,,36-0692
+36,Telangana,693,Wanaparthy,telangana|wanaparthy,,,,,,,,,,36-0693
+36,Telangana,694,Nagarkurnool,telangana|nagarkurnool,,,,,,,,,,36-0694
+36,Telangana,695,Jogulamba Gadwal,telangana|jogulamba gadwal,,,,,,,,,,36-0695
+36,Telangana,696,Suryapet,telangana|suryapet,,,,,,,,,,36-0696
+36,Telangana,697,Yadadri Bhuvanagiri,telangana|yadadri bhuvanagiri,,,,,,,,,,36-0697
+36,Telangana,698,Vikarabad,telangana|vikarabad,,,,,,,,,,36-0698
+36,Telangana,699,Kumuram Bheem Asifabad,telangana|kumuram bheem asifabad,2011 Census baseline,515812.0,83.1,16.9,56.72,4878.0,106.0,NITI ADP/Census 2011,Official Baseline,36-0699
+36,Telangana,700,Medchal Malkajgiri,telangana|medchal malkajgiri,,,,,,,,,,36-0700
+36,Telangana,720,Mulugu,telangana|mulugu,,,,,,,,,,36-0720
+36,Telangana,721,Narayanpet,telangana|narayanpet,,,,,,,,,,36-0721
+37,Ladakh,6,Kargil,ladakh|kargil,2011 Census baseline,140802.0,91.1,8.9,71.34,14036.0,10.0,NITI ADP/Census 2011,Official Baseline,37-0006
+37,Ladakh,9,Leh Ladakh,ladakh|leh ladakh,,,,,,,,,,37-0009
+38,The Dadra And Nagar Haveli And Daman And Diu,463,Daman,the dadra and nagar haveli and daman and diu|daman,,,,,,,,,,38-0463
+38,The Dadra And Nagar Haveli And Daman And Diu,464,Diu,the dadra and nagar haveli and daman and diu|diu,,,,,,,,,,38-0464
+38,The Dadra And Nagar Haveli And Daman And Diu,465,Dadra And Nagar Haveli,the dadra and nagar haveli and daman and diu|dadra and nagar haveli,,,,,,,,,,38-0465

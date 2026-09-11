@@ -1,0 +1,1254 @@
+"use strict";
+
+/*
+ * CivicIntel Frontend
+ * Engine 3 + Engine 4
+ *
+ * Uses the real FastAPI backend.
+ * No mock data.
+ */
+
+
+// ================================================================
+// API
+// ================================================================
+
+const API_BASE = "";
+
+
+// ================================================================
+// DOM ELEMENTS
+// ================================================================
+
+const districtSearch = document.getElementById(
+    "districtSearch"
+);
+
+const analyzeButton = document.getElementById(
+    "analyzeButton"
+);
+
+const searchResults = document.getElementById(
+    "searchResults"
+);
+
+const loadingState = document.getElementById(
+    "loadingState"
+);
+
+const errorState = document.getElementById(
+    "errorState"
+);
+
+const errorMessage = document.getElementById(
+    "errorMessage"
+);
+
+const profileSection = document.getElementById(
+    "profileSection"
+);
+
+const matchingSection = document.getElementById(
+    "matchingSection"
+);
+
+const profileLocation = document.getElementById(
+    "profileLocation"
+);
+
+const districtName = document.getElementById(
+    "districtName"
+);
+
+const districtState = document.getElementById(
+    "districtState"
+);
+
+const districtId = document.getElementById(
+    "districtId"
+);
+
+const populationMetric = document.getElementById(
+    "populationMetric"
+);
+
+const literacyMetric = document.getElementById(
+    "literacyMetric"
+);
+
+const ruralMetric = document.getElementById(
+    "ruralMetric"
+);
+
+const urbanMetric = document.getElementById(
+    "urbanMetric"
+);
+
+const stMetric = document.getElementById(
+    "stMetric"
+);
+
+const scMetric = document.getElementById(
+    "scMetric"
+);
+
+const coverageText = document.getElementById(
+    "coverageText"
+);
+
+const coverageBadge = document.getElementById(
+    "coverageBadge"
+);
+
+const coverageBar = document.getElementById(
+    "coverageBar"
+);
+
+const sourceValue = document.getElementById(
+    "sourceValue"
+);
+
+const yearValue = document.getElementById(
+    "yearValue"
+);
+
+const censusStatusValue = document.getElementById(
+    "censusStatusValue"
+);
+
+const benchmarkUniverse = document.getElementById(
+    "benchmarkUniverse"
+);
+
+const matchingResults = document.getElementById(
+    "matchingResults"
+);
+
+
+// ================================================================
+// STATE
+// ================================================================
+
+let selectedDistrict = null;
+
+
+// ================================================================
+// HELPERS
+// ================================================================
+
+function show(element) {
+    element.classList.remove("hidden");
+}
+
+
+function hide(element) {
+    element.classList.add("hidden");
+}
+
+
+function formatNumber(value) {
+    if (
+        value === null ||
+        value === undefined ||
+        Number.isNaN(Number(value))
+    ) {
+        return "Not available";
+    }
+
+    return new Intl.NumberFormat(
+        "en-IN"
+    ).format(Number(value));
+}
+
+
+function formatPercent(value) {
+    if (
+        value === null ||
+        value === undefined ||
+        Number.isNaN(Number(value))
+    ) {
+        return "Not available";
+    }
+
+    return `${Number(value).toFixed(2)}%`;
+}
+
+
+function formatScore(value) {
+    if (
+        value === null ||
+        value === undefined ||
+        Number.isNaN(Number(value))
+    ) {
+        return "—";
+    }
+
+    return `${(
+        Number(value) * 100
+    ).toFixed(2)}%`;
+}
+
+
+function escapeHtml(value) {
+    return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+}
+
+
+// ================================================================
+// API REQUEST
+// ================================================================
+
+async function fetchJson(
+    url,
+    options = {}
+) {
+    const response = await fetch(
+        `${API_BASE}${url}`,
+        {
+            ...options,
+            headers: {
+                "Accept": "application/json",
+                ...(options.headers || {}),
+            },
+        }
+    );
+
+    if (!response.ok) {
+        let message =
+            `Request failed (${response.status})`;
+
+        try {
+            const data =
+                await response.json();
+
+            if (
+                data &&
+                data.detail
+            ) {
+                message =
+                    String(data.detail);
+            }
+        } catch {
+            // Keep default error.
+        }
+
+        throw new Error(message);
+    }
+
+    return response.json();
+}
+
+
+// ================================================================
+// DISTRICT SEARCH
+// ================================================================
+
+async function searchDistricts(
+    query
+) {
+    const trimmed =
+        query.trim();
+
+    if (!trimmed) {
+        hide(searchResults);
+        searchResults.innerHTML = "";
+        return;
+    }
+
+    try {
+        const data =
+            await fetchJson(
+                `/api/districts?search=${encodeURIComponent(trimmed)}`
+            );
+
+        renderSearchResults(
+            data.districts || []
+        );
+
+    } catch (error) {
+        console.error(
+            "District search failed:",
+            error
+        );
+
+        hide(searchResults);
+    }
+}
+
+
+function renderSearchResults(
+    districts
+) {
+    if (!districts.length) {
+        searchResults.innerHTML = `
+            <div class="search-result">
+                <div class="search-result-name">
+                    No district found
+                </div>
+                <div class="search-result-state">
+                    Try another district or state name.
+                </div>
+            </div>
+        `;
+
+        show(searchResults);
+
+        return;
+    }
+
+    const limited =
+        districts.slice(0, 10);
+
+    searchResults.innerHTML =
+        limited.map(
+            district => `
+                <div
+                    class="search-result"
+                    data-district-id="${escapeHtml(
+                        district.district_id
+                    )}"
+                >
+                    <div class="search-result-name">
+                        ${escapeHtml(
+                            district.name
+                        )}
+                    </div>
+
+                    <div class="search-result-state">
+                        ${escapeHtml(
+                            district.state
+                        )}
+                    </div>
+                </div>
+            `
+        ).join("");
+
+    show(searchResults);
+
+    searchResults
+        .querySelectorAll(
+            ".search-result[data-district-id]"
+        )
+        .forEach(
+            element => {
+                element.addEventListener(
+                    "click",
+                    () => {
+                        const id =
+                            element.dataset.districtId;
+
+                        const name =
+                            element.querySelector(
+                                ".search-result-name"
+                            ).textContent;
+
+                        districtSearch.value =
+                            name;
+
+                        selectedDistrict = id;
+
+                        hide(searchResults);
+
+                        analyzeDistrict();
+                    }
+                );
+            }
+        );
+}
+
+
+// ================================================================
+// PROFILE
+// ================================================================
+
+function renderProfile(
+    payload
+) {
+    const profile =
+        payload.profile;
+
+    districtName.textContent =
+        profile.name;
+
+    districtState.textContent =
+        profile.state;
+
+    profileLocation.textContent =
+        `${profile.name}, ${profile.state}`;
+
+    districtId.textContent =
+        profile.district_id;
+
+    populationMetric.textContent =
+        formatNumber(
+            profile.population
+        );
+
+    literacyMetric.textContent =
+        formatPercent(
+            profile.literacy_rate
+        );
+
+    const indicators =
+        profile.development_indicators ||
+        {};
+
+    ruralMetric.textContent =
+        formatPercent(
+            indicators.rural_population_pct
+        );
+
+    urbanMetric.textContent =
+        formatPercent(
+            indicators.urban_population_pct
+        );
+
+    stMetric.textContent =
+        formatPercent(
+            indicators.st_pct
+        );
+
+    scMetric.textContent =
+        formatPercent(
+            indicators.sc_pct
+        );
+
+
+    // ------------------------------------------------------------
+    // DATA COVERAGE
+    // ------------------------------------------------------------
+
+    const availability =
+        profile.data_availability || {};
+
+    const available =
+        Number(
+            availability.available_features || 0
+        );
+
+    const total =
+        Number(
+            availability.total_features || 0
+        );
+
+    const fraction =
+        Number(
+            availability.coverage_fraction || 0
+        );
+
+    const percentage =
+        fraction * 100;
+
+    coverageText.textContent =
+        `${available} / ${total} indicators`;
+
+    coverageBar.style.width =
+        `${percentage}%`;
+
+
+    if (percentage >= 80) {
+        coverageBadge.textContent =
+            "Strong coverage";
+
+        coverageBadge.style.background =
+            "var(--success-bg)";
+
+        coverageBadge.style.color =
+            "var(--success)";
+
+    } else if (percentage >= 50) {
+        coverageBadge.textContent =
+            "Partial coverage";
+
+        coverageBadge.style.background =
+            "var(--warning-bg)";
+
+        coverageBadge.style.color =
+            "var(--warning)";
+
+    } else {
+        coverageBadge.textContent =
+            "Limited coverage";
+
+        coverageBadge.style.background =
+            "var(--danger-bg)";
+
+        coverageBadge.style.color =
+            "var(--danger)";
+    }
+
+
+    // ------------------------------------------------------------
+    // PROVENANCE
+    // ------------------------------------------------------------
+
+    const metadata =
+        profile.source_metadata ||
+        {};
+
+    sourceValue.textContent =
+        metadata.Census_2011_Source ||
+        metadata.Historical_Source ||
+        "Not available";
+
+    yearValue.textContent =
+        metadata.Census_2011_Reference_Year ||
+        metadata.Demographic_Baseline ||
+        "Not available";
+
+    censusStatusValue.textContent =
+        metadata.Census_2011_Match_Status ||
+        "Not available";
+
+
+    show(profileSection);
+}
+
+
+// ================================================================
+// MATCHING
+// ================================================================
+
+function renderMatching(
+    payload
+) {
+    const candidates =
+        payload.benchmark_candidates ||
+        [];
+
+    benchmarkUniverse.textContent =
+        formatNumber(
+            payload.benchmark_universe || 0
+        );
+
+    if (!candidates.length) {
+
+        matchingResults.innerHTML = `
+            <div class="match-card">
+                <div class="match-top">
+                    <div>
+                        <span class="match-rank">
+                            NO RELIABLE MATCH
+                        </span>
+
+                        <h3>
+                            No comparable districts found
+                        </h3>
+
+                        <p class="match-state">
+                            There is not enough overlapping
+                            evidence to generate a reliable
+                            comparison.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        `;
+
+        show(matchingSection);
+
+        return;
+    }
+
+
+    matchingResults.innerHTML =
+        candidates.map(
+            candidate =>
+                createMatchCard(candidate)
+        ).join("");
+
+    show(matchingSection);
+}
+
+
+function createMatchCard(
+    candidate
+) {
+    const evidence =
+        String(
+            candidate.evidence_quality || "unknown"
+        ).toLowerCase();
+
+    const evidenceClass =
+        `evidence-${evidence}`;
+
+    const similarities =
+        Array.isArray(
+            candidate.similarities
+        )
+            ? candidate.similarities
+            : [];
+
+    const differences =
+        Array.isArray(
+            candidate.differences
+        )
+            ? candidate.differences
+            : [];
+
+    const similaritiesHtml =
+        similarities.length
+            ? `
+                <ul>
+                    ${similarities.map(
+                        item =>
+                            `<li>${escapeHtml(
+                                item
+                            )}</li>`
+                    ).join("")}
+                </ul>
+            `
+            : "<p>No additional similarities reported.</p>";
+
+    const differencesHtml =
+        differences.length
+            ? `
+                <ul>
+                    ${differences.map(
+                        item =>
+                            `<li>${escapeHtml(
+                                item
+                            )}</li>`
+                    ).join("")}
+                </ul>
+            `
+            : "<p>No major differences reported.</p>";
+
+
+    return `
+        <article class="match-card">
+
+            <div class="match-top">
+
+                <div>
+                    <span class="match-rank">
+                        #${escapeHtml(
+                            candidate.rank
+                        )}
+                    </span>
+
+                    <h3>
+                        ${escapeHtml(
+                            candidate.district_name
+                        )}
+                    </h3>
+
+                    <div class="match-state">
+                        ${escapeHtml(
+                            candidate.state
+                        )}
+                    </div>
+                </div>
+
+
+                <div class="match-score">
+
+                    <span>
+                        Match Score
+                    </span>
+
+                    <strong>
+                        ${formatScore(
+                            candidate.match_score
+                        )}
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="match-stats">
+
+                <div class="match-stat">
+
+                    <span>
+                        Confidence
+                    </span>
+
+                    <strong>
+                        ${formatScore(
+                            candidate.confidence
+                        )}
+                    </strong>
+
+                </div>
+
+
+                <div class="match-stat">
+
+                    <span>
+                        Data Coverage
+                    </span>
+
+                    <strong>
+                        ${formatScore(
+                            candidate.data_coverage
+                        )}
+                    </strong>
+
+                </div>
+
+
+                <div class="match-stat">
+
+                    <span>
+                        Evidence
+                    </span>
+
+                    <strong
+                        class="${evidenceClass}"
+                    >
+                        ${escapeHtml(
+                            String(
+                                candidate.evidence_quality ||
+                                "UNKNOWN"
+                            ).toUpperCase()
+                        )}
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <details class="match-details">
+
+                <summary>
+                    Why is this district a match?
+                </summary>
+
+
+                <div class="explanation-section">
+
+                    <h4>
+                        Similarities
+                    </h4>
+
+                    ${similaritiesHtml}
+
+                </div>
+
+
+                <div class="explanation-section">
+
+                    <h4>
+                        Key differences
+                    </h4>
+
+                    ${differencesHtml}
+
+                </div>
+
+
+                <div class="transferability">
+
+                    <strong>
+                        Transferability
+                    </strong>
+
+                    <div>
+                        ${escapeHtml(
+                            candidate.transferability ||
+                            "Not available"
+                        )}
+                    </div>
+
+                </div>
+
+
+                <div class="transferability">
+
+                    <strong>
+                        Technical details
+                    </strong>
+
+                    <div>
+                        District ID:
+                        ${escapeHtml(
+                            candidate.district_id
+                        )}
+                    </div>
+
+                    <div>
+                        Semantic similarity:
+                        ${formatScore(
+                            candidate.semantic_similarity
+                        )}
+                    </div>
+
+                    <div>
+                        Structured similarity:
+                        ${formatScore(
+                            candidate.structured_similarity
+                        )}
+                    </div>
+
+                </div>
+
+            </details>
+
+        </article>
+    `;
+}
+
+
+// ================================================================
+// ANALYZE DISTRICT
+// ================================================================
+
+async function analyzeDistrict() {
+
+    let districtIdToUse =
+        selectedDistrict;
+
+
+    // ------------------------------------------------------------
+    // If user typed a name rather than selecting a result,
+    // resolve it through the API.
+    // ------------------------------------------------------------
+
+    if (!districtIdToUse) {
+
+        const query =
+            districtSearch.value.trim();
+
+        if (!query) {
+            return;
+        }
+
+        try {
+
+            const data =
+                await fetchJson(
+                    `/api/districts?search=${encodeURIComponent(
+                        query
+                    )}`
+                );
+
+            const districts =
+                data.districts || [];
+
+            if (!districts.length) {
+                throw new Error(
+                    "District not found."
+                );
+            }
+
+            // Exact name match first.
+            const exact =
+                districts.find(
+                    district =>
+                        district.name.toLowerCase()
+                        === query.toLowerCase()
+                );
+
+            districtIdToUse =
+                (
+                    exact ||
+                    districts[0]
+                ).district_id;
+
+            selectedDistrict =
+                districtIdToUse;
+
+        } catch (error) {
+            showError(
+                error.message
+            );
+            return;
+        }
+    }
+
+
+    // ------------------------------------------------------------
+    // UI state
+    // ------------------------------------------------------------
+
+    hide(errorState);
+    hide(profileSection);
+    hide(matchingSection);
+    const e4bSec = document.getElementById("engine4bSection");
+    if (e4bSec) hide(e4bSec);
+
+    show(loadingState);
+
+    analyzeButton.disabled = true;
+
+    analyzeButton.textContent =
+        "Analyzing...";
+
+
+    try {
+
+        // --------------------------------------------------------
+        // Engine 3
+        // --------------------------------------------------------
+
+        const profilePromise =
+            fetchJson(
+                `/api/district/${encodeURIComponent(
+                    districtIdToUse
+                )}`
+            );
+
+
+        // --------------------------------------------------------
+        // Engine 4
+        // --------------------------------------------------------
+
+        const matchingPromise =
+            fetchJson(
+                `/api/district/${encodeURIComponent(
+                    districtIdToUse
+                )}/match?top_k=5`
+            );
+
+
+        // --------------------------------------------------------
+        // Engine 4B
+        // --------------------------------------------------------
+
+        const analysisPromise =
+            fetchJson(
+                `/api/district/${encodeURIComponent(
+                    districtIdToUse
+                )}/benchmark-analysis?top_k=5`
+            );
+
+
+        const [
+            profileData,
+            matchingData,
+            analysisData,
+        ] = await Promise.all([
+            profilePromise,
+            matchingPromise,
+            analysisPromise,
+        ]);
+
+
+        renderProfile(
+            profileData
+        );
+
+        renderMatching(
+            matchingData
+        );
+
+        renderEngine4B(
+            analysisData
+        );
+
+
+        // Scroll to result.
+        profileSection.scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+        });
+
+    } catch (error) {
+
+        console.error(
+            "District analysis failed:",
+            error
+        );
+
+        showError(
+            error.message ||
+            "Unable to analyze this district."
+        );
+
+    } finally {
+
+        hide(loadingState);
+
+        analyzeButton.disabled =
+            false;
+
+        analyzeButton.textContent =
+            "Analyze District";
+    }
+}
+
+
+// ================================================================
+// ENGINE 4B RENDER
+// ================================================================
+
+function renderEngine4B(data) {
+    const section = document.getElementById("engine4bSection");
+    const resultsContainer = document.getElementById("engine4bResults");
+    const totalEl = document.getElementById("e4bTotalInterventions");
+
+    if (!section || !resultsContainer) return;
+
+    if (totalEl) {
+        totalEl.textContent = data.total_interventions_available || 0;
+    }
+    resultsContainer.innerHTML = "";
+
+    const candidates = data.benchmark_candidates || [];
+
+    if (candidates.length === 0) {
+        resultsContainer.innerHTML = `
+            <div class="empty-card">
+                <p>No benchmark candidates analyzed.</p>
+            </div>
+        `;
+        show(section);
+        return;
+    }
+
+    candidates.forEach(candidate => {
+        const card = document.createElement("div");
+        card.className = "benchmark-analysis-card";
+
+        let interventionsHtml = "";
+
+        if (!candidate.evidence_available || !candidate.interventions || candidate.interventions.length === 0) {
+            interventionsHtml = `
+                <div class="no-evidence-notice">
+                    <span class="badge source-fact-badge">SOURCE FACT</span>
+                    <p>No documented intervention evidence currently available for ${escapeHtml(candidate.district_name)}.</p>
+                </div>
+            `;
+        } else {
+            candidate.interventions.forEach(iv => {
+                const feas = iv.feasibility || {};
+                const dec = iv.transfer_decision || {};
+                const dims = feas.dimensions || [];
+                const mods = dec.modernization || [];
+
+                // DNA Block
+                const dnaHtml = `
+                    <div class="dna-block">
+                        <div class="dna-header">
+                            <h4>Intervention DNA</h4>
+                            <span class="badge derived-badge">DERIVED ANALYSIS</span>
+                        </div>
+                        <div class="dna-grid">
+                            <div class="dna-item"><strong>Normalized Sector:</strong> <span>${escapeHtml(iv.sector || "unknown")}</span></div>
+                            <div class="dna-item"><strong>Problem Category:</strong> <span>${escapeHtml(iv.problem_addressed ? "agricultural_productivity / education" : "unknown")}</span></div>
+                            <div class="dna-item"><strong>Resource Categories:</strong> <span>${escapeHtml((iv.resources_required || []).join(", ") || "None documented")}</span></div>
+                            <div class="dna-item"><strong>Infrastructure:</strong> <span>${escapeHtml((iv.infrastructure_required || []).join(", ") || "None documented")}</span></div>
+                            <div class="dna-item"><strong>Technology Categories:</strong> <span>${escapeHtml((iv.technology_used || []).join(", ") || "None documented")}</span></div>
+                            <div class="dna-item"><strong>Workforce Categories:</strong> <span>${escapeHtml((iv.workforce_requirements || []).join(", ") || "None documented")}</span></div>
+                            <div class="dna-item"><strong>Scale:</strong> <span>${escapeHtml(iv.geographic_scope || "unknown")}</span></div>
+                        </div>
+                    </div>
+                `;
+
+                // Feasibility Dimensions
+                let dimsHtml = dims.map(d => {
+                    const statusClass = `status-${(d.status || "unknown").toLowerCase()}`;
+                    return `
+                        <div class="feasibility-dim">
+                            <div class="dim-top">
+                                <span class="dim-name">${escapeHtml((d.dimension || "").replace(/_/g, " "))}</span>
+                                <span class="dim-status ${statusClass}">${escapeHtml((d.status || "UNKNOWN").toUpperCase())}</span>
+                            </div>
+                            <p class="dim-reason">${escapeHtml(d.reason || "")}</p>
+                        </div>
+                    `;
+                }).join("");
+
+                // Transfer Decision
+                const classLabel = dec.classification_label || dec.classification || "INSUFFICIENT EVIDENCE";
+                let classPillClass = "pill-insufficient";
+                if (dec.classification === "AFFORDABLE_AND_APPLICABLE") classPillClass = "pill-affordable";
+                else if (dec.classification === "RELEVANT_BUT_NOT_AFFORDABLE") classPillClass = "pill-unaffordable";
+                else if (dec.classification === "OBSOLETE_REQUIRES_MODERN_EQUIVALENT") classPillClass = "pill-obsolete";
+
+                const reasonsList = (dec.reasons || []).map(r => `<li>${escapeHtml(r)}</li>`).join("");
+
+                // Modernization
+                let modHtml = "";
+                if (mods.length > 0) {
+                    const modItems = mods.map(m => `
+                        <div class="modernization-item">
+                            <div class="mod-historical"><strong>Historical Mechanism:</strong> ${escapeHtml(m.historical_mechanism)}</div>
+                            <div class="mod-reason"><strong>Obsolescence Reason:</strong> ${escapeHtml(m.obsolescence_reason)}</div>
+                            <div class="mod-equivalent"><strong>Modern Equivalent:</strong> ${escapeHtml((m.modern_equivalents || []).join(", "))}</div>
+                            <div class="mod-explanation">${escapeHtml(m.modern_explanation)}</div>
+                            <span class="badge ai-inferred-badge">AI INFERRED</span>
+                        </div>
+                    `).join("");
+
+                    modHtml = `
+                        <div class="modernization-block">
+                            <h4>Modernization Opportunity</h4>
+                            ${modItems}
+                        </div>
+                    `;
+                }
+
+                interventionsHtml += `
+                    <div class="intervention-analysis-item">
+                        <div class="iv-title-row">
+                            <h3>${escapeHtml(iv.intervention_name)}</h3>
+                            <span class="sector-tag">${escapeHtml(iv.sector)}</span>
+                            <span class="badge source-fact-badge">SOURCE FACT</span>
+                        </div>
+
+                        <div class="iv-source-facts">
+                            <p><strong>Problem Addressed:</strong> ${escapeHtml(iv.problem_addressed || "Not documented")}</p>
+                            <p><strong>Objective:</strong> ${escapeHtml(iv.objective || "Not documented")}</p>
+                            <p><strong>Description:</strong> ${escapeHtml(iv.description || "Not documented")}</p>
+                            <p><strong>Funding Source:</strong> ${escapeHtml(iv.funding_source || "Not documented")}</p>
+                        </div>
+
+                        ${dnaHtml}
+
+                        <div class="feasibility-block">
+                            <div class="feas-header">
+                                <h4>Target District Feasibility</h4>
+                                <span class="badge derived-badge">DERIVED ASSESSMENT</span>
+                                <span class="confidence-tag">Data Confidence: ${((feas.data_confidence || 0) * 100).toFixed(0)}%</span>
+                            </div>
+                            <div class="feas-grid">
+                                ${dimsHtml}
+                            </div>
+                        </div>
+
+                        <div class="transfer-block">
+                            <div class="transfer-header">
+                                <h4>Transfer Decision</h4>
+                                <span class="decision-pill ${classPillClass}">${escapeHtml(classLabel)}</span>
+                            </div>
+                            <ul class="transfer-reasons">
+                                ${reasonsList}
+                            </ul>
+                        </div>
+
+                        ${modHtml}
+                    </div>
+                `;
+            });
+        }
+
+        card.innerHTML = `
+            <div class="benchmark-card-header">
+                <div class="benchmark-identity">
+                    <span class="rank-badge">RANK #${candidate.rank}</span>
+                    <h3>${escapeHtml(candidate.district_name)}, ${escapeHtml(candidate.state)}</h3>
+                    <span class="district-id-code">${escapeHtml(candidate.district_id)}</span>
+                </div>
+                <div class="benchmark-scores">
+                    <div class="score-box">
+                        <span class="score-val">${((candidate.match_score || 0) * 100).toFixed(1)}%</span>
+                        <span class="score-lbl">Match Score</span>
+                    </div>
+                    <div class="score-box">
+                        <span class="score-val">${((candidate.confidence || 0) * 100).toFixed(0)}%</span>
+                        <span class="score-lbl">Confidence</span>
+                    </div>
+                    <div class="score-box">
+                        <span class="score-val">${((candidate.data_coverage || 0) * 100).toFixed(0)}%</span>
+                        <span class="score-lbl">Coverage</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="interventions-list">
+                ${interventionsHtml}
+            </div>
+        `;
+
+        resultsContainer.appendChild(card);
+    });
+
+    show(section);
+}
+
+
+// ================================================================
+// ERROR
+// ================================================================
+
+function showError(
+    message
+) {
+    errorMessage.textContent =
+        message ||
+        "Something went wrong.";
+
+    show(errorState);
+}
+
+
+// ================================================================
+// EVENTS
+// ================================================================
+
+districtSearch.addEventListener(
+    "input",
+    event => {
+        selectedDistrict = null;
+
+        searchDistricts(
+            event.target.value
+        );
+    }
+);
+
+
+districtSearch.addEventListener(
+    "keydown",
+    event => {
+
+        if (
+            event.key === "Enter"
+        ) {
+            event.preventDefault();
+
+            hide(searchResults);
+
+            analyzeDistrict();
+        }
+
+        if (
+            event.key === "Escape"
+        ) {
+            hide(searchResults);
+        }
+    }
+);
+
+
+analyzeButton.addEventListener(
+    "click",
+    analyzeDistrict
+);
+
+
+document.addEventListener(
+    "click",
+    event => {
+
+        if (
+            !searchResults.contains(
+                event.target
+            ) &&
+            event.target !== districtSearch
+        ) {
+            hide(searchResults);
+        }
+    }
+);
+
+
+// ================================================================
+// INITIAL STATE
+// ================================================================
+
+hide(profileSection);
+hide(matchingSection);
+hide(errorState);
+hide(loadingState);
+hide(searchResults);

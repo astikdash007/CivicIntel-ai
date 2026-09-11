@@ -1,0 +1,245 @@
+CivicIntel_District_ID,state_code,state_name,district_code,district_name
+01-0002,1,Jammu And Kashmir,2,Budgam
+01-0003,1,Jammu And Kashmir,3,Baramulla
+01-0010,1,Jammu And Kashmir,10,Poonch
+01-0623,1,Jammu And Kashmir,623,Bandipora
+01-0625,1,Jammu And Kashmir,625,Shopian
+02-0021,2,Himachal Pradesh,21,Lahaul And Spiti
+03-0031,3,Punjab,31,Ferozepur
+03-0039,3,Punjab,39,Sri Muktsar Sahib
+03-0608,3,Punjab,608,S.A.S Nagar
+03-0651,3,Punjab,651,Fazilka
+03-0662,3,Punjab,662,Pathankot
+03-0737,3,Punjab,737,Malerkotla
+05-0050,5,Uttarakhand,50,Haridwar
+05-0052,5,Uttarakhand,52,Pauri Garhwal
+06-0062,6,Haryana,62,Gurugram
+06-0604,6,Haryana,604,Nuh
+06-0701,6,Haryana,701,Charkhi Dadri
+06-0792,6,Haryana,792,Hansi
+07-0670,7,Delhi,670,South East
+07-0794,7,Delhi,794,Outer North
+07-0795,7,Delhi,795,Old Delhi
+07-0796,7,Delhi,796,Central North
+08-0095,8,Rajasthan,95,Chittorgarh
+08-0098,8,Rajasthan,98,Dholpur
+08-0104,8,Rajasthan,104,Jalore
+08-0106,8,Rajasthan,106,Jhunjhunu
+08-0767,8,Rajasthan,767,Deeg
+08-0768,8,Rajasthan,768,Didwana-Kuchaman
+08-0770,8,Rajasthan,770,Khairthal-Tijara
+08-0772,8,Rajasthan,772,Phalodi
+08-0774,8,Rajasthan,774,Beawar
+08-0775,8,Rajasthan,775,Balotra
+08-0777,8,Rajasthan,777,Salumbar
+08-0782,8,Rajasthan,782,Kotputli-Behror
+09-0120,9,Uttar Pradesh,120,Prayagraj
+09-0140,9,Uttar Pradesh,140,Ayodhya
+09-0154,9,Uttar Pradesh,154,Amroha
+09-0163,9,Uttar Pradesh,163,Hathras
+09-0179,9,Uttar Pradesh,179,Bhadohi
+09-0633,9,Uttar Pradesh,633,Kasganj
+09-0640,9,Uttar Pradesh,640,Amethi
+09-0659,9,Uttar Pradesh,659,Sambhal
+09-0660,9,Uttar Pradesh,660,Shamli
+09-0661,9,Uttar Pradesh,661,Hapur
+10-0213,10,Bihar,213,Purbi Champaran
+11-0225,11,Sikkim,225,Gangtok
+11-0226,11,Sikkim,226,Mangan
+11-0227,11,Sikkim,227,Namchi
+11-0228,11,Sikkim,228,Gyalshing
+11-0741,11,Sikkim,741,Pakyong
+11-0742,11,Sikkim,742,Soreng
+12-0666,12,Arunachal Pradesh,666,Longding
+12-0677,12,Arunachal Pradesh,677,Kra Daadi
+12-0678,12,Arunachal Pradesh,678,Namsai
+12-0679,12,Arunachal Pradesh,679,Siang
+12-0718,12,Arunachal Pradesh,718,Kamle
+12-0719,12,Arunachal Pradesh,719,Lower Siang
+12-0723,12,Arunachal Pradesh,723,Pakke Kessang
+12-0724,12,Arunachal Pradesh,724,Leparada
+12-0725,12,Arunachal Pradesh,725,Shi Yomi
+12-0786,12,Arunachal Pradesh,786,Keyi Panyor
+12-0787,12,Arunachal Pradesh,787,Bichom
+13-0736,13,Nagaland,736,Noklak
+13-0757,13,Nagaland,757,Tseminyu
+13-0758,13,Nagaland,758,Chumoukedima
+13-0764,13,Nagaland,764,Niuland
+13-0765,13,Nagaland,765,Shamator
+13-0788,13,Nagaland,788,Meluri
+14-0711,14,Manipur,711,Kakching
+14-0712,14,Manipur,712,Kangpokpi
+14-0713,14,Manipur,713,Jiribam
+14-0714,14,Manipur,714,Noney
+14-0715,14,Manipur,715,Pherzawl
+14-0716,14,Manipur,716,Tengnoupal
+14-0717,14,Manipur,717,Kamjong
+15-0267,15,Mizoram,267,Siaha
+15-0726,15,Mizoram,726,Hnahthial
+15-0727,15,Mizoram,727,Saitual
+15-0728,15,Mizoram,728,Khawzawl
+16-0652,16,Tripura,652,Khowai
+16-0653,16,Tripura,653,Sepahijala
+16-0654,16,Tripura,654,Gomati
+16-0655,16,Tripura,655,Unakoti
+17-0275,17,Meghalaya,275,West Jaintia Hills
+17-0656,17,Meghalaya,656,North Garo Hills
+17-0657,17,Meghalaya,657,East Jaintia Hills
+17-0658,17,Meghalaya,658,South West Khasi Hills
+17-0663,17,Meghalaya,663,South West Garo Hills
+17-0740,17,Meghalaya,740,Eastern West Khasi Hills
+18-0293,18,Assam,293,Sribhumi
+18-0296,18,Assam,296,Marigaon
+18-0618,18,Assam,618,Kamrup Metro
+18-0705,18,Assam,705,Biswanath
+18-0706,18,Assam,706,Majuli
+18-0707,18,Assam,707,South Salmara Mancachar
+18-0708,18,Assam,708,Charaideo
+18-0709,18,Assam,709,Hojai
+18-0710,18,Assam,710,West Karbi Anglong
+18-0739,18,Assam,739,Bajali
+18-0756,18,Assam,756,Tamulpur
+19-0303,19,West Bengal,303,North 24 Parganas
+19-0304,19,West Bengal,304,South 24 Parganas
+19-0306,19,West Bengal,306,Purba Bardhaman
+19-0308,19,West Bengal,308,Cooch Behar
+19-0309,19,West Bengal,309,Darjeeling
+19-0312,19,West Bengal,312,Hooghly
+19-0313,19,West Bengal,313,Howrah
+19-0316,19,West Bengal,316,Malda
+19-0321,19,West Bengal,321,Purulia
+19-0664,19,West Bengal,664,Alipurduar
+19-0702,19,West Bengal,702,Kalimpong
+19-0703,19,West Bengal,703,Jhargram
+19-0704,19,West Bengal,704,Paschim Bardhaman
+20-0327,20,Jharkhand,327,East Singhbum
+20-0334,20,Jharkhand,334,Koderma
+20-0340,20,Jharkhand,340,Sahebganj
+20-0343,20,Jharkhand,343,West Singhbhum
+21-0344,21,Odisha,344,Angul
+21-0346,21,Odisha,346,Balasore
+21-0349,21,Odisha,349,Boudh
+21-0351,21,Odisha,351,Deogarh
+21-0356,21,Odisha,356,Jajpur
+21-0361,21,Odisha,361,Keonjhar
+21-0366,21,Odisha,366,Nabarangpur
+21-0372,21,Odisha,372,Sonepur
+22-0384,22,Chhattisgarh,384,Korea
+22-0642,22,Chhattisgarh,642,Sukma
+22-0643,22,Chhattisgarh,643,Kondagaon
+22-0644,22,Chhattisgarh,644,Balodabazar-Bhatapara
+22-0645,22,Chhattisgarh,645,Gariyaband
+22-0646,22,Chhattisgarh,646,Balod
+22-0647,22,Chhattisgarh,647,Mungeli
+22-0648,22,Chhattisgarh,648,Surajpur
+22-0649,22,Chhattisgarh,649,Balrampur-Ramanujganj
+22-0650,22,Chhattisgarh,650,Bemetara
+22-0734,22,Chhattisgarh,734,Gaurela-Pendra-Marwahi
+22-0759,22,Chhattisgarh,759,Khairagarh-Chhuikhadan-Gandai
+22-0760,22,Chhattisgarh,760,Manendragarh-Chirmiri-Bharatpur(M C B)
+22-0761,22,Chhattisgarh,761,Mohla-Manpur-Ambagarh Chouki
+22-0762,22,Chhattisgarh,762,Sakti
+22-0763,22,Chhattisgarh,763,Sarangarh-Bilaigarh
+23-0409,23,Madhya Pradesh,409,Narmadapuram
+23-0667,23,Madhya Pradesh,667,Agar-Malwa
+23-0722,23,Madhya Pradesh,722,Niwari
+23-0766,23,Madhya Pradesh,766,MAUGANJ
+23-0784,23,Madhya Pradesh,784,Maihar
+23-0785,23,Madhya Pradesh,785,Pandhurna
+24-0438,24,Gujarat,438,Ahmedabad
+24-0444,24,Gujarat,444,Dangs
+24-0445,24,Gujarat,445,Dahod
+24-0668,24,Gujarat,668,Chhotaudepur
+24-0669,24,Gujarat,669,Mahisagar
+24-0672,24,Gujarat,672,Arvalli
+24-0673,24,Gujarat,673,Morbi
+24-0674,24,Gujarat,674,Devbhumi Dwarka
+24-0675,24,Gujarat,675,Gir Somnath
+24-0676,24,Gujarat,676,Botad
+24-0789,24,Gujarat,789,Vav-Tharad
+27-0466,27,Maharashtra,466,Ahilyanagar
+27-0469,27,Maharashtra,469,Chhatrapati Sambhajinagar
+27-0470,27,Maharashtra,470,Beed
+27-0472,27,Maharashtra,472,Buldhana
+27-0476,27,Maharashtra,476,Gondia
+27-0488,27,Maharashtra,488,Dharashiv
+27-0491,27,Maharashtra,491,Raigad
+27-0665,27,Maharashtra,665,Palghar
+28-0502,28,Andhra Pradesh,502,Ananthapuramu
+28-0504,28,Andhra Pradesh,504,Y.S.R. Kadapa
+28-0743,28,Andhra Pradesh,743,Parvathipuram Manyam
+28-0744,28,Andhra Pradesh,744,Anakapalli
+28-0745,28,Andhra Pradesh,745,Alluri Sitharama Raju
+28-0746,28,Andhra Pradesh,746,Kakinada
+28-0747,28,Andhra Pradesh,747,Dr. B.R. Ambedkar Konaseema
+28-0748,28,Andhra Pradesh,748,Eluru
+28-0749,28,Andhra Pradesh,749,Ntr
+28-0750,28,Andhra Pradesh,750,Bapatla
+28-0751,28,Andhra Pradesh,751,Palnadu
+28-0752,28,Andhra Pradesh,752,Tirupati
+28-0753,28,Andhra Pradesh,753,Annamayya
+28-0754,28,Andhra Pradesh,754,Sri Sathya Sai
+28-0755,28,Andhra Pradesh,755,Nandyal
+28-0790,28,Andhra Pradesh,790,Markapuram
+28-0791,28,Andhra Pradesh,791,Polavaram
+29-0524,29,Karnataka,524,Bagalkote
+29-0525,29,Karnataka,525,Bengaluru Urban
+29-0526,29,Karnataka,526,Bengaluru Rural
+29-0527,29,Karnataka,527,Belagavi
+29-0528,29,Karnataka,528,Ballari
+29-0530,29,Karnataka,530,Vijayapura
+29-0532,29,Karnataka,532,Chikkamagaluru
+29-0538,29,Karnataka,538,Kalaburagi
+29-0545,29,Karnataka,545,Mysuru
+29-0547,29,Karnataka,547,Shivamogga
+29-0548,29,Karnataka,548,Tumakuru
+29-0631,29,Karnataka,631,Bengaluru South
+29-0738,29,Karnataka,738,Vijayanagara
+30-0793,30,Goa,793,Kushavati
+31-0553,31,Lakshadweep,553,Lakshadweep District
+33-0729,33,Tamil Nadu,729,Kallakurichi
+33-0730,33,Tamil Nadu,730,Chengalpattu
+33-0731,33,Tamil Nadu,731,Ranipet
+33-0732,33,Tamil Nadu,732,Tirupathur
+33-0733,33,Tamil Nadu,733,Tenkasi
+33-0735,33,Tamil Nadu,735,Mayiladuthurai
+35-0602,35,Andaman And Nicobar Islands,602,South Andamans
+35-0632,35,Andaman And Nicobar Islands,632,North And Middle Andaman
+36-0501,36,Telangana,501,Adilabad
+36-0507,36,Telangana,507,Hyderabad
+36-0508,36,Telangana,508,Karimnagar
+36-0509,36,Telangana,509,Khammam
+36-0512,36,Telangana,512,Mahabubnagar
+36-0513,36,Telangana,513,Medak
+36-0514,36,Telangana,514,Nalgonda
+36-0516,36,Telangana,516,Nizamabad
+36-0518,36,Telangana,518,Ranga Reddy
+36-0522,36,Telangana,522,Warangal
+36-0680,36,Telangana,680,Nirmal
+36-0681,36,Telangana,681,Jagitial
+36-0682,36,Telangana,682,Peddapalli
+36-0683,36,Telangana,683,Rajanna Sircilla
+36-0684,36,Telangana,684,Mancherial
+36-0685,36,Telangana,685,Kamareddy
+36-0686,36,Telangana,686,Hanumakonda
+36-0687,36,Telangana,687,Jayashankar Bhupalapally
+36-0688,36,Telangana,688,Mahabubabad
+36-0689,36,Telangana,689,Jangoan
+36-0690,36,Telangana,690,Bhadradri Kothagudem
+36-0691,36,Telangana,691,Sangareddy
+36-0692,36,Telangana,692,Siddipet
+36-0693,36,Telangana,693,Wanaparthy
+36-0694,36,Telangana,694,Nagarkurnool
+36-0695,36,Telangana,695,Jogulamba Gadwal
+36-0696,36,Telangana,696,Suryapet
+36-0697,36,Telangana,697,Yadadri Bhuvanagiri
+36-0698,36,Telangana,698,Vikarabad
+36-0699,36,Telangana,699,Kumuram Bheem Asifabad
+36-0700,36,Telangana,700,Medchal Malkajgiri
+36-0720,36,Telangana,720,Mulugu
+36-0721,36,Telangana,721,Narayanpet
+37-0006,37,Ladakh,6,Kargil
+37-0009,37,Ladakh,9,Leh Ladakh
+38-0463,38,The Dadra And Nagar Haveli And Daman And Diu,463,Daman
+38-0464,38,The Dadra And Nagar Haveli And Daman And Diu,464,Diu
+38-0465,38,The Dadra And Nagar Haveli And Daman And Diu,465,Dadra And Nagar Haveli

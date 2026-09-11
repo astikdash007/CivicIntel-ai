@@ -1,0 +1,86 @@
+State,District,Baseline,Population,Rural_Pct,Urban_Pct,Literacy_Pct,Area_sq_km,Density_per_sq_km,Development_Source,Value_Status
+Andaman and Nicobar Islands,Nicobars,2011 Census baseline,36842,100.0,0.0,78.06,1841,20,Census of India 2011,Official Baseline
+Andaman and Nicobar Islands,North and Middle Andaman,2011 Census baseline,105597,97.43,2.57,84.25,3736,28,Census of India 2011,Official Baseline
+Andaman and Nicobar Islands,South Andaman,2011 Census baseline,238116,44.11,55.89,89.17,2672,89,Census of India 2011,Official Baseline
+Andhra Pradesh,Visakhapatnam,2011 Census baseline,4290589,52.6,47.4,66.91,11161,384,NITI ADP/Census 2011,Official Baseline
+Andhra Pradesh,Vizianagaram,2011 Census baseline,2344474,79.1,20.9,58.89,6539,359,NITI ADP/Census 2011,Official Baseline
+Andhra Pradesh,Y.S.R. Kadapa,2011 Census baseline,2882469,65.0,35.0,67.3,15359,188,NITI ADP/Census 2011,Official Baseline
+Andhra Pradesh,Srikakulam,2011 Census baseline,2703114,83.8,16.2,61.74,5837,463,NITI ADP/Census 2011,Official Baseline
+Arunachal Pradesh,Namsai,2011 Census baseline,95950,86.8,13.2,54.4,1587,60,NITI ADP/Census 2011,Official Baseline
+Arunachal Pradesh,Papum Pare,2011 Census baseline,176573,42.1,57.9,79.95,2875,61,Census of India 2011,Official Baseline
+Assam,Baksa,2011 Census baseline,950075,98.7,1.3,69.25,2457,387,NITI ADP/Census 2011,Official Baseline
+Assam,Barpeta,2011 Census baseline,1693622,91.3,8.7,63.81,3245,522,NITI ADP/Census 2011,Official Baseline
+Assam,Darrang,2011 Census baseline,928500,94.0,6.0,63.08,1585,586,NITI ADP/Census 2011,Official Baseline
+Assam,Dhubri,2011 Census baseline,1949258,89.5,10.5,58.34,2838,687,NITI ADP/Census 2011,Official Baseline
+Bihar,Araria,2011 Census baseline,2811569,94.0,6.0,53.53,2830,993,NITI ADP/Census 2011,Official Baseline
+Bihar,Gaya,2011 Census baseline,4391418,86.8,13.2,63.67,4976,883,NITI ADP/Census 2011,Official Baseline
+Bihar,Muzaffarpur,2011 Census baseline,4801062,90.1,9.9,63.43,3172,1514,NITI ADP/Census 2011,Official Baseline
+Bihar,Patna,2011 Census baseline,5838465,55.9,44.1,70.68,3202,1823,Census of India 2011,Official Baseline
+Chhattisgarh,Bastar,2011 Census baseline,1413199,86.2,13.8,54.4,10755,131,NITI ADP/Census 2011,Official Baseline
+Chhattisgarh,Dantewada,2011 Census baseline,533638,81.6,18.4,42.67,3411,156,NITI ADP/Census 2011,Official Baseline
+Chhattisgarh,Raipur,2011 Census baseline,4063872,51.0,49.0,75.56,13083,311,Census of India 2011,Official Baseline
+Gujarat,Dahod,2011 Census baseline,2127086,91.0,9.0,58.82,3642,584,NITI ADP/Census 2011,Official Baseline
+Gujarat,Narmada,2011 Census baseline,590297,89.5,10.5,72.31,2749,215,NITI ADP/Census 2011,Official Baseline
+Gujarat,Ahmedabad,2011 Census baseline,7214225,15.9,84.1,85.31,8707,829,Census of India 2011,Official Baseline
+Jharkhand,Bokaro,2011 Census baseline,2062330,52.3,47.7,72.01,2883,715,NITI ADP/Census 2011,Official Baseline
+Jharkhand,Ranchi,2011 Census baseline,2914253,56.9,43.1,76.06,5097,572,Census of India 2011,Official Baseline
+Karnataka,Raichur,2011 Census baseline,1928812,74.6,25.4,59.56,8440,228,NITI ADP/Census 2011,Official Baseline
+Karnataka,Bengaluru Urban,2011 Census baseline,9621551,9.1,90.9,87.67,2196,4381,Census of India 2011,Official Baseline
+Madhya Pradesh,Barwani,2011 Census baseline,1385881,85.0,15.0,49.08,5427,255,NITI ADP/Census 2011,Official Baseline
+Madhya Pradesh,Bhopal,2011 Census baseline,2371022,19.1,80.9,80.37,2772,855,Census of India 2011,Official Baseline
+Maharashtra,Gadchiroli,2011 Census baseline,1072942,89.0,11.0,74.36,14412,74,NITI ADP/Census 2011,Official Baseline
+Maharashtra,Mumbai City,2011 Census baseline,3085411,0.0,100.0,89.21,157,19652,Census of India 2011,Official Baseline
+Odisha,Balangir,2011 Census baseline,1648997,88.02,11.98,64.7,6575,251,NITI ADP/Census 2011,Official Baseline
+Odisha,Cuttack,2011 Census baseline,2624470,72.03,27.97,85.53,3932,667,Census of India 2011,Official Baseline
+Odisha,Kalahandi,2011 Census baseline,1576869,92.26,7.74,59.22,7920,199,NITI ADP/Census 2011,Official Baseline
+Odisha,Kandhamal,2011 Census baseline,733110,89.97,10.03,64.13,8021,91,NITI ADP/Census 2011,Official Baseline
+Odisha,Khordha,2011 Census baseline,2251673,51.84,48.16,86.88,2813,800,Census of India 2011,Official Baseline
+Odisha,Koraput,2011 Census baseline,1379647,84.39,15.61,49.21,8807,157,NITI ADP/Census 2011,Official Baseline
+Odisha,Malkangiri,2011 Census baseline,613192,91.21,8.79,48.54,5791,106,NITI ADP/Census 2011,Official Baseline
+Odisha,Nabarangpur,2011 Census baseline,1220946,92.83,7.17,46.43,5291,231,NITI ADP/Census 2011,Official Baseline
+Odisha,Nuapada,2011 Census baseline,610382,94.42,5.58,57.35,3852,158,NITI ADP/Census 2011,Official Baseline
+Odisha,Rayagada,2011 Census baseline,967911,84.82,15.18,49.76,7073,137,NITI ADP/Census 2011,Official Baseline
+Tamil Nadu,Ramanathapuram,2011 Census baseline,1353445,69.7,30.3,80.72,4123,328,NITI ADP/Census 2011,Official Baseline
+Tamil Nadu,Chennai,2011 Census baseline,4646732,0.0,100.0,90.18,175,26553,Census of India 2011,Official Baseline
+Uttar Pradesh,Bahraich,2011 Census baseline,3487731,91.3,8.7,49.36,5217,668,NITI ADP/Census 2011,Official Baseline
+Uttar Pradesh,Balrampur,2011 Census baseline,2148665,92.3,7.7,49.51,3349,642,NITI ADP/Census 2011,Official Baseline
+Uttar Pradesh,Lucknow,2011 Census baseline,4589838,33.8,66.2,77.29,2528,1816,Census of India 2011,Official Baseline
+West Bengal,Maldah,2011 Census baseline,3988845,86.4,13.6,61.73,3733,1069,NITI ADP/Census 2011,Official Baseline
+West Bengal,Kolkata,2011 Census baseline,4496694,0.0,100.0,86.31,185,24306,Census of India 2011,Official Baseline
+Haryana,Nuh (Mewat),2011 Census baseline,1089263,88.6,11.4,54.08,1507,723,NITI ADP/Census 2011,Official Baseline
+Haryana,Gurugram,2011 Census baseline,1514432,31.2,68.8,84.7,1258,1204,Census of India 2011,Official Baseline
+Himachal Pradesh,Chamba,2011 Census baseline,519080,93.0,7.0,72.17,6522,80,NITI ADP/Census 2011,Official Baseline
+Himachal Pradesh,Shimla,2011 Census baseline,814010,75.3,24.7,83.64,5131,159,Census of India 2011,Official Baseline
+Jammu and Kashmir,Baramulla,2011 Census baseline,1008035,81.9,18.1,64.63,4588,305,NITI ADP/Census 2011,Official Baseline
+Jammu and Kashmir,Kupwara,2011 Census baseline,870354,88.0,12.0,64.51,2379,366,NITI ADP/Census 2011,Official Baseline
+Jammu and Kashmir,Ramban,2011 Census baseline,283713,95.8,4.2,54.27,1329,213,NITI ADP/Census 2011,Official Baseline
+Ladakh,Kargil,2011 Census baseline,140802,91.1,8.9,71.34,14036,10,NITI ADP/Census 2011,Official Baseline
+Kerala,Wayanad,2011 Census baseline,817420,96.1,3.9,89.03,2131,384,NITI ADP/Census 2011,Official Baseline
+Kerala,Thiruvananthapuram,2011 Census baseline,3301427,46.2,53.8,93.02,2192,1509,Census of India 2011,Official Baseline
+Manipur,Chandel,2011 Census baseline,144182,83.1,16.9,71.11,3313,43,NITI ADP/Census 2011,Official Baseline
+Manipur,Thoubal,2011 Census baseline,422168,64.5,35.5,74.47,514,821,NITI ADP/Census 2011,Official Baseline
+Meghalaya,Ri-Bhoi,2011 Census baseline,258840,90.2,9.8,75.72,2448,106,NITI ADP/Census 2011,Official Baseline
+Mizoram,Mamit,2011 Census baseline,86364,82.8,17.2,84.93,3025,29,NITI ADP/Census 2011,Official Baseline
+Nagaland,Kiphire,2011 Census baseline,74004,77.8,22.2,69.54,1130,65,NITI ADP/Census 2011,Official Baseline
+Nagaland,Mon,2011 Census baseline,250260,87.4,12.6,56.99,1786,140,NITI ADP/Census 2011,Official Baseline
+Nagaland,Tuensang,2011 Census baseline,196596,81.3,18.7,73.08,2536,78,NITI ADP/Census 2011,Official Baseline
+Punjab,Moga,2011 Census baseline,995746,77.2,22.8,70.68,2216,449,NITI ADP/Census 2011,Official Baseline
+Punjab,Ludhiana,2011 Census baseline,3498739,40.8,59.2,82.2,3705,978,Census of India 2011,Official Baseline
+Rajasthan,Baran,2011 Census baseline,1222747,79.2,20.8,66.68,6992,175,NITI ADP/Census 2011,Official Baseline
+Rajasthan,Dholpur,2011 Census baseline,1206516,79.5,20.5,69.08,3033,398,NITI ADP/Census 2011,Official Baseline
+Rajasthan,Jaisalmer,2011 Census baseline,669919,86.7,13.3,57.22,38401,17,NITI ADP/Census 2011,Official Baseline
+Rajasthan,Karauli,2011 Census baseline,1458248,85.0,15.0,66.17,5058,288,NITI ADP/Census 2011,Official Baseline
+Rajasthan,Sirohi,2011 Census baseline,1036346,79.9,20.1,55.25,5136,202,NITI ADP/Census 2011,Official Baseline
+Sikkim,Gyalshing (West Sikkim),2011 Census baseline,136437,96.2,3.8,77.39,1166,117,NITI ADP/Census 2011,Official Baseline
+Telangana,Jayashankar Bhupalpally,2011 Census baseline,412609,91.8,8.2,57.64,2293,180,NITI ADP/Census 2011,Official Baseline
+Telangana,Kumuram Bheem Asifabad,2011 Census baseline,515812,83.1,16.9,56.72,4878,106,NITI ADP/Census 2011,Official Baseline
+Telangana,Khammam,2011 Census baseline,1401639,77.4,22.6,65.95,4361,321,NITI ADP/Census 2011,Official Baseline
+Telangana,Bhadradri Kothagudem,2011 Census baseline,1069261,68.3,31.7,66.4,7483,143,NITI ADP/Census 2011,Official Baseline
+Tripura,Dhalai,2011 Census baseline,378230,89.3,10.7,85.72,2400,157,NITI ADP/Census 2011,Official Baseline
+Uttarakhand,Haridwar,2011 Census baseline,1890422,63.3,36.7,73.43,2360,801,NITI ADP/Census 2011,Official Baseline
+Uttarakhand,Udham Singh Nagar,2011 Census baseline,1648902,64.4,35.6,73.44,2542,649,NITI ADP/Census 2011,Official Baseline
+Delhi,Central Delhi,2011 Census baseline,582320,0.0,100.0,85.14,25,23293,Census of India 2011,Official Baseline
+Puducherry,Puducherry,2011 Census baseline,950289,30.8,69.2,85.44,293,3231,Census of India 2011,Official Baseline
+Chandigarh,Chandigarh,2011 Census baseline,1055450,2.7,97.3,86.05,114,9258,Census of India 2011,Official Baseline
+Dadra and Nagar Haveli and Daman and Diu,Daman,2011 Census baseline,191173,14.8,85.2,87.07,72,2655,Census of India 2011,Official Baseline
+Lakshadweep,Lakshadweep,2011 Census baseline,64473,21.9,78.1,91.85,30,2149,Census of India 2011,Official Baseline

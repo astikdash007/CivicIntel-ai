@@ -1,0 +1,1076 @@
+[
+  {
+    "intervention_id": "GAJ-EDU-001",
+    "district_id": "21-0353",
+    "district_name": "Gajapati",
+    "state": "Odisha",
+
+    "intervention_name": "Teach Gajapati",
+    "sector": "Education",
+
+    "problem_addressed": "Teacher vacancies and education quality challenges.",
+    "objective": "Increase community participation in school education through volunteer teaching.",
+    "description": "A volunteer-driven education initiative under Mo School Abhiyan in which willing individuals provide teaching support in schools.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": "School students in Gajapati district",
+    "geographic_scope": "District",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "Government of Odisha / Mo School Abhiyan",
+
+    "resources_required": [
+      "Volunteer teachers",
+      "School coordination",
+      "Community participation"
+    ],
+
+    "infrastructure_required": [
+      "Existing school infrastructure"
+    ],
+
+    "technology_used": [],
+
+    "workforce_requirements": [
+      "Volunteer teachers",
+      "School staff coordination"
+    ],
+
+    "outcomes": [
+      {
+        "description": "NITI Aayog reports that volunteer-driven programmes significantly helped improve education quality and participation.",
+        "outcome_value": null,
+        "outcome_unit": null,
+        "outcome_year": null,
+        "measurement_status": "reported",
+        "source_id": "GAJ-NITI-001"
+      }
+    ],
+
+    "sources": [
+      {
+        "source_id": "GAJ-NITI-001",
+        "title": "Teach Gajapati: A Jan Andolan for Quality Education",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2022,
+        "url": "https://niti.gov.in/sites/default/files/2022-09/Best-Practices-from-Aspirational-Districts-Volume-1.pdf",
+        "reference": "Best Practices from Aspirational Districts, Volume 1",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.98,
+
+    "evidence_excerpt": "Official sources document Teach Gajapati as a volunteer-driven education initiative under Mo School Abhiyan.",
+
+    "evidence_notes": "No quantitative cost or beneficiary estimate is asserted because the cited evidence does not establish one."
+  },
+
+  {
+    "intervention_id": "GAJ-AGR-001",
+    "district_id": "21-0353",
+    "district_name": "Gajapati",
+    "state": "Odisha",
+
+    "intervention_name": "Rice Fallow Management",
+    "sector": "Agriculture",
+
+    "problem_addressed": "Under-utilization of rice fallow land during the rabi season.",
+    "objective": "Increase crop intensity, promote pulses and oilseeds, improve soil health, and strengthen farmer livelihoods.",
+    "description": "The district-level Comprehensive Project on Rice Fallow Management for Rabi 2025-2026 targets rice fallow areas for non-paddy crops.",
+
+    "implementation_start": 2025,
+    "implementation_end": 2026,
+
+    "target_population": "Farmers in Gajapati district",
+    "geographic_scope": "All 7 blocks of Gajapati district",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "Department of Agriculture & Farmers' Empowerment, Government of Odisha",
+
+    "resources_required": [
+      "Seeds",
+      "Recommended agricultural inputs",
+      "Agricultural extension support",
+      "Farmer mobilization"
+    ],
+
+    "infrastructure_required": [
+      "Agricultural field infrastructure",
+      "Irrigation where required"
+    ],
+
+    "technology_used": [
+      "ADAPT Portal",
+      "E-Demo Portal",
+      "Digital Crop Survey",
+      "e-Samrudhi Portal"
+    ],
+
+    "workforce_requirements": [
+      "Agricultural extension staff",
+      "Professional implementation agency",
+      "District-level coordination committee"
+    ],
+
+    "outcomes": [],
+
+    "sources": [
+      {
+        "source_id": "GAJ-AGR-RFM-001",
+        "title": "Terms of Reference — Comprehensive Project on Rice Fallow Management, Rabi 2025-2026",
+        "organization": "Department of Agriculture & Farmers' Empowerment, Government of Odisha",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2025,
+        "url": "https://gajapati.odisha.gov.in/sites/default/files/2025-11/RFM_0.pdf",
+        "reference": "District-level project Terms of Reference",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.99,
+
+    "evidence_excerpt": "Official project documentation states that the programme will be implemented across all 7 blocks of Gajapati district for Rabi 2025-2026.",
+
+    "evidence_notes": "The cited project document establishes objectives, scope and implementation activities but does not provide a verified achieved outcome."
+  },
+
+  {
+    "intervention_id": "GAJ-AGR-002",
+    "district_id": "21-0353",
+    "district_name": "Gajapati",
+    "state": "Odisha",
+
+    "intervention_name": "Soil Health Card Scheme",
+    "sector": "Agriculture",
+
+    "problem_addressed": "Need for soil-test-based fertilizer and nutrient management.",
+    "objective": "Promote balanced fertilizer use and improve farm productivity through soil testing and crop-specific recommendations.",
+    "description": "The Soil Health Card scheme has been implemented in Gajapati district, with soil samples collected on a grid basis and recommendations provided to farmers.",
+
+    "implementation_start": 2015,
+    "implementation_end": null,
+
+    "target_population": "Farmers in Gajapati district",
+    "geographic_scope": "District",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "Government agriculture programme",
+
+    "resources_required": [
+      "Soil sampling",
+      "Laboratory testing",
+      "Agricultural extension",
+      "Farmer outreach"
+    ],
+
+    "infrastructure_required": [
+      "Soil testing infrastructure"
+    ],
+
+    "technology_used": [
+      "Soil testing and digital record systems"
+    ],
+
+    "workforce_requirements": [
+      "Agricultural extension personnel",
+      "Soil testing personnel"
+    ],
+
+    "outcomes": [],
+
+    "sources": [
+      {
+        "source_id": "GAJ-AGR-SHC-001",
+        "title": "Agriculture Department — Gajapati",
+        "organization": "Gajapati District Administration, Government of Odisha",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": null,
+        "url": "https://gajapati.odisha.gov.in/en/departments/agriculture",
+        "reference": "Official district agriculture department page",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.96,
+
+    "evidence_excerpt": "The official Gajapati agriculture page states that the Soil Health Card scheme has been implemented in the district since 2015.",
+
+    "evidence_notes": "No quantitative outcome is asserted because the cited page does not provide a verified district-level outcome metric."
+  },
+
+  {
+    "intervention_id": "KOR-AGR-001",
+    "district_id": "21-0363",
+    "district_name": "Koraput",
+    "state": "Odisha",
+
+    "intervention_name": "Custom Hiring Centres for Small and Marginal Farmers",
+    "sector": "Agriculture",
+
+    "problem_addressed": "Small and marginal farmers in Koraput lack access to farm machinery due to high ownership costs, limiting mechanisation and productivity.",
+    "objective": "Provide affordable mechanised farm equipment to small and marginal farmers through a Custom Hiring Centre model, reducing input costs and improving crop yields.",
+    "description": "Custom Hiring Centres (CHCs) established in Koraput district under centrally sponsored schemes make tractors, power tillers, harvesters and other farm implements available for hire. The model targets tribes-dominated smallholder communities in the district and is cited by NITI Aayog as a best practice from Koraput aspirational district.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": "Small and marginal farmers in Koraput district",
+    "geographic_scope": "District",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "Sub-Mission on Agricultural Mechanisation (SMAM), Government of India",
+
+    "resources_required": [
+      "Farm machinery (tractors, power tillers, harvesters)",
+      "Storage and maintenance facility",
+      "Operator training",
+      "Farmer mobilisation and outreach"
+    ],
+
+    "infrastructure_required": [
+      "CHC storage yard",
+      "Rural road access for equipment deployment"
+    ],
+
+    "technology_used": [],
+
+    "workforce_requirements": [
+      "Trained equipment operators",
+      "CHC management staff",
+      "Agricultural extension workers"
+    ],
+
+    "outcomes": [
+      {
+        "description": "NITI Aayog cites CHCs as a documented best practice improving machinery access for smallholder farmers in Koraput.",
+        "outcome_value": null,
+        "outcome_unit": null,
+        "outcome_year": null,
+        "measurement_status": "reported",
+        "source_id": "KOR-NITI-001"
+      }
+    ],
+
+    "sources": [
+      {
+        "source_id": "KOR-NITI-001",
+        "title": "Best Practices from Aspirational Districts — Koraput",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2022,
+        "url": "https://www.niti.gov.in/node/1175",
+        "reference": "NITI Aayog Aspirational Districts Best Practices portal",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.90,
+
+    "evidence_excerpt": "NITI Aayog documents CHCs as an agriculture best practice from Koraput under the aspirational district programme.",
+
+    "evidence_notes": "No quantitative cost per beneficiary or achieved outcome metric is available from the cited source. Beneficiary count is not documented."
+  },
+
+  {
+    "intervention_id": "KOR-AGR-002",
+    "district_id": "21-0363",
+    "district_name": "Koraput",
+    "state": "Odisha",
+
+    "intervention_name": "Holistic Millet Value Chain / Jaivik SRI FPC",
+    "sector": "Agriculture",
+
+    "problem_addressed": "Koraput's tribal smallholder farmers grow traditional millets but lack market linkage, processing capacity, and value addition, suppressing incomes.",
+    "objective": "Build an integrated millet value chain from farm to market by supporting Farmer Producer Companies (FPCs), organic SRI cultivation and branded millet products for retail and export markets.",
+    "description": "The Jaivik SRI FPC initiative in Koraput district develops a holistic millet value chain. Tribal farmers are organised into FPCs to cultivate millets using the System of Rice Intensification (SRI) method under organic protocols. The produce is processed, branded and sold in premium markets. The approach is featured in NITI Aayog's 2024 Millet Compendium as a documented district-level best practice.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": "Tribal millet-growing smallholder farming households in Koraput",
+    "geographic_scope": "District",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "State government and FPC equity; NITI Aayog aspirational district programme",
+
+    "resources_required": [
+      "Millet seed (traditional varieties)",
+      "Organic inputs",
+      "FPC registration and governance",
+      "Processing and packaging capacity",
+      "Market linkage and branding support"
+    ],
+
+    "infrastructure_required": [
+      "Millet processing unit",
+      "Cold/dry storage",
+      "Transportation to market"
+    ],
+
+    "technology_used": [
+      "SRI cultivation methodology",
+      "Organic certification process"
+    ],
+
+    "workforce_requirements": [
+      "FPC management committee",
+      "Agricultural extension trainers",
+      "Quality and processing technicians"
+    ],
+
+    "outcomes": [
+      {
+        "description": "NITI Aayog Millet Compendium documents Koraput as a district-level example of tribal millet FPC and value chain development.",
+        "outcome_value": null,
+        "outcome_unit": null,
+        "outcome_year": null,
+        "measurement_status": "reported",
+        "source_id": "KOR-NITI-002"
+      }
+    ],
+
+    "sources": [
+      {
+        "source_id": "KOR-NITI-002",
+        "title": "Millet Compendium — India's Millet Story: Best Practices",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2024,
+        "url": "https://www.niti.gov.in/sites/default/files/2024-01/Millet-Compendium.pdf",
+        "reference": "NITI Aayog Millet Compendium 2024",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.88,
+
+    "evidence_excerpt": "The NITI Aayog 2024 Millet Compendium features Koraput's Jaivik SRI FPC as a holistic millet value chain model for tribal districts.",
+
+    "evidence_notes": "No quantitative income uplift, beneficiary count or cost-per-beneficiary figure is available from the cited sources. Outcome values remain null."
+  },
+
+  {
+    "intervention_id": "NUH-EDU-001",
+    "district_id": "06-0604",
+    "district_name": "Nuh",
+    "state": "Haryana",
+
+    "intervention_name": "Shiksha Sahayaks",
+    "sector": "Education",
+
+    "problem_addressed": "In 2020, Nuh district had 114 schools with no teacher at all and 112 schools with only a single teacher. Pupil-teacher ratios far exceeded RTE norms, and school transition rates were severely depressed, especially for girls and minority-community students.",
+    "objective": "Address acute teacher shortage by recruiting locally rooted Shiksha Sahayaks — para-teachers drawn from minority communities, rural backgrounds and women — to restore functional teacher coverage across all schools, raise RTE pupil-teacher-ratio compliance, and improve school-level transition rates.",
+    "description": "The Shiksha Sahayak programme recruited 1000 para-teachers (Shiksha Sahayaks) specifically in Nuh district of Haryana. Recruitment prioritised local candidates: 51% from minority communities, 81% from rural backgrounds, and 50% women. The programme is cited by NITI Aayog as a Stories of Change intervention under the Aspirational Districts Programme.",
+
+    "implementation_start": 2020,
+    "implementation_end": null,
+
+    "target_population": "School-going children in Nuh district, with emphasis on minority-community, girl, and rural students",
+    "geographic_scope": "District — all government schools in Nuh",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "Government of Haryana / Aspirational Districts Programme",
+
+    "resources_required": [
+      "Trained para-teacher recruits",
+      "District-level recruitment and selection process",
+      "Community mobilisation for candidate identification",
+      "Teacher training and orientation programme"
+    ],
+
+    "infrastructure_required": [
+      "Existing government school infrastructure"
+    ],
+
+    "technology_used": [],
+
+    "workforce_requirements": [
+      "1000 Shiksha Sahayaks (para-teachers)",
+      "District education department coordination",
+      "Block-level education officers"
+    ],
+
+    "outcomes": [
+      {
+        "description": "RTE pupil-teacher-ratio compliance",
+        "outcome_value": 71.0,
+        "outcome_unit": "% of schools compliant",
+        "outcome_year": 2023,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "RTE pupil-teacher-ratio compliance (baseline)",
+        "outcome_value": 40.0,
+        "outcome_unit": "% of schools compliant",
+        "outcome_year": 2018,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Primary to upper-primary school transition rate",
+        "outcome_value": 97.0,
+        "outcome_unit": "%",
+        "outcome_year": 2023,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Primary to upper-primary transition rate (baseline)",
+        "outcome_value": 89.0,
+        "outcome_unit": "%",
+        "outcome_year": 2018,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Upper-primary to secondary school transition rate",
+        "outcome_value": 85.0,
+        "outcome_unit": "%",
+        "outcome_year": 2023,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Upper-primary to secondary transition rate (baseline)",
+        "outcome_value": 70.0,
+        "outcome_unit": "%",
+        "outcome_year": 2018,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Class 3 NAS language score",
+        "outcome_value": 61.0,
+        "outcome_unit": "% score",
+        "outcome_year": 2023,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Class 3 NAS language score (baseline)",
+        "outcome_value": 51.0,
+        "outcome_unit": "% score",
+        "outcome_year": 2018,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Class 8 NAS language score",
+        "outcome_value": 51.0,
+        "outcome_unit": "% score",
+        "outcome_year": 2023,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Class 8 NAS language score (baseline)",
+        "outcome_value": 40.0,
+        "outcome_unit": "% score",
+        "outcome_year": 2018,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      },
+      {
+        "description": "Local youth employed as Shiksha Sahayaks",
+        "outcome_value": 600.0,
+        "outcome_unit": "persons (minimum documented figure)",
+        "outcome_year": 2023,
+        "measurement_status": "reported",
+        "source_id": "NUH-NITI-001"
+      }
+    ],
+
+    "sources": [
+      {
+        "source_id": "NUH-NITI-001",
+        "title": "Stories of Change — Aspirational Districts and Blocks: Nuh, Haryana",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2025,
+        "url": "https://niti.gov.in/sites/default/files/2025-08/stories-of-chnage-aspirational-districts-and-blocks.pdf",
+        "reference": "NITI Aayog Stories of Change — Aspirational Districts and Blocks, 2025",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.97,
+
+    "evidence_excerpt": "NITI Aayog 2025 Stories of Change documents: 114 schools without any teacher and 112 with only one teacher (2020); 1000 Shiksha Sahayaks recruited; 51% minority-community, 81% rural, 50% women. RTE PTR compliance improved from 40% (2018) to 71% (2023). Primary-to-upper-primary transition 89%→97%; upper-primary-to-secondary 70%→85%. Class 3 language 51%→61%; Class 8 language 40%→51%. Over 600 local youth employed.",
+
+    "evidence_notes": "No programme cost or per-pupil expenditure is documented in the cited source. cost remains null. Outcome figures are as cited in the NITI Aayog document; they are benchmark outcomes for Nuh district, not projections for any target district."
+  },
+
+  {
+    "intervention_id": "BAR-HLT-001",
+    "district_id": "01-0003",
+    "district_name": "Baramulla",
+    "state": "Jammu And Kashmir",
+
+    "intervention_name": "Continuous Quality Management at District Hospital Baramulla",
+    "sector": "Health",
+
+    "problem_addressed": "District Hospital Baramulla required a systematic quality improvement framework to raise clinical standards, patient safety and service delivery consistency.",
+    "objective": "Introduce continuous quality management (CQM) practices at the district hospital level to improve patient outcomes and institutional health delivery standards.",
+    "description": "District Hospital Baramulla implemented a continuous quality management initiative documented by NITI Aayog as a health best practice from Baramulla under the Aspirational Districts Programme. The initiative involved quality audits, standard operating procedures and staff capacity building to sustain improvement cycles.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": "Patients and health service users in Baramulla district",
+    "geographic_scope": "District Hospital Baramulla",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "National Health Mission / Government of Jammu and Kashmir",
+
+    "resources_required": [
+      "Quality management team",
+      "Staff training capacity",
+      "Monitoring and audit systems"
+    ],
+
+    "infrastructure_required": [
+      "District hospital facility"
+    ],
+
+    "technology_used": [],
+
+    "workforce_requirements": [
+      "Quality management coordinator",
+      "Clinical and nursing staff trained in CQM protocols",
+      "District health officer oversight"
+    ],
+
+    "outcomes": [
+      {
+        "description": "NITI Aayog cites continuous quality management at District Hospital Baramulla as a documented best practice for improving hospital service quality.",
+        "outcome_value": null,
+        "outcome_unit": null,
+        "outcome_year": null,
+        "measurement_status": "reported",
+        "source_id": "BAR-NITI-001"
+      }
+    ],
+
+    "sources": [
+      {
+        "source_id": "BAR-NITI-001",
+        "title": "Best Practices from Aspirational Districts — Baramulla",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2023,
+        "url": "https://www.niti.gov.in/node/367",
+        "reference": "NITI Aayog Aspirational Districts Best Practices — Baramulla",
+        "evidence_quality": "high",
+        "verified": true
+      },
+      {
+        "source_id": "BAR-NITI-002",
+        "title": "Best Practices from Aspirational Districts, Volume 2",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2023,
+        "url": "https://www.niti.gov.in/sites/default/files/2023-06/Best-Practices.pdf",
+        "reference": "NITI Aayog Best Practices PDF 2023",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.88,
+
+    "evidence_excerpt": "NITI Aayog documents continuous quality management at District Hospital Baramulla as a health delivery best practice.",
+
+    "evidence_notes": "No quantitative outcome metric (mortality rates, patient throughput, quality scores) is available from the cited sources. Quantitative fields remain null."
+  },
+
+  {
+    "intervention_id": "BAR-HLT-002",
+    "district_id": "01-0003",
+    "district_name": "Baramulla",
+    "state": "Jammu And Kashmir",
+
+    "intervention_name": "24x7 Blood Bank and Emergency Blood Storage",
+    "sector": "Health",
+
+    "problem_addressed": "Emergency patients in Baramulla district faced delayed access to blood during critical situations due to inadequate blood banking infrastructure and limited operating hours.",
+    "objective": "Establish a round-the-clock blood bank at District Hospital Baramulla with emergency blood storage capacity to eliminate blood-shortage delays in emergency and maternal care.",
+    "description": "A 24x7 blood bank and emergency blood storage facility was established at District Hospital Baramulla, documented by NITI Aayog as a best practice intervention. The facility ensures continuous availability of blood for emergencies, surgeries and maternal care throughout the district.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": "Emergency patients and maternal health service users in Baramulla district",
+    "geographic_scope": "District Hospital Baramulla",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "National Health Mission / Government of Jammu and Kashmir",
+
+    "resources_required": [
+      "Blood bank equipment",
+      "Refrigeration and storage infrastructure",
+      "Trained blood bank technicians",
+      "Blood donation mobilisation"
+    ],
+
+    "infrastructure_required": [
+      "Dedicated blood bank room",
+      "Power backup for refrigeration",
+      "District hospital facility"
+    ],
+
+    "technology_used": [
+      "Refrigerated blood storage equipment"
+    ],
+
+    "workforce_requirements": [
+      "Blood bank technicians",
+      "Nursing staff for 24x7 coverage",
+      "Medical officer oversight"
+    ],
+
+    "outcomes": [
+      {
+        "description": "NITI Aayog documents 24x7 blood bank availability at District Hospital Baramulla as an emergency preparedness best practice.",
+        "outcome_value": null,
+        "outcome_unit": null,
+        "outcome_year": null,
+        "measurement_status": "reported",
+        "source_id": "BAR-NITI-001"
+      }
+    ],
+
+    "sources": [
+      {
+        "source_id": "BAR-NITI-001",
+        "title": "Best Practices from Aspirational Districts — Baramulla",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2023,
+        "url": "https://www.niti.gov.in/node/367",
+        "reference": "NITI Aayog Aspirational Districts Best Practices — Baramulla",
+        "evidence_quality": "high",
+        "verified": true
+      },
+      {
+        "source_id": "BAR-NITI-002",
+        "title": "Best Practices from Aspirational Districts, Volume 2",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2023,
+        "url": "https://www.niti.gov.in/sites/default/files/2023-06/Best-Practices.pdf",
+        "reference": "NITI Aayog Best Practices PDF 2023",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.88,
+
+    "evidence_excerpt": "NITI Aayog documents a 24x7 blood bank with emergency blood storage at District Hospital Baramulla as a health best practice.",
+
+    "evidence_notes": "No quantitative outcomes (units of blood stored, lives saved, number of emergencies handled) are available from the cited sources. Quantitative fields remain null."
+  },
+
+  {
+    "intervention_id": "BAR-EDU-001",
+    "district_id": "01-0003",
+    "district_name": "Baramulla",
+    "state": "Jammu And Kashmir",
+
+    "intervention_name": "Enrollment Drives and School Improvement with Community Support",
+    "sector": "Education",
+
+    "problem_addressed": "Out-of-school children and low enrollment rates in Baramulla district, compounded by community disengagement from school governance.",
+    "objective": "Increase school enrollment and improve school quality through community-led enrollment drives and participatory school improvement activities.",
+    "description": "Baramulla district implemented structured enrollment drives in partnership with community groups to bring out-of-school children into government schools. Complementary community support activities improved school infrastructure and learning environments. NITI Aayog documents this as a best practice under the Aspirational Districts Programme.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": "Out-of-school children and school-going children in Baramulla district",
+    "geographic_scope": "District",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "Government of Jammu and Kashmir / Samagra Shiksha",
+
+    "resources_required": [
+      "Community mobilisation teams",
+      "School Management Committee (SMC) activation",
+      "Enrollment campaign materials"
+    ],
+
+    "infrastructure_required": [
+      "Existing government school infrastructure"
+    ],
+
+    "technology_used": [],
+
+    "workforce_requirements": [
+      "Block-level education officers",
+      "Community liaison workers",
+      "School teachers and headmasters"
+    ],
+
+    "outcomes": [
+      {
+        "description": "NITI Aayog documents community-driven enrollment drives in Baramulla as a best practice that increased school enrollment.",
+        "outcome_value": null,
+        "outcome_unit": null,
+        "outcome_year": null,
+        "measurement_status": "reported",
+        "source_id": "BAR-NITI-001"
+      }
+    ],
+
+    "sources": [
+      {
+        "source_id": "BAR-NITI-001",
+        "title": "Best Practices from Aspirational Districts — Baramulla",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2023,
+        "url": "https://www.niti.gov.in/node/367",
+        "reference": "NITI Aayog Aspirational Districts Best Practices — Baramulla",
+        "evidence_quality": "high",
+        "verified": true
+      },
+      {
+        "source_id": "BAR-NITI-002",
+        "title": "Best Practices from Aspirational Districts, Volume 2",
+        "organization": "NITI Aayog",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": 2023,
+        "url": "https://www.niti.gov.in/sites/default/files/2023-06/Best-Practices.pdf",
+        "reference": "NITI Aayog Best Practices PDF 2023",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.85,
+
+    "evidence_excerpt": "NITI Aayog documents community-supported enrollment drives and school improvement in Baramulla as an education best practice.",
+
+    "evidence_notes": "No quantitative enrollment increase figure is available from the cited sources. Outcome values remain null."
+  },
+
+  {
+    "intervention_id": "ANN-WAT-001",
+    "district_id": "01-0001",
+    "district_name": "Anantnag",
+    "state": "Jammu And Kashmir",
+
+    "intervention_name": "Jal Jeevan Mission — District Anantnag Action Plan",
+    "sector": "Water",
+
+    "problem_addressed": "A significant proportion of rural households in Anantnag district lack access to safe piped drinking water from reliable sources, relying instead on unprotected surface water or distant sources.",
+    "objective": "Provide Functional Household Tap Connections (FHTC) to every rural household in Anantnag district by ensuring block-wise planned piped water supply infrastructure under the Jal Jeevan Mission framework.",
+    "description": "The Public Health Engineering (PHE) Department, Anantnag has prepared a JJM district action plan covering block-wise physical coverage targets and distribution infrastructure for piped safe drinking water supply. The plan addresses rural piped water distribution across all blocks in the district under the Government of India's Jal Jeevan Mission.",
+
+    "implementation_start": 2019,
+    "implementation_end": null,
+
+    "target_population": "Rural households in Anantnag district without piped water connections",
+    "geographic_scope": "All blocks in Anantnag district",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": "Jal Jeevan Mission, Government of India / Government of Jammu and Kashmir",
+
+    "resources_required": [
+      "Water source development",
+      "Distribution pipeline network",
+      "Storage reservoirs",
+      "Community water management structure"
+    ],
+
+    "infrastructure_required": [
+      "Piped water distribution network",
+      "Water treatment and storage",
+      "Household tap connections"
+    ],
+
+    "technology_used": [
+      "Piped water supply distribution systems"
+    ],
+
+    "workforce_requirements": [
+      "PHE Department engineers",
+      "Construction workforce",
+      "Village Water and Sanitation Committee (VWSC) members"
+    ],
+
+    "outcomes": [],
+
+    "sources": [
+      {
+        "source_id": "ANN-PHE-001",
+        "title": "Jal Jeevan Mission — District Anantnag",
+        "organization": "Public Health Engineering Department, Anantnag",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": null,
+        "url": "https://anantnag.nic.in/phe/",
+        "reference": "Official PHE Department page, Anantnag District",
+        "evidence_quality": "high",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.85,
+
+    "evidence_excerpt": "The official Anantnag PHE page documents the Jal Jeevan Mission district action plan with block-wise coverage targets for piped drinking water.",
+
+    "evidence_notes": "Achieved household coverage, beneficiary count, and project cost are not available from the official PHE page. The page documents planning scope and distribution intent. No achieved coverage figure is asserted. Outcome values remain null."
+  },
+
+  {
+    "intervention_id": "KOP-LIV-001",
+    "district_id": "29-0543",
+    "district_name": "Koppal",
+    "state": "Karnataka",
+
+    "intervention_name": "MGNREGS — Koppal District",
+    "sector": "Livelihood",
+
+    "problem_addressed": null,
+    "objective": null,
+    "description": "MGNREGS (Mahatma Gandhi National Rural Employment Guarantee Scheme) is listed as a best practice / success story by the official Koppal district administration website.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": null,
+    "geographic_scope": "Koppal district",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": null,
+
+    "resources_required": [],
+    "infrastructure_required": [],
+    "technology_used": [],
+    "workforce_requirements": [],
+
+    "outcomes": [],
+
+    "sources": [
+      {
+        "source_id": "KOP-NIC-001",
+        "title": "Best Practices and Success Stories — Koppal District",
+        "organization": "Koppal District Administration, Government of Karnataka",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": null,
+        "url": "https://koppal.nic.in/en/best-practices-and-success-stories/",
+        "reference": "Official Koppal district best practices page",
+        "evidence_quality": "medium",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.60,
+
+    "evidence_excerpt": "The official Koppal district website lists MGNREGS under its best practices and success stories section.",
+
+    "evidence_notes": "Only official best-practice listing verified; detailed implementation evidence not yet extracted. Problem addressed, objective, beneficiary count, cost, and outcomes are unavailable from the listing alone and have not been fabricated."
+  },
+
+  {
+    "intervention_id": "KOP-INF-001",
+    "district_id": "29-0543",
+    "district_name": "Koppal",
+    "state": "Karnataka",
+
+    "intervention_name": "Swachh Bharat Mission — Koppal District",
+    "sector": "Infrastructure",
+
+    "problem_addressed": null,
+    "objective": null,
+    "description": "Swachh Bharat Mission is listed as a best practice / success story by the official Koppal district administration website.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": null,
+    "geographic_scope": "Koppal district",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": null,
+
+    "resources_required": [],
+    "infrastructure_required": [],
+    "technology_used": [],
+    "workforce_requirements": [],
+
+    "outcomes": [],
+
+    "sources": [
+      {
+        "source_id": "KOP-NIC-001",
+        "title": "Best Practices and Success Stories — Koppal District",
+        "organization": "Koppal District Administration, Government of Karnataka",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": null,
+        "url": "https://koppal.nic.in/en/best-practices-and-success-stories/",
+        "reference": "Official Koppal district best practices page",
+        "evidence_quality": "medium",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.60,
+
+    "evidence_excerpt": "The official Koppal district website lists Swachh Bharat Mission under its best practices and success stories section.",
+
+    "evidence_notes": "Only official best-practice listing verified; detailed implementation evidence not yet extracted. Problem addressed, objective, beneficiary count, cost, and outcomes are unavailable from the listing alone and have not been fabricated."
+  },
+
+  {
+    "intervention_id": "KOP-HLT-001",
+    "district_id": "29-0543",
+    "district_name": "Koppal",
+    "state": "Karnataka",
+
+    "intervention_name": "Chilume / National Health Mission — Koppal District",
+    "sector": "Health",
+
+    "problem_addressed": null,
+    "objective": null,
+    "description": "Chilume (a Karnataka community health outreach programme) and the National Health Mission are listed as a combined best practice / success story by the official Koppal district administration website.",
+
+    "implementation_start": null,
+    "implementation_end": null,
+
+    "target_population": null,
+    "geographic_scope": "Koppal district",
+
+    "beneficiary_count": null,
+
+    "cost": null,
+    "cost_unit": null,
+    "cost_year": null,
+
+    "funding_source": null,
+
+    "resources_required": [],
+    "infrastructure_required": [],
+    "technology_used": [],
+    "workforce_requirements": [],
+
+    "outcomes": [],
+
+    "sources": [
+      {
+        "source_id": "KOP-NIC-001",
+        "title": "Best Practices and Success Stories — Koppal District",
+        "organization": "Koppal District Administration, Government of Karnataka",
+        "source_type": "PRIMARY_OFFICIAL",
+        "publication_year": null,
+        "url": "https://koppal.nic.in/en/best-practices-and-success-stories/",
+        "reference": "Official Koppal district best practices page",
+        "evidence_quality": "medium",
+        "verified": true
+      }
+    ],
+
+    "evidence_status": "documented",
+    "extraction_method": "manual",
+    "extraction_confidence": 0.60,
+
+    "evidence_excerpt": "The official Koppal district website lists Chilume / National Health Mission under its best practices and success stories section.",
+
+    "evidence_notes": "Only official best-practice listing verified; detailed implementation evidence not yet extracted. Problem addressed, objective, beneficiary count, cost, and outcomes are unavailable from the listing alone and have not been fabricated."
+  }
+]

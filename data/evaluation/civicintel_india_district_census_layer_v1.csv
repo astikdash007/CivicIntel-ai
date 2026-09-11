@@ -1,0 +1,782 @@
+CivicIntel_District_ID,state_code,state_name,district_code,district_name,_key,Population_2011,Male_Population_2011,Female_Population_2011,Age_0_6_Population_2011,SC_Population_2011,ST_Population_2011,Literate_Population_2011,Illiterate_Population_2011,Census_2011_Match_Status,Census_2011_Source
+01-0001,1,Jammu And Kashmir,1,Anantnag,jammu and kashmir|anantnag,1078692.0,559767.0,518925.0,208538.0,1826.0,116006.0,545532.0,533160.0,Matched historical district,Census of India 2011 PCA
+01-0002,1,Jammu And Kashmir,2,Budgam,jammu and kashmir|budgam,753745.0,398041.0,355704.0,155202.0,368.0,23912.0,335649.0,418096.0,Matched historical district,Census of India 2011 PCA
+01-0003,1,Jammu And Kashmir,3,Baramulla,jammu and kashmir|baramulla,1008039.0,534733.0,473306.0,164581.0,1476.0,37705.0,545149.0,462890.0,Matched historical district,Census of India 2011 PCA
+01-0004,1,Jammu And Kashmir,4,Doda,jammu and kashmir|doda,409936.0,213641.0,196295.0,71240.0,53408.0,39216.0,219083.0,190853.0,Matched historical district,Census of India 2011 PCA
+01-0005,1,Jammu And Kashmir,5,Jammu,jammu and kashmir|jammu,1529958.0,813821.0,716137.0,167363.0,377991.0,69193.0,1137135.0,392823.0,Matched historical district,Census of India 2011 PCA
+01-0007,1,Jammu And Kashmir,7,Kathua,jammu and kashmir|kathua,616435.0,326109.0,290326.0,83936.0,141224.0,53307.0,389204.0,227231.0,Matched historical district,Census of India 2011 PCA
+01-0008,1,Jammu And Kashmir,8,Kupwara,jammu and kashmir|kupwara,870354.0,474190.0,396164.0,188798.0,1048.0,70352.0,439654.0,430700.0,Matched historical district,Census of India 2011 PCA
+01-0010,1,Jammu And Kashmir,10,Poonch,jammu and kashmir|poonch,476835.0,251899.0,224936.0,84674.0,556.0,176101.0,261724.0,215111.0,Matched historical district,Census of India 2011 PCA
+01-0011,1,Jammu And Kashmir,11,Pulwama,jammu and kashmir|pulwama,560440.0,293064.0,267376.0,97374.0,402.0,22607.0,293958.0,266482.0,Matched historical district,Census of India 2011 PCA
+01-0012,1,Jammu And Kashmir,12,Rajouri,jammu and kashmir|rajouri,642415.0,345351.0,297064.0,108271.0,48157.0,232815.0,364109.0,278306.0,Matched historical district,Census of India 2011 PCA
+01-0013,1,Jammu And Kashmir,13,Srinagar,jammu and kashmir|srinagar,1236829.0,651124.0,585705.0,158300.0,1068.0,8935.0,748584.0,488245.0,Matched historical district,Census of India 2011 PCA
+01-0014,1,Jammu And Kashmir,14,Udhampur,jammu and kashmir|udhampur,554985.0,296784.0,258201.0,84332.0,138569.0,56309.0,322354.0,232631.0,Matched historical district,Census of India 2011 PCA
+01-0620,1,Jammu And Kashmir,620,Kishtwar,jammu and kashmir|kishtwar,230696.0,120165.0,110531.0,39396.0,14307.0,38149.0,107506.0,123190.0,Matched historical district,Census of India 2011 PCA
+01-0621,1,Jammu And Kashmir,621,Ramban,jammu and kashmir|ramban,283713.0,149132.0,134581.0,55092.0,13920.0,39772.0,124065.0,159648.0,Matched historical district,Census of India 2011 PCA
+01-0622,1,Jammu And Kashmir,622,Kulgam,jammu and kashmir|kulgam,424483.0,217620.0,206863.0,71501.0,21.0,26525.0,209085.0,215398.0,Matched historical district,Census of India 2011 PCA
+01-0623,1,Jammu And Kashmir,623,Bandipora,jammu and kashmir|bandipora,,,,,,,,,No direct historical match,Census of India 2011 PCA
+01-0624,1,Jammu And Kashmir,624,Samba,jammu and kashmir|samba,318898.0,169124.0,149774.0,38669.0,91835.0,17573.0,228139.0,90759.0,Matched historical district,Census of India 2011 PCA
+01-0625,1,Jammu And Kashmir,625,Shopian,jammu and kashmir|shopian,266215.0,136480.0,129735.0,41547.0,43.0,21820.0,136500.0,129715.0,Matched historical district,Census of India 2011 PCA
+01-0626,1,Jammu And Kashmir,626,Ganderbal,jammu and kashmir|ganderbal,297446.0,158720.0,138726.0,50594.0,117.0,61070.0,143276.0,154170.0,Matched historical district,Census of India 2011 PCA
+01-0627,1,Jammu And Kashmir,627,Reasi,jammu and kashmir|reasi,314667.0,166461.0,148206.0,55799.0,37757.0,88365.0,150542.0,164125.0,Matched historical district,Census of India 2011 PCA
+02-0015,2,Himachal Pradesh,15,Bilaspur,himachal pradesh|bilaspur,381956.0,192764.0,189192.0,41956.0,98989.0,10693.0,287620.0,94336.0,Matched historical district,Census of India 2011 PCA
+02-0016,2,Himachal Pradesh,16,Chamba,himachal pradesh|chamba,519080.0,261320.0,257760.0,70359.0,111690.0,135500.0,323842.0,195238.0,Matched historical district,Census of India 2011 PCA
+02-0017,2,Himachal Pradesh,17,Hamirpur,himachal pradesh|hamirpur,454768.0,217070.0,237698.0,48548.0,109256.0,3044.0,358091.0,96677.0,Matched historical district,Census of India 2011 PCA
+02-0018,2,Himachal Pradesh,18,Kangra,himachal pradesh|kangra,1510075.0,750591.0,759484.0,164607.0,319385.0,84564.0,1152640.0,357435.0,Matched historical district,Census of India 2011 PCA
+02-0019,2,Himachal Pradesh,19,Kinnaur,himachal pradesh|kinnaur,84121.0,46249.0,37872.0,8246.0,14750.0,48746.0,60699.0,23422.0,Matched historical district,Census of India 2011 PCA
+02-0020,2,Himachal Pradesh,20,Kullu,himachal pradesh|kullu,437903.0,225452.0,212451.0,50431.0,122659.0,16822.0,307672.0,130231.0,Matched historical district,Census of India 2011 PCA
+02-0021,2,Himachal Pradesh,21,Lahaul And Spiti,himachal pradesh|lahaul and spiti,,,,,,,,,No direct historical match,Census of India 2011 PCA
+02-0022,2,Himachal Pradesh,22,Mandi,himachal pradesh|mandi,999777.0,498065.0,501712.0,112074.0,293739.0,12787.0,723747.0,276030.0,Matched historical district,Census of India 2011 PCA
+02-0023,2,Himachal Pradesh,23,Shimla,himachal pradesh|shimla,814010.0,425039.0,388971.0,81564.0,215777.0,8755.0,612642.0,201368.0,Matched historical district,Census of India 2011 PCA
+02-0024,2,Himachal Pradesh,24,Sirmaur,himachal pradesh|sirmaur,529855.0,276289.0,253566.0,69620.0,160745.0,11262.0,362645.0,167210.0,Matched historical district,Census of India 2011 PCA
+02-0025,2,Himachal Pradesh,25,Solan,himachal pradesh|solan,580320.0,308754.0,271566.0,68137.0,164536.0,25645.0,428578.0,151742.0,Matched historical district,Census of India 2011 PCA
+02-0026,2,Himachal Pradesh,26,Una,himachal pradesh|una,521173.0,263692.0,257481.0,59231.0,115491.0,8601.0,399715.0,121458.0,Matched historical district,Census of India 2011 PCA
+03-0027,3,Punjab,27,Amritsar,punjab|amritsar,2490656.0,1318408.0,1172248.0,281795.0,770864.0,0.0,1684770.0,805886.0,Matched historical district,Census of India 2011 PCA
+03-0028,3,Punjab,28,Bathinda,punjab|bathinda,1388525.0,743197.0,645328.0,151145.0,450473.0,0.0,844868.0,543657.0,Matched historical district,Census of India 2011 PCA
+03-0029,3,Punjab,29,Faridkot,punjab|faridkot,617508.0,326671.0,290837.0,69311.0,240328.0,0.0,381285.0,236223.0,Matched historical district,Census of India 2011 PCA
+03-0030,3,Punjab,30,Fatehgarh Sahib,punjab|fatehgarh sahib,600163.0,320795.0,279368.0,63271.0,192493.0,0.0,426033.0,174130.0,Matched historical district,Census of India 2011 PCA
+03-0031,3,Punjab,31,Ferozepur,punjab|ferozepur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+03-0032,3,Punjab,32,Gurdaspur,punjab|gurdaspur,2298323.0,1212617.0,1085706.0,253579.0,580576.0,0.0,1634719.0,663604.0,Matched historical district,Census of India 2011 PCA
+03-0033,3,Punjab,33,Hoshiarpur,punjab|hoshiarpur,1586625.0,809057.0,777568.0,168331.0,557504.0,0.0,1199699.0,386926.0,Matched historical district,Census of India 2011 PCA
+03-0034,3,Punjab,34,Jalandhar,punjab|jalandhar,2193590.0,1145211.0,1048379.0,226302.0,854444.0,0.0,1622537.0,571053.0,Matched historical district,Census of India 2011 PCA
+03-0035,3,Punjab,35,Kapurthala,punjab|kapurthala,815168.0,426311.0,388857.0,86025.0,276707.0,0.0,576567.0,238601.0,Matched historical district,Census of India 2011 PCA
+03-0036,3,Punjab,36,Ludhiana,punjab|ludhiana,3498739.0,1867816.0,1630923.0,384114.0,923358.0,0.0,2560225.0,938514.0,Matched historical district,Census of India 2011 PCA
+03-0037,3,Punjab,37,Mansa,punjab|mansa,769751.0,408732.0,361019.0,84763.0,258878.0,0.0,423560.0,346191.0,Matched historical district,Census of India 2011 PCA
+03-0038,3,Punjab,38,Moga,punjab|moga,995746.0,525920.0,469826.0,107336.0,363417.0,0.0,627889.0,367857.0,Matched historical district,Census of India 2011 PCA
+03-0039,3,Punjab,39,Sri Muktsar Sahib,punjab|sri muktsar sahib,,,,,,,,,No direct historical match,Census of India 2011 PCA
+03-0040,3,Punjab,40,Shahid Bhagat Singh Nagar,punjab|shahid bhagat singh nagar,612310.0,313291.0,299019.0,62719.0,260284.0,0.0,438459.0,173851.0,Matched historical district,Census of India 2011 PCA
+03-0041,3,Punjab,41,Patiala,punjab|patiala,1895686.0,1002522.0,893164.0,212892.0,465359.0,0.0,1266791.0,628895.0,Matched historical district,Census of India 2011 PCA
+03-0042,3,Punjab,42,Rupnagar,punjab|rupnagar,684627.0,357485.0,327142.0,72926.0,180905.0,0.0,502731.0,181896.0,Matched historical district,Census of India 2011 PCA
+03-0043,3,Punjab,43,Sangrur,punjab|sangrur,1655169.0,878029.0,777140.0,181334.0,461609.0,0.0,1002077.0,653092.0,Matched historical district,Census of India 2011 PCA
+03-0605,3,Punjab,605,Barnala,punjab|barnala,595527.0,317522.0,278005.0,64987.0,192001.0,0.0,359831.0,235696.0,Matched historical district,Census of India 2011 PCA
+03-0608,3,Punjab,608,S.A.S Nagar,punjab|s a s nagar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+03-0609,3,Punjab,609,Tarn Taran,punjab|tarn taran,1119627.0,589369.0,530258.0,137223.0,377468.0,0.0,666162.0,453465.0,Matched historical district,Census of India 2011 PCA
+03-0651,3,Punjab,651,Fazilka,punjab|fazilka,,,,,,,,,No direct historical match,Census of India 2011 PCA
+03-0662,3,Punjab,662,Pathankot,punjab|pathankot,,,,,,,,,No direct historical match,Census of India 2011 PCA
+03-0737,3,Punjab,737,Malerkotla,punjab|malerkotla,,,,,,,,,No direct historical match,Census of India 2011 PCA
+05-0045,5,Uttarakhand,45,Almora,uttarakhand|almora,622506.0,291081.0,331425.0,80082.0,150995.0,1281.0,436497.0,186009.0,Matched historical district,Census of India 2011 PCA
+05-0046,5,Uttarakhand,46,Bageshwar,uttarakhand|bageshwar,259898.0,124326.0,135572.0,35560.0,72061.0,1982.0,179483.0,80415.0,Matched historical district,Census of India 2011 PCA
+05-0047,5,Uttarakhand,47,Chamoli,uttarakhand|chamoli,391605.0,193991.0,197614.0,52161.0,79317.0,12260.0,280556.0,111049.0,Matched historical district,Census of India 2011 PCA
+05-0048,5,Uttarakhand,48,Champawat,uttarakhand|champawat,259648.0,131125.0,128523.0,37028.0,47383.0,1339.0,177726.0,81922.0,Matched historical district,Census of India 2011 PCA
+05-0049,5,Uttarakhand,49,Dehradun,uttarakhand|dehradun,1696694.0,892199.0,804495.0,201652.0,228901.0,111663.0,1259506.0,437188.0,Matched historical district,Census of India 2011 PCA
+05-0050,5,Uttarakhand,50,Haridwar,uttarakhand|haridwar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+05-0051,5,Uttarakhand,51,Nainital,uttarakhand|nainital,954605.0,493666.0,460939.0,124272.0,191206.0,7495.0,696500.0,258105.0,Matched historical district,Census of India 2011 PCA
+05-0052,5,Uttarakhand,52,Pauri Garhwal,uttarakhand|pauri garhwal,,,,,,,,,No direct historical match,Census of India 2011 PCA
+05-0053,5,Uttarakhand,53,Pithoragarh,uttarakhand|pithoragarh,483439.0,239306.0,244133.0,63293.0,120378.0,19535.0,345550.0,137889.0,Matched historical district,Census of India 2011 PCA
+05-0054,5,Uttarakhand,54,Rudraprayag,uttarakhand|rudraprayag,242285.0,114589.0,127696.0,32046.0,47679.0,386.0,170933.0,71352.0,Matched historical district,Census of India 2011 PCA
+05-0055,5,Uttarakhand,55,Tehri Garhwal,uttarakhand|tehri garhwal,618931.0,297986.0,320945.0,84657.0,102130.0,875.0,407994.0,210937.0,Matched historical district,Census of India 2011 PCA
+05-0056,5,Uttarakhand,56,Udham Singh Nagar,uttarakhand|udham singh nagar,1648902.0,858783.0,790119.0,229162.0,238264.0,123037.0,1037839.0,611063.0,Matched historical district,Census of India 2011 PCA
+05-0057,5,Uttarakhand,57,Uttarkashi,uttarakhand|uttarkashi,330086.0,168597.0,161489.0,46307.0,80567.0,3512.0,215126.0,114960.0,Matched historical district,Census of India 2011 PCA
+06-0058,6,Haryana,58,Ambala,haryana|ambala,1128350.0,598703.0,529647.0,127689.0,296246.0,0.0,818025.0,310325.0,Matched historical district,Census of India 2011 PCA
+06-0059,6,Haryana,59,Bhiwani,haryana|bhiwani,1634445.0,866672.0,767773.0,212011.0,341162.0,0.0,1069871.0,564574.0,Matched historical district,Census of India 2011 PCA
+06-0060,6,Haryana,60,Faridabad,haryana|faridabad,1809733.0,966110.0,843623.0,251955.0,223799.0,0.0,1272739.0,536994.0,Matched historical district,Census of India 2011 PCA
+06-0061,6,Haryana,61,Fatehabad,haryana|fatehabad,942011.0,495360.0,446651.0,121024.0,284357.0,0.0,557578.0,384433.0,Matched historical district,Census of India 2011 PCA
+06-0062,6,Haryana,62,Gurugram,haryana|gurugram,,,,,,,,,No direct historical match,Census of India 2011 PCA
+06-0063,6,Haryana,63,Hisar,haryana|hisar,1743931.0,931562.0,812369.0,215167.0,408785.0,0.0,1114311.0,629620.0,Matched historical district,Census of India 2011 PCA
+06-0064,6,Haryana,64,Jhajjar,haryana|jhajjar,958405.0,514667.0,443738.0,120051.0,170448.0,0.0,676091.0,282314.0,Matched historical district,Census of India 2011 PCA
+06-0065,6,Haryana,65,Jind,haryana|jind,1334152.0,713006.0,621146.0,168554.0,282351.0,0.0,832758.0,501394.0,Matched historical district,Census of India 2011 PCA
+06-0066,6,Haryana,66,Kaithal,haryana|kaithal,1074304.0,571003.0,503301.0,139393.0,247513.0,0.0,646529.0,427775.0,Matched historical district,Census of India 2011 PCA
+06-0067,6,Haryana,67,Karnal,haryana|karnal,1505324.0,797712.0,707612.0,196610.0,339604.0,0.0,978013.0,527311.0,Matched historical district,Census of India 2011 PCA
+06-0068,6,Haryana,68,Kurukshetra,haryana|kurukshetra,964655.0,510976.0,453679.0,116957.0,215128.0,0.0,646893.0,317762.0,Matched historical district,Census of India 2011 PCA
+06-0069,6,Haryana,69,Mahendragarh,haryana|mahendragarh,922088.0,486665.0,435423.0,111181.0,156314.0,0.0,630255.0,291833.0,Matched historical district,Census of India 2011 PCA
+06-0070,6,Haryana,70,Panchkula,haryana|panchkula,561293.0,299679.0,261614.0,66302.0,101830.0,0.0,405318.0,155975.0,Matched historical district,Census of India 2011 PCA
+06-0071,6,Haryana,71,Panipat,haryana|panipat,1205437.0,646857.0,558580.0,169662.0,206213.0,0.0,786599.0,418838.0,Matched historical district,Census of India 2011 PCA
+06-0072,6,Haryana,72,Rewari,haryana|rewari,900332.0,474335.0,425997.0,113893.0,182606.0,0.0,636947.0,263385.0,Matched historical district,Census of India 2011 PCA
+06-0073,6,Haryana,73,Rohtak,haryana|rohtak,1061204.0,568479.0,492725.0,129330.0,216889.0,0.0,747582.0,313622.0,Matched historical district,Census of India 2011 PCA
+06-0074,6,Haryana,74,Sirsa,haryana|sirsa,1295189.0,682582.0,612607.0,157667.0,387381.0,0.0,782897.0,512292.0,Matched historical district,Census of India 2011 PCA
+06-0075,6,Haryana,75,Sonipat,haryana|sonipat,1450001.0,781299.0,668702.0,188262.0,269935.0,0.0,998316.0,451685.0,Matched historical district,Census of India 2011 PCA
+06-0076,6,Haryana,76,Yamunanagar,haryana|yamunanagar,1214205.0,646718.0,567487.0,146789.0,306743.0,0.0,832457.0,381748.0,Matched historical district,Census of India 2011 PCA
+06-0604,6,Haryana,604,Nuh,haryana|nuh,,,,,,,,,No direct historical match,Census of India 2011 PCA
+06-0619,6,Haryana,619,Palwal,haryana|palwal,1042708.0,554497.0,488211.0,177494.0,203123.0,0.0,599796.0,442912.0,Matched historical district,Census of India 2011 PCA
+06-0701,6,Haryana,701,Charkhi Dadri,haryana|charkhi dadri,,,,,,,,,No direct historical match,Census of India 2011 PCA
+06-0792,6,Haryana,792,Hansi,haryana|hansi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+07-0077,7,Delhi,77,Central,delhi|central,582320.0,307821.0,274499.0,62739.0,143178.0,0.0,442360.0,139960.0,Matched historical district,Census of India 2011 PCA
+07-0078,7,Delhi,78,East,delhi|east,1709346.0,907500.0,801846.0,194357.0,281422.0,0.0,1352998.0,356348.0,Matched historical district,Census of India 2011 PCA
+07-0079,7,Delhi,79,New Delhi,delhi|new delhi,142004.0,77942.0,64062.0,12760.0,33245.0,0.0,114179.0,27825.0,Matched historical district,Census of India 2011 PCA
+07-0080,7,Delhi,80,North,delhi|north,887978.0,475002.0,412976.0,103304.0,165663.0,0.0,681517.0,206461.0,Matched historical district,Census of India 2011 PCA
+07-0081,7,Delhi,81,North East,delhi|north east,2241624.0,1188425.0,1053199.0,301947.0,373758.0,0.0,1611588.0,630036.0,Matched historical district,Census of India 2011 PCA
+07-0082,7,Delhi,82,North West,delhi|north west,3656539.0,1960922.0,1695617.0,449894.0,697237.0,0.0,2707855.0,948684.0,Matched historical district,Census of India 2011 PCA
+07-0083,7,Delhi,83,South,delhi|south,2731929.0,1467428.0,1264501.0,331043.0,422926.0,0.0,2078402.0,653527.0,Matched historical district,Census of India 2011 PCA
+07-0084,7,Delhi,84,South West,delhi|south west,2292958.0,1246046.0,1046912.0,267989.0,318408.0,0.0,1787689.0,505269.0,Matched historical district,Census of India 2011 PCA
+07-0085,7,Delhi,85,West,delhi|west,2543243.0,1356240.0,1187003.0,288421.0,376472.0,0.0,1961179.0,582064.0,Matched historical district,Census of India 2011 PCA
+07-0670,7,Delhi,670,South East,delhi|south east,,,,,,,,,No direct historical match,Census of India 2011 PCA
+07-0794,7,Delhi,794,Outer North,delhi|outer north,,,,,,,,,No direct historical match,Census of India 2011 PCA
+07-0795,7,Delhi,795,Old Delhi,delhi|old delhi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+07-0796,7,Delhi,796,Central North,delhi|central north,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0086,8,Rajasthan,86,Ajmer,rajasthan|ajmer,2583052.0,1324085.0,1258967.0,381167.0,478027.0,63482.0,1526673.0,1056379.0,Matched historical district,Census of India 2011 PCA
+08-0087,8,Rajasthan,87,Alwar,rajasthan|alwar,3674179.0,1939026.0,1735153.0,587959.0,653036.0,289249.0,2182476.0,1491703.0,Matched historical district,Census of India 2011 PCA
+08-0088,8,Rajasthan,88,Banswara,rajasthan|banswara,1797485.0,907754.0,889731.0,325283.0,80091.0,1372999.0,829343.0,968142.0,Matched historical district,Census of India 2011 PCA
+08-0089,8,Rajasthan,89,Baran,rajasthan|baran,1222755.0,633945.0,588810.0,182665.0,221184.0,276857.0,693307.0,529448.0,Matched historical district,Census of India 2011 PCA
+08-0090,8,Rajasthan,90,Barmer,rajasthan|barmer,2603751.0,1369022.0,1234729.0,501522.0,436414.0,176257.0,1188322.0,1415429.0,Matched historical district,Census of India 2011 PCA
+08-0091,8,Rajasthan,91,Bharatpur,rajasthan|bharatpur,2548462.0,1355726.0,1192736.0,436165.0,557305.0,54090.0,1480869.0,1067593.0,Matched historical district,Census of India 2011 PCA
+08-0092,8,Rajasthan,92,Bhilwara,rajasthan|bhilwara,2408523.0,1220736.0,1187787.0,361683.0,407947.0,229273.0,1256126.0,1152397.0,Matched historical district,Census of India 2011 PCA
+08-0093,8,Rajasthan,93,Bikaner,rajasthan|bikaner,2363937.0,1240801.0,1123136.0,400554.0,493646.0,7779.0,1278801.0,1085136.0,Matched historical district,Census of India 2011 PCA
+08-0094,8,Rajasthan,94,Bundi,rajasthan|bundi,1110906.0,577160.0,533746.0,159884.0,210788.0,228549.0,585044.0,525862.0,Matched historical district,Census of India 2011 PCA
+08-0095,8,Rajasthan,95,Chittorgarh,rajasthan|chittorgarh,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0096,8,Rajasthan,96,Churu,rajasthan|churu,2039547.0,1051446.0,988101.0,317813.0,451721.0,11245.0,1149269.0,890278.0,Matched historical district,Census of India 2011 PCA
+08-0097,8,Rajasthan,97,Dausa,rajasthan|dausa,1634409.0,857787.0,776622.0,258144.0,354337.0,433344.0,938051.0,696358.0,Matched historical district,Census of India 2011 PCA
+08-0098,8,Rajasthan,98,Dholpur,rajasthan|dholpur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0099,8,Rajasthan,99,Dungarpur,rajasthan|dungarpur,1388552.0,696532.0,692020.0,242239.0,52267.0,983437.0,681591.0,706961.0,Matched historical district,Census of India 2011 PCA
+08-0100,8,Rajasthan,100,Ganganagar,rajasthan|ganganagar,1969168.0,1043340.0,925828.0,255475.0,720412.0,13477.0,1193343.0,775825.0,Matched historical district,Census of India 2011 PCA
+08-0101,8,Rajasthan,101,Hanumangarh,rajasthan|hanumangarh,1774692.0,931184.0,843508.0,234226.0,494189.0,14289.0,1034136.0,740556.0,Matched historical district,Census of India 2011 PCA
+08-0102,8,Rajasthan,102,Jaipur,rajasthan|jaipur,6626178.0,3468507.0,3157671.0,929926.0,1003302.0,527966.0,4300965.0,2325213.0,Matched historical district,Census of India 2011 PCA
+08-0103,8,Rajasthan,103,Jaisalmer,rajasthan|jaisalmer,669919.0,361708.0,308211.0,130463.0,99134.0,42429.0,308653.0,361266.0,Matched historical district,Census of India 2011 PCA
+08-0104,8,Rajasthan,104,Jalore,rajasthan|jalore,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0105,8,Rajasthan,105,Jhalawar,rajasthan|jhalawar,1411129.0,725143.0,685986.0,208205.0,243582.0,182229.0,739792.0,671337.0,Matched historical district,Census of India 2011 PCA
+08-0106,8,Rajasthan,106,Jhunjhunu,rajasthan|jhunjhunu,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0107,8,Rajasthan,107,Jodhpur,rajasthan|jodhpur,3687165.0,1923928.0,1763237.0,606490.0,608024.0,118924.0,2031532.0,1655633.0,Matched historical district,Census of India 2011 PCA
+08-0108,8,Rajasthan,108,Karauli,rajasthan|karauli,1458248.0,783639.0,674609.0,241357.0,354465.0,324960.0,805849.0,652399.0,Matched historical district,Census of India 2011 PCA
+08-0109,8,Rajasthan,109,Kota,rajasthan|kota,1951014.0,1021161.0,929853.0,255056.0,405408.0,183816.0,1298345.0,652669.0,Matched historical district,Census of India 2011 PCA
+08-0110,8,Rajasthan,110,Nagaur,rajasthan|nagaur,3307743.0,1696325.0,1611418.0,507176.0,699911.0,10418.0,1758624.0,1549119.0,Matched historical district,Census of India 2011 PCA
+08-0111,8,Rajasthan,111,Pali,rajasthan|pali,2037573.0,1025422.0,1012151.0,297434.0,398096.0,144578.0,1085693.0,951880.0,Matched historical district,Census of India 2011 PCA
+08-0112,8,Rajasthan,112,Rajsamand,rajasthan|rajsamand,1156597.0,581339.0,575258.0,176041.0,148168.0,160809.0,619139.0,537458.0,Matched historical district,Census of India 2011 PCA
+08-0113,8,Rajasthan,113,Sawai Madhopur,rajasthan|sawai madhopur,1335551.0,704031.0,631520.0,201188.0,278789.0,285848.0,741748.0,593803.0,Matched historical district,Census of India 2011 PCA
+08-0114,8,Rajasthan,114,Sikar,rajasthan|sikar,2677333.0,1374990.0,1302343.0,379874.0,418806.0,75349.0,1652117.0,1025216.0,Matched historical district,Census of India 2011 PCA
+08-0115,8,Rajasthan,115,Sirohi,rajasthan|sirohi,1036346.0,534231.0,502115.0,173364.0,201863.0,292470.0,476806.0,559540.0,Matched historical district,Census of India 2011 PCA
+08-0116,8,Rajasthan,116,Tonk,rajasthan|tonk,1421326.0,728136.0,693190.0,204038.0,287903.0,178207.0,749659.0,671667.0,Matched historical district,Census of India 2011 PCA
+08-0117,8,Rajasthan,117,Udaipur,rajasthan|udaipur,3068420.0,1566801.0,1501619.0,508550.0,188525.0,1525289.0,1582629.0,1485791.0,Matched historical district,Census of India 2011 PCA
+08-0629,8,Rajasthan,629,Pratapgarh,rajasthan|pratapgarh,867848.0,437744.0,430104.0,150518.0,60429.0,550427.0,401515.0,466333.0,Matched historical district,Census of India 2011 PCA
+08-0767,8,Rajasthan,767,Deeg,rajasthan|deeg,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0768,8,Rajasthan,768,Didwana-Kuchaman,rajasthan|didwana kuchaman,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0770,8,Rajasthan,770,Khairthal-Tijara,rajasthan|khairthal tijara,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0772,8,Rajasthan,772,Phalodi,rajasthan|phalodi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0774,8,Rajasthan,774,Beawar,rajasthan|beawar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0775,8,Rajasthan,775,Balotra,rajasthan|balotra,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0777,8,Rajasthan,777,Salumbar,rajasthan|salumbar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+08-0782,8,Rajasthan,782,Kotputli-Behror,rajasthan|kotputli behror,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0118,9,Uttar Pradesh,118,Agra,uttar pradesh|agra,4418797.0,2364953.0,2053844.0,673955.0,991325.0,7255.0,2680510.0,1738287.0,Matched historical district,Census of India 2011 PCA
+09-0119,9,Uttar Pradesh,119,Aligarh,uttar pradesh|aligarh,3673889.0,1951996.0,1721893.0,574509.0,755254.0,629.0,2092567.0,1581322.0,Matched historical district,Census of India 2011 PCA
+09-0120,9,Uttar Pradesh,120,Prayagraj,uttar pradesh|prayagraj,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0121,9,Uttar Pradesh,121,Ambedkar Nagar,uttar pradesh|ambedkar nagar,2397888.0,1212410.0,1185478.0,339229.0,591125.0,746.0,1486939.0,910949.0,Matched historical district,Census of India 2011 PCA
+09-0122,9,Uttar Pradesh,122,Auraiya,uttar pradesh|auraiya,1379545.0,740040.0,639505.0,200517.0,391622.0,150.0,930836.0,448709.0,Matched historical district,Census of India 2011 PCA
+09-0123,9,Uttar Pradesh,123,Azamgarh,uttar pradesh|azamgarh,4613913.0,2285004.0,2328909.0,706085.0,1171378.0,9327.0,2771917.0,1841996.0,Matched historical district,Census of India 2011 PCA
+09-0124,9,Uttar Pradesh,124,Baghpat,uttar pradesh|baghpat,1303048.0,700070.0,602978.0,194979.0,149060.0,14.0,797970.0,505078.0,Matched historical district,Census of India 2011 PCA
+09-0125,9,Uttar Pradesh,125,Bahraich,uttar pradesh|bahraich,3487731.0,1843884.0,1643847.0,654794.0,509307.0,11159.0,1398368.0,2089363.0,Matched historical district,Census of India 2011 PCA
+09-0126,9,Uttar Pradesh,126,Ballia,uttar pradesh|ballia,3239774.0,1672902.0,1566872.0,471852.0,494698.0,110114.0,1963590.0,1276184.0,Matched historical district,Census of India 2011 PCA
+09-0127,9,Uttar Pradesh,127,Balrampur,uttar pradesh|balrampur,2148665.0,1114721.0,1033944.0,394710.0,277212.0,24887.0,868357.0,1280308.0,Matched historical district,Census of India 2011 PCA
+09-0128,9,Uttar Pradesh,128,Banda,uttar pradesh|banda,1799410.0,965876.0,833534.0,294972.0,387855.0,163.0,1002937.0,796473.0,Matched historical district,Census of India 2011 PCA
+09-0129,9,Uttar Pradesh,129,Bara Banki,uttar pradesh|bara banki,3260699.0,1707073.0,1553626.0,519867.0,864559.0,610.0,1692458.0,1568241.0,Matched historical district,Census of India 2011 PCA
+09-0130,9,Uttar Pradesh,130,Bareilly,uttar pradesh|bareilly,4448359.0,2357665.0,2090694.0,701416.0,557150.0,3227.0,2191759.0,2256600.0,Matched historical district,Census of India 2011 PCA
+09-0131,9,Uttar Pradesh,131,Basti,uttar pradesh|basti,2464464.0,1255272.0,1209192.0,390969.0,513959.0,3620.0,1393783.0,1070681.0,Matched historical district,Census of India 2011 PCA
+09-0132,9,Uttar Pradesh,132,Bijnor,uttar pradesh|bijnor,3682713.0,1921215.0,1761498.0,564230.0,787444.0,3058.0,2135393.0,1547320.0,Matched historical district,Census of India 2011 PCA
+09-0133,9,Uttar Pradesh,133,Budaun,uttar pradesh|budaun,3681896.0,1967759.0,1714137.0,664909.0,622526.0,58.0,1547477.0,2134419.0,Matched historical district,Census of India 2011 PCA
+09-0134,9,Uttar Pradesh,134,Bulandshahr,uttar pradesh|bulandshahr,3499171.0,1845260.0,1653911.0,549796.0,725600.0,198.0,2031656.0,1467515.0,Matched historical district,Census of India 2011 PCA
+09-0135,9,Uttar Pradesh,135,Chandauli,uttar pradesh|chandauli,1952756.0,1017905.0,934851.0,309597.0,446786.0,41725.0,1174606.0,778150.0,Matched historical district,Census of India 2011 PCA
+09-0136,9,Uttar Pradesh,136,Chitrakoot,uttar pradesh|chitrakoot,991730.0,527721.0,464009.0,175311.0,266655.0,366.0,531072.0,460658.0,Matched historical district,Census of India 2011 PCA
+09-0137,9,Uttar Pradesh,137,Deoria,uttar pradesh|deoria,3100946.0,1537436.0,1563510.0,464516.0,468663.0,109894.0,1875239.0,1225707.0,Matched historical district,Census of India 2011 PCA
+09-0138,9,Uttar Pradesh,138,Etah,uttar pradesh|etah,1774480.0,947339.0,827141.0,284227.0,281011.0,140.0,1055202.0,719278.0,Matched historical district,Census of India 2011 PCA
+09-0139,9,Uttar Pradesh,139,Etawah,uttar pradesh|etawah,1581810.0,845856.0,735954.0,227470.0,388283.0,169.0,1062003.0,519807.0,Matched historical district,Census of India 2011 PCA
+09-0140,9,Uttar Pradesh,140,Ayodhya,uttar pradesh|ayodhya,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0141,9,Uttar Pradesh,141,Farrukhabad,uttar pradesh|farrukhabad,1885204.0,1006240.0,878964.0,302612.0,312712.0,230.0,1092677.0,792527.0,Matched historical district,Census of India 2011 PCA
+09-0142,9,Uttar Pradesh,142,Fatehpur,uttar pradesh|fatehpur,2632733.0,1384722.0,1248011.0,390089.0,651480.0,340.0,1512166.0,1120567.0,Matched historical district,Census of India 2011 PCA
+09-0143,9,Uttar Pradesh,143,Firozabad,uttar pradesh|firozabad,2498156.0,1332046.0,1166110.0,382319.0,473890.0,2565.0,1521806.0,976350.0,Matched historical district,Census of India 2011 PCA
+09-0144,9,Uttar Pradesh,144,Gautam Buddha Nagar,uttar pradesh|gautam buddha nagar,1648115.0,890214.0,757901.0,246598.0,216105.0,2215.0,1122947.0,525168.0,Matched historical district,Census of India 2011 PCA
+09-0145,9,Uttar Pradesh,145,Ghaziabad,uttar pradesh|ghaziabad,4681645.0,2488834.0,2192811.0,681231.0,773463.0,3968.0,3123264.0,1558381.0,Matched historical district,Census of India 2011 PCA
+09-0146,9,Uttar Pradesh,146,Ghazipur,uttar pradesh|ghazipur,3620268.0,1855075.0,1765193.0,558559.0,726641.0,28712.0,2197549.0,1422719.0,Matched historical district,Census of India 2011 PCA
+09-0147,9,Uttar Pradesh,147,Gonda,uttar pradesh|gonda,3433919.0,1787146.0,1646773.0,572386.0,531973.0,870.0,1679994.0,1753925.0,Matched historical district,Census of India 2011 PCA
+09-0148,9,Uttar Pradesh,148,Gorakhpur,uttar pradesh|gorakhpur,4440895.0,2277777.0,2163118.0,628442.0,936061.0,18172.0,2700328.0,1740567.0,Matched historical district,Census of India 2011 PCA
+09-0149,9,Uttar Pradesh,149,Hamirpur,uttar pradesh|hamirpur,1104285.0,593537.0,510748.0,154355.0,241198.0,474.0,653299.0,450986.0,Matched historical district,Census of India 2011 PCA
+09-0150,9,Uttar Pradesh,150,Hardoi,uttar pradesh|hardoi,4092845.0,2191442.0,1901403.0,652496.0,1274505.0,349.0,2221601.0,1871244.0,Matched historical district,Census of India 2011 PCA
+09-0151,9,Uttar Pradesh,151,Jalaun,uttar pradesh|jalaun,1689974.0,906092.0,783882.0,231997.0,468178.0,832.0,1075196.0,614778.0,Matched historical district,Census of India 2011 PCA
+09-0152,9,Uttar Pradesh,152,Jaunpur,uttar pradesh|jaunpur,4494204.0,2220465.0,2273739.0,676216.0,990345.0,4736.0,2731677.0,1762527.0,Matched historical district,Census of India 2011 PCA
+09-0153,9,Uttar Pradesh,153,Jhansi,uttar pradesh|jhansi,1998603.0,1057436.0,941167.0,260373.0,562505.0,3873.0,1304513.0,694090.0,Matched historical district,Census of India 2011 PCA
+09-0154,9,Uttar Pradesh,154,Amroha,uttar pradesh|amroha,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0155,9,Uttar Pradesh,155,Kannauj,uttar pradesh|kannauj,1656616.0,881776.0,774840.0,257682.0,309980.0,15.0,1017087.0,639529.0,Matched historical district,Census of India 2011 PCA
+09-0156,9,Uttar Pradesh,156,Kanpur Dehat,uttar pradesh|kanpur dehat,1796184.0,963255.0,832929.0,251965.0,460544.0,801.0,1170243.0,625941.0,Matched historical district,Census of India 2011 PCA
+09-0157,9,Uttar Pradesh,157,Kanpur Nagar,uttar pradesh|kanpur nagar,4581268.0,2459806.0,2121462.0,509924.0,816754.0,3753.0,3243022.0,1338246.0,Matched historical district,Census of India 2011 PCA
+09-0158,9,Uttar Pradesh,158,Kaushambi,uttar pradesh|kaushambi,1599596.0,838485.0,761111.0,272172.0,555397.0,193.0,813424.0,786172.0,Matched historical district,Census of India 2011 PCA
+09-0159,9,Uttar Pradesh,159,Kheri,uttar pradesh|kheri,4021243.0,2123187.0,1898056.0,662296.0,1061782.0,53375.0,2034044.0,1987199.0,Matched historical district,Census of India 2011 PCA
+09-0160,9,Uttar Pradesh,160,Kushinagar,uttar pradesh|kushinagar,3564544.0,1818055.0,1746489.0,568581.0,544231.0,80269.0,1954820.0,1609724.0,Matched historical district,Census of India 2011 PCA
+09-0161,9,Uttar Pradesh,161,Lalitpur,uttar pradesh|lalitpur,1221592.0,641011.0,580581.0,212205.0,240519.0,71610.0,641191.0,580401.0,Matched historical district,Census of India 2011 PCA
+09-0162,9,Uttar Pradesh,162,Lucknow,uttar pradesh|lucknow,4589838.0,2394476.0,2195362.0,543641.0,948294.0,7506.0,3127260.0,1462578.0,Matched historical district,Census of India 2011 PCA
+09-0163,9,Uttar Pradesh,163,Hathras,uttar pradesh|hathras,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0164,9,Uttar Pradesh,164,Mahrajganj,uttar pradesh|mahrajganj,2684703.0,1381754.0,1302949.0,423537.0,492976.0,16435.0,1419144.0,1265559.0,Matched historical district,Census of India 2011 PCA
+09-0165,9,Uttar Pradesh,165,Mahoba,uttar pradesh|mahoba,875958.0,466358.0,409600.0,128129.0,220898.0,647.0,488106.0,387852.0,Matched historical district,Census of India 2011 PCA
+09-0166,9,Uttar Pradesh,166,Mainpuri,uttar pradesh|mainpuri,1868529.0,993377.0,875152.0,284349.0,368206.0,478.0,1203885.0,664644.0,Matched historical district,Census of India 2011 PCA
+09-0167,9,Uttar Pradesh,167,Mathura,uttar pradesh|mathura,2547184.0,1367125.0,1180059.0,404276.0,506580.0,1520.0,1507746.0,1039438.0,Matched historical district,Census of India 2011 PCA
+09-0168,9,Uttar Pradesh,168,Mau,uttar pradesh|mau,2205968.0,1114709.0,1091259.0,341182.0,474537.0,22915.0,1363044.0,842924.0,Matched historical district,Census of India 2011 PCA
+09-0169,9,Uttar Pradesh,169,Meerut,uttar pradesh|meerut,3443689.0,1825743.0,1617946.0,503719.0,624149.0,3390.0,2141488.0,1302201.0,Matched historical district,Census of India 2011 PCA
+09-0170,9,Uttar Pradesh,170,Mirzapur,uttar pradesh|mirzapur,2496970.0,1312302.0,1184668.0,410621.0,661129.0,20132.0,1428683.0,1068287.0,Matched historical district,Census of India 2011 PCA
+09-0171,9,Uttar Pradesh,171,Moradabad,uttar pradesh|moradabad,4772006.0,2503186.0,2268820.0,784219.0,731406.0,685.0,2263848.0,2508158.0,Matched historical district,Census of India 2011 PCA
+09-0172,9,Uttar Pradesh,172,Muzaffarnagar,uttar pradesh|muzaffarnagar,4143512.0,2193434.0,1950078.0,646062.0,561250.0,317.0,2417339.0,1726173.0,Matched historical district,Census of India 2011 PCA
+09-0173,9,Uttar Pradesh,173,Pilibhit,uttar pradesh|pilibhit,2031007.0,1072002.0,959005.0,304920.0,333558.0,1714.0,1061095.0,969912.0,Matched historical district,Census of India 2011 PCA
+09-0174,9,Uttar Pradesh,174,Pratapgarh,uttar pradesh|pratapgarh,3209141.0,1606085.0,1603056.0,453347.0,709252.0,723.0,1931559.0,1277582.0,Matched historical district,Census of India 2011 PCA
+09-0175,9,Uttar Pradesh,175,Rae Bareli,uttar pradesh|rae bareli,3405559.0,1752542.0,1653017.0,482517.0,1030367.0,1756.0,1965843.0,1439716.0,Matched historical district,Census of India 2011 PCA
+09-0176,9,Uttar Pradesh,176,Rampur,uttar pradesh|rampur,2335819.0,1223889.0,1111930.0,379227.0,307936.0,358.0,1043666.0,1292153.0,Matched historical district,Census of India 2011 PCA
+09-0177,9,Uttar Pradesh,177,Saharanpur,uttar pradesh|saharanpur,3466382.0,1834106.0,1632276.0,519591.0,764450.0,980.0,2077108.0,1389274.0,Matched historical district,Census of India 2011 PCA
+09-0178,9,Uttar Pradesh,178,Sant Kabir Nagar,uttar pradesh|sant kabir nagar,1715183.0,869656.0,845527.0,283912.0,369039.0,1593.0,954949.0,760234.0,Matched historical district,Census of India 2011 PCA
+09-0179,9,Uttar Pradesh,179,Bhadohi,uttar pradesh|bhadohi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0180,9,Uttar Pradesh,180,Shahjahanpur,uttar pradesh|shahjahanpur,3006538.0,1606403.0,1400135.0,502625.0,532673.0,508.0,1490930.0,1515608.0,Matched historical district,Census of India 2011 PCA
+09-0181,9,Uttar Pradesh,181,Shrawasti,uttar pradesh|shrawasti,1117361.0,593897.0,523464.0,211706.0,189334.0,5534.0,423313.0,694048.0,Matched historical district,Census of India 2011 PCA
+09-0182,9,Uttar Pradesh,182,Siddharthnagar,uttar pradesh|siddharthnagar,2559297.0,1295095.0,1264202.0,485138.0,408763.0,12021.0,1228926.0,1330371.0,Matched historical district,Census of India 2011 PCA
+09-0183,9,Uttar Pradesh,183,Sitapur,uttar pradesh|sitapur,4483992.0,2375264.0,2108728.0,747558.0,1446427.0,1602.0,2283733.0,2200259.0,Matched historical district,Census of India 2011 PCA
+09-0184,9,Uttar Pradesh,184,Sonbhadra,uttar pradesh|sonbhadra,1862559.0,971344.0,891215.0,323092.0,421661.0,385018.0,985708.0,876851.0,Matched historical district,Census of India 2011 PCA
+09-0185,9,Uttar Pradesh,185,Sultanpur,uttar pradesh|sultanpur,3797117.0,1914586.0,1882531.0,563373.0,851587.0,696.0,2239902.0,1557215.0,Matched historical district,Census of India 2011 PCA
+09-0186,9,Uttar Pradesh,186,Unnao,uttar pradesh|unnao,3108367.0,1630087.0,1478280.0,435915.0,948588.0,2926.0,1773584.0,1334783.0,Matched historical district,Census of India 2011 PCA
+09-0187,9,Uttar Pradesh,187,Varanasi,uttar pradesh|varanasi,3676841.0,1921857.0,1754984.0,497151.0,486958.0,28617.0,2403903.0,1272938.0,Matched historical district,Census of India 2011 PCA
+09-0633,9,Uttar Pradesh,633,Kasganj,uttar pradesh|kasganj,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0640,9,Uttar Pradesh,640,Amethi,uttar pradesh|amethi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0659,9,Uttar Pradesh,659,Sambhal,uttar pradesh|sambhal,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0660,9,Uttar Pradesh,660,Shamli,uttar pradesh|shamli,,,,,,,,,No direct historical match,Census of India 2011 PCA
+09-0661,9,Uttar Pradesh,661,Hapur,uttar pradesh|hapur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+10-0188,10,Bihar,188,Araria,bihar|araria,2811569.0,1463333.0,1348236.0,577886.0,382654.0,38848.0,1195768.0,1615801.0,Matched historical district,Census of India 2011 PCA
+10-0189,10,Bihar,189,Aurangabad,bihar|aurangabad,2540073.0,1318684.0,1221389.0,455394.0,612064.0,1033.0,1466002.0,1074071.0,Matched historical district,Census of India 2011 PCA
+10-0190,10,Bihar,190,Banka,bihar|banka,2034763.0,1067140.0,967623.0,375282.0,247858.0,90432.0,965321.0,1069442.0,Matched historical district,Census of India 2011 PCA
+10-0191,10,Bihar,191,Begusarai,bihar|begusarai,2970541.0,1567660.0,1402881.0,545965.0,432270.0,1597.0,1548673.0,1421868.0,Matched historical district,Census of India 2011 PCA
+10-0192,10,Bihar,192,Bhagalpur,bihar|bhagalpur,3037766.0,1615663.0,1422103.0,546382.0,318569.0,67180.0,1573066.0,1464700.0,Matched historical district,Census of India 2011 PCA
+10-0193,10,Bihar,193,Bhojpur,bihar|bhojpur,2728407.0,1430380.0,1298027.0,459187.0,425402.0,13977.0,1599151.0,1129256.0,Matched historical district,Census of India 2011 PCA
+10-0194,10,Bihar,194,Buxar,bihar|buxar,1706352.0,887977.0,818375.0,295127.0,251737.0,26824.0,989807.0,716545.0,Matched historical district,Census of India 2011 PCA
+10-0195,10,Bihar,195,Darbhanga,bihar|darbhanga,3937385.0,2059949.0,1877436.0,725482.0,615688.0,2772.0,1816634.0,2120751.0,Matched historical district,Census of India 2011 PCA
+10-0196,10,Bihar,196,Gaya,bihar|gaya,4391418.0,2266566.0,2124852.0,783059.0,1334351.0,3098.0,2297613.0,2093805.0,Matched historical district,Census of India 2011 PCA
+10-0197,10,Bihar,197,Gopalganj,bihar|gopalganj,2562012.0,1267666.0,1294346.0,449530.0,320064.0,60807.0,1382998.0,1179014.0,Matched historical district,Census of India 2011 PCA
+10-0198,10,Bihar,198,Jamui,bihar|jamui,1760405.0,916064.0,844341.0,324513.0,302649.0,78793.0,858588.0,901817.0,Matched historical district,Census of India 2011 PCA
+10-0199,10,Bihar,199,Jehanabad,bihar|jehanabad,1125313.0,585582.0,539731.0,198785.0,222974.0,1285.0,618881.0,506432.0,Matched historical district,Census of India 2011 PCA
+10-0200,10,Bihar,200,Kaimur (Bhabua),bihar|kaimur bhabua,1626384.0,847006.0,779378.0,299281.0,369088.0,57981.0,920276.0,706108.0,Matched historical district,Census of India 2011 PCA
+10-0201,10,Bihar,201,Katihar,bihar|katihar,3071029.0,1600430.0,1470599.0,620332.0,263100.0,179971.0,1280190.0,1790839.0,Matched historical district,Census of India 2011 PCA
+10-0202,10,Bihar,202,Khagaria,bihar|khagaria,1666886.0,883786.0,783100.0,340880.0,247161.0,675.0,768028.0,898858.0,Matched historical district,Census of India 2011 PCA
+10-0203,10,Bihar,203,Kishanganj,bihar|kishanganj,1690400.0,866970.0,823430.0,346904.0,113118.0,64224.0,745056.0,945344.0,Matched historical district,Census of India 2011 PCA
+10-0204,10,Bihar,204,Lakhisarai,bihar|lakhisarai,1000912.0,526345.0,474567.0,188214.0,153209.0,8333.0,507270.0,493642.0,Matched historical district,Census of India 2011 PCA
+10-0205,10,Bihar,205,Madhepura,bihar|madhepura,2001762.0,1047559.0,954203.0,404576.0,346275.0,12532.0,834577.0,1167185.0,Matched historical district,Census of India 2011 PCA
+10-0206,10,Bihar,206,Madhubani,bihar|madhubani,4487379.0,2329313.0,2158066.0,810479.0,587158.0,3990.0,2155338.0,2332041.0,Matched historical district,Census of India 2011 PCA
+10-0207,10,Bihar,207,Munger,bihar|munger,1367765.0,729041.0,638724.0,229860.0,183846.0,21404.0,801817.0,565948.0,Matched historical district,Census of India 2011 PCA
+10-0208,10,Bihar,208,Muzaffarpur,bihar|muzaffarpur,4801062.0,2527497.0,2273565.0,845335.0,751975.0,5979.0,2509232.0,2291830.0,Matched historical district,Census of India 2011 PCA
+10-0209,10,Bihar,209,Nalanda,bihar|nalanda,2877653.0,1497060.0,1380593.0,518681.0,607672.0,1442.0,1519933.0,1357720.0,Matched historical district,Census of India 2011 PCA
+10-0210,10,Bihar,210,Nawada,bihar|nawada,2219146.0,1144668.0,1074478.0,393547.0,565112.0,2045.0,1091012.0,1128134.0,Matched historical district,Census of India 2011 PCA
+10-0211,10,Bihar,211,Pashchim Champaran,bihar|pashchim champaran,3935042.0,2061110.0,1873932.0,776031.0,553944.0,250046.0,1759481.0,2175561.0,Matched historical district,Census of India 2011 PCA
+10-0212,10,Bihar,212,Patna,bihar|patna,5838465.0,3078512.0,2759953.0,943552.0,920918.0,9069.0,3459679.0,2378786.0,Matched historical district,Census of India 2011 PCA
+10-0213,10,Bihar,213,Purbi Champaran,bihar|purbi champaran,,,,,,,,,No direct historical match,Census of India 2011 PCA
+10-0214,10,Bihar,214,Purnia,bihar|purnia,3264619.0,1699370.0,1565249.0,656510.0,390991.0,139490.0,1332326.0,1932293.0,Matched historical district,Census of India 2011 PCA
+10-0215,10,Bihar,215,Rohtas,bihar|rohtas,2959918.0,1543546.0,1416372.0,506810.0,549546.0,31650.0,1799832.0,1160086.0,Matched historical district,Census of India 2011 PCA
+10-0216,10,Bihar,216,Saharsa,bihar|saharsa,1900661.0,997174.0,903487.0,387479.0,317249.0,6009.0,804996.0,1095665.0,Matched historical district,Census of India 2011 PCA
+10-0217,10,Bihar,217,Samastipur,bihar|samastipur,4261566.0,2230003.0,2031563.0,797381.0,803128.0,1884.0,2142880.0,2118686.0,Matched historical district,Census of India 2011 PCA
+10-0218,10,Bihar,218,Saran,bihar|saran,3951862.0,2022821.0,1929041.0,681142.0,474066.0,36786.0,2157454.0,1794408.0,Matched historical district,Census of India 2011 PCA
+10-0219,10,Bihar,219,Sheikhpura,bihar|sheikhpura,636342.0,329743.0,306599.0,121647.0,131115.0,617.0,328676.0,307666.0,Matched historical district,Census of India 2011 PCA
+10-0220,10,Bihar,220,Sheohar,bihar|sheohar,656246.0,346673.0,309573.0,128698.0,96655.0,318.0,283698.0,372548.0,Matched historical district,Census of India 2011 PCA
+10-0221,10,Bihar,221,Sitamarhi,bihar|sitamarhi,3423574.0,1803252.0,1620322.0,663227.0,405714.0,2989.0,1436794.0,1986780.0,Matched historical district,Census of India 2011 PCA
+10-0222,10,Bihar,222,Siwan,bihar|siwan,3330464.0,1675090.0,1655374.0,551418.0,386685.0,87000.0,1930175.0,1400289.0,Matched historical district,Census of India 2011 PCA
+10-0223,10,Bihar,223,Supaul,bihar|supaul,2229076.0,1155283.0,1073793.0,437357.0,354249.0,10168.0,1033283.0,1195793.0,Matched historical district,Census of India 2011 PCA
+10-0224,10,Bihar,224,Vaishali,bihar|vaishali,3495021.0,1844535.0,1650486.0,601893.0,738031.0,2274.0,1926740.0,1568281.0,Matched historical district,Census of India 2011 PCA
+10-0611,10,Bihar,611,Arwal,bihar|arwal,700843.0,363497.0,337346.0,127841.0,141314.0,590.0,386351.0,314492.0,Matched historical district,Census of India 2011 PCA
+11-0225,11,Sikkim,225,Gangtok,sikkim|gangtok,,,,,,,,,No direct historical match,Census of India 2011 PCA
+11-0226,11,Sikkim,226,Mangan,sikkim|mangan,,,,,,,,,No direct historical match,Census of India 2011 PCA
+11-0227,11,Sikkim,227,Namchi,sikkim|namchi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+11-0228,11,Sikkim,228,Gyalshing,sikkim|gyalshing,,,,,,,,,No direct historical match,Census of India 2011 PCA
+11-0741,11,Sikkim,741,Pakyong,sikkim|pakyong,,,,,,,,,No direct historical match,Census of India 2011 PCA
+11-0742,11,Sikkim,742,Soreng,sikkim|soreng,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0229,12,Arunachal Pradesh,229,Changlang,arunachal pradesh|changlang,148226.0,76948.0,71278.0,25869.0,0.0,53878.0,73174.0,75052.0,Matched historical district,Census of India 2011 PCA
+12-0230,12,Arunachal Pradesh,230,Dibang Valley,arunachal pradesh|dibang valley,8004.0,4414.0,3590.0,1084.0,0.0,5701.0,4436.0,3568.0,Matched historical district,Census of India 2011 PCA
+12-0231,12,Arunachal Pradesh,231,East Kameng,arunachal pradesh|east kameng,78690.0,38775.0,39915.0,14626.0,0.0,72400.0,38449.0,40241.0,Matched historical district,Census of India 2011 PCA
+12-0232,12,Arunachal Pradesh,232,East Siang,arunachal pradesh|east siang,99214.0,50116.0,49098.0,12955.0,0.0,69979.0,62576.0,36638.0,Matched historical district,Census of India 2011 PCA
+12-0233,12,Arunachal Pradesh,233,Kurung Kumey,arunachal pradesh|kurung kumey,92076.0,45318.0,46758.0,16988.0,0.0,90764.0,36606.0,55470.0,Matched historical district,Census of India 2011 PCA
+12-0234,12,Arunachal Pradesh,234,Lohit,arunachal pradesh|lohit,145726.0,76221.0,69505.0,23901.0,0.0,47410.0,83062.0,62664.0,Matched historical district,Census of India 2011 PCA
+12-0235,12,Arunachal Pradesh,235,Lower Dibang Valley,arunachal pradesh|lower dibang valley,54080.0,28053.0,26027.0,8009.0,0.0,25974.0,31849.0,22231.0,Matched historical district,Census of India 2011 PCA
+12-0236,12,Arunachal Pradesh,236,Lower Subansiri,arunachal pradesh|lower subansiri,83030.0,41843.0,41187.0,10320.0,0.0,72911.0,54057.0,28973.0,Matched historical district,Census of India 2011 PCA
+12-0237,12,Arunachal Pradesh,237,Papum Pare,arunachal pradesh|papum pare,176573.0,89182.0,87391.0,25170.0,0.0,117216.0,121048.0,55525.0,Matched historical district,Census of India 2011 PCA
+12-0238,12,Arunachal Pradesh,238,Tawang,arunachal pradesh|tawang,49977.0,29151.0,20826.0,5788.0,0.0,34811.0,26073.0,23904.0,Matched historical district,Census of India 2011 PCA
+12-0239,12,Arunachal Pradesh,239,Tirap,arunachal pradesh|tirap,111975.0,57604.0,54371.0,20045.0,0.0,98372.0,47974.0,64001.0,Matched historical district,Census of India 2011 PCA
+12-0240,12,Arunachal Pradesh,240,Upper Siang,arunachal pradesh|upper siang,35320.0,18699.0,16621.0,4988.0,0.0,28468.0,18195.0,17125.0,Matched historical district,Census of India 2011 PCA
+12-0241,12,Arunachal Pradesh,241,Upper Subansiri,arunachal pradesh|upper subansiri,83448.0,41758.0,41690.0,12475.0,0.0,78323.0,45278.0,38170.0,Matched historical district,Census of India 2011 PCA
+12-0242,12,Arunachal Pradesh,242,West Kameng,arunachal pradesh|west kameng,83947.0,46155.0,37792.0,11643.0,0.0,46380.0,48492.0,35455.0,Matched historical district,Census of India 2011 PCA
+12-0243,12,Arunachal Pradesh,243,West Siang,arunachal pradesh|west siang,112274.0,58168.0,54106.0,14855.0,0.0,92783.0,64746.0,47528.0,Matched historical district,Census of India 2011 PCA
+12-0628,12,Arunachal Pradesh,628,Anjaw,arunachal pradesh|anjaw,21167.0,11507.0,9660.0,3472.0,0.0,16451.0,9990.0,11177.0,Matched historical district,Census of India 2011 PCA
+12-0666,12,Arunachal Pradesh,666,Longding,arunachal pradesh|longding,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0677,12,Arunachal Pradesh,677,Kra Daadi,arunachal pradesh|kra daadi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0678,12,Arunachal Pradesh,678,Namsai,arunachal pradesh|namsai,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0679,12,Arunachal Pradesh,679,Siang,arunachal pradesh|siang,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0718,12,Arunachal Pradesh,718,Kamle,arunachal pradesh|kamle,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0719,12,Arunachal Pradesh,719,Lower Siang,arunachal pradesh|lower siang,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0723,12,Arunachal Pradesh,723,Pakke Kessang,arunachal pradesh|pakke kessang,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0724,12,Arunachal Pradesh,724,Leparada,arunachal pradesh|leparada,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0725,12,Arunachal Pradesh,725,Shi Yomi,arunachal pradesh|shi yomi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0786,12,Arunachal Pradesh,786,Keyi Panyor,arunachal pradesh|keyi panyor,,,,,,,,,No direct historical match,Census of India 2011 PCA
+12-0787,12,Arunachal Pradesh,787,Bichom,arunachal pradesh|bichom,,,,,,,,,No direct historical match,Census of India 2011 PCA
+13-0244,13,Nagaland,244,Dimapur,nagaland|dimapur,378811.0,197394.0,181417.0,50898.0,0.0,223989.0,278037.0,100774.0,Matched historical district,Census of India 2011 PCA
+13-0245,13,Nagaland,245,Kohima,nagaland|kohima,267988.0,138966.0,129022.0,36286.0,0.0,224738.0,197489.0,70499.0,Matched historical district,Census of India 2011 PCA
+13-0246,13,Nagaland,246,Mokokchung,nagaland|mokokchung,194622.0,101092.0,93530.0,20536.0,0.0,178431.0,159494.0,35128.0,Matched historical district,Census of India 2011 PCA
+13-0247,13,Nagaland,247,Mon,nagaland|mon,250260.0,131753.0,118507.0,40342.0,0.0,238285.0,119626.0,130634.0,Matched historical district,Census of India 2011 PCA
+13-0248,13,Nagaland,248,Phek,nagaland|phek,163418.0,83743.0,79675.0,27752.0,0.0,157146.0,105893.0,57525.0,Matched historical district,Census of India 2011 PCA
+13-0249,13,Nagaland,249,Tuensang,nagaland|tuensang,196596.0,101933.0,94663.0,35790.0,0.0,190916.0,117511.0,79085.0,Matched historical district,Census of India 2011 PCA
+13-0250,13,Nagaland,250,Wokha,nagaland|wokha,166343.0,84505.0,81838.0,20138.0,0.0,156621.0,128208.0,38135.0,Matched historical district,Census of India 2011 PCA
+13-0251,13,Nagaland,251,Zunheboto,nagaland|zunheboto,140757.0,71217.0,69540.0,20093.0,0.0,136561.0,102881.0,37876.0,Matched historical district,Census of India 2011 PCA
+13-0613,13,Nagaland,613,Peren,nagaland|peren,95219.0,49714.0,45505.0,15415.0,0.0,84242.0,62204.0,33015.0,Matched historical district,Census of India 2011 PCA
+13-0614,13,Nagaland,614,Kiphire,nagaland|kiphire,74004.0,37830.0,36174.0,14711.0,0.0,71429.0,41232.0,32772.0,Matched historical district,Census of India 2011 PCA
+13-0615,13,Nagaland,615,Longleng,nagaland|longleng,50484.0,26502.0,23982.0,9110.0,0.0,48615.0,29859.0,20625.0,Matched historical district,Census of India 2011 PCA
+13-0736,13,Nagaland,736,Noklak,nagaland|noklak,,,,,,,,,No direct historical match,Census of India 2011 PCA
+13-0757,13,Nagaland,757,Tseminyu,nagaland|tseminyu,,,,,,,,,No direct historical match,Census of India 2011 PCA
+13-0758,13,Nagaland,758,Chumoukedima,nagaland|chumoukedima,,,,,,,,,No direct historical match,Census of India 2011 PCA
+13-0764,13,Nagaland,764,Niuland,nagaland|niuland,,,,,,,,,No direct historical match,Census of India 2011 PCA
+13-0765,13,Nagaland,765,Shamator,nagaland|shamator,,,,,,,,,No direct historical match,Census of India 2011 PCA
+13-0788,13,Nagaland,788,Meluri,nagaland|meluri,,,,,,,,,No direct historical match,Census of India 2011 PCA
+14-0252,14,Manipur,252,Bishnupur,manipur|bishnupur,237399.0,118782.0,118617.0,31303.0,22113.0,3287.0,156333.0,81066.0,Matched historical district,Census of India 2011 PCA
+14-0253,14,Manipur,253,Chandel,manipur|chandel,144182.0,74579.0,69603.0,17187.0,540.0,128280.0,90302.0,53880.0,Matched historical district,Census of India 2011 PCA
+14-0254,14,Manipur,254,Churachandpur,manipur|churachandpur,274143.0,138820.0,135323.0,37445.0,443.0,254787.0,195935.0,78208.0,Matched historical district,Census of India 2011 PCA
+14-0255,14,Manipur,255,Imphal East,manipur|imphal east,456113.0,226094.0,230019.0,59936.0,15839.0,27657.0,324664.0,131449.0,Matched historical district,Census of India 2011 PCA
+14-0256,14,Manipur,256,Imphal West,manipur|imphal west,517992.0,255054.0,262938.0,61875.0,16530.0,24161.0,392626.0,125366.0,Matched historical district,Census of India 2011 PCA
+14-0257,14,Manipur,257,Senapati,manipur|senapati,479148.0,247323.0,231825.0,63335.0,1000.0,419210.0,264477.0,214671.0,Matched historical district,Census of India 2011 PCA
+14-0258,14,Manipur,258,Tamenglong,manipur|tamenglong,140651.0,72371.0,68280.0,19307.0,22.0,134626.0,85006.0,55645.0,Matched historical district,Census of India 2011 PCA
+14-0259,14,Manipur,259,Thoubal,manipur|thoubal,422168.0,210845.0,211323.0,60556.0,40593.0,1808.0,269304.0,152864.0,Matched historical district,Census of India 2011 PCA
+14-0260,14,Manipur,260,Ukhrul,manipur|ukhrul,183998.0,94718.0,89280.0,24413.0,248.0,173606.0,129829.0,54169.0,Matched historical district,Census of India 2011 PCA
+14-0711,14,Manipur,711,Kakching,manipur|kakching,,,,,,,,,No direct historical match,Census of India 2011 PCA
+14-0712,14,Manipur,712,Kangpokpi,manipur|kangpokpi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+14-0713,14,Manipur,713,Jiribam,manipur|jiribam,,,,,,,,,No direct historical match,Census of India 2011 PCA
+14-0714,14,Manipur,714,Noney,manipur|noney,,,,,,,,,No direct historical match,Census of India 2011 PCA
+14-0715,14,Manipur,715,Pherzawl,manipur|pherzawl,,,,,,,,,No direct historical match,Census of India 2011 PCA
+14-0716,14,Manipur,716,Tengnoupal,manipur|tengnoupal,,,,,,,,,No direct historical match,Census of India 2011 PCA
+14-0717,14,Manipur,717,Kamjong,manipur|kamjong,,,,,,,,,No direct historical match,Census of India 2011 PCA
+15-0261,15,Mizoram,261,Aizawl,mizoram|aizawl,400309.0,199270.0,201039.0,52357.0,627.0,373542.0,340595.0,59714.0,Matched historical district,Census of India 2011 PCA
+15-0262,15,Mizoram,262,Champhai,mizoram|champhai,125745.0,63388.0,62357.0,20645.0,17.0,123466.0,100802.0,24943.0,Matched historical district,Census of India 2011 PCA
+15-0263,15,Mizoram,263,Kolasib,mizoram|kolasib,83955.0,42918.0,41037.0,13482.0,84.0,73609.0,65895.0,18060.0,Matched historical district,Census of India 2011 PCA
+15-0264,15,Mizoram,264,Lawngtlai,mizoram|lawngtlai,117894.0,60599.0,57295.0,22483.0,146.0,112354.0,62861.0,55033.0,Matched historical district,Census of India 2011 PCA
+15-0265,15,Mizoram,265,Lunglei,mizoram|lunglei,161428.0,82891.0,78537.0,25117.0,178.0,153533.0,121122.0,40306.0,Matched historical district,Census of India 2011 PCA
+15-0266,15,Mizoram,266,Mamit,mizoram|mamit,86364.0,44828.0,41536.0,15495.0,51.0,82080.0,60191.0,26173.0,Matched historical district,Census of India 2011 PCA
+15-0267,15,Mizoram,267,Siaha,mizoram|siaha,,,,,,,,,No direct historical match,Census of India 2011 PCA
+15-0268,15,Mizoram,268,Serchhip,mizoram|serchhip,64937.0,32851.0,32086.0,9299.0,32.0,62889.0,54476.0,10461.0,Matched historical district,Census of India 2011 PCA
+15-0726,15,Mizoram,726,Hnahthial,mizoram|hnahthial,,,,,,,,,No direct historical match,Census of India 2011 PCA
+15-0727,15,Mizoram,727,Saitual,mizoram|saitual,,,,,,,,,No direct historical match,Census of India 2011 PCA
+15-0728,15,Mizoram,728,Khawzawl,mizoram|khawzawl,,,,,,,,,No direct historical match,Census of India 2011 PCA
+16-0269,16,Tripura,269,Dhalai,tripura|dhalai,378230.0,194544.0,183686.0,56011.0,61688.0,210608.0,276217.0,102013.0,Matched historical district,Census of India 2011 PCA
+16-0270,16,Tripura,270,North Tripura,tripura|north tripura,693947.0,352860.0,341087.0,99204.0,114968.0,179426.0,520402.0,173545.0,Matched historical district,Census of India 2011 PCA
+16-0271,16,Tripura,271,South Tripura,tripura|south tripura,876001.0,447544.0,428457.0,111949.0,140168.0,344835.0,646810.0,229191.0,Matched historical district,Census of India 2011 PCA
+16-0272,16,Tripura,272,West Tripura,tripura|west tripura,1725739.0,879428.0,846311.0,190850.0,338094.0,431944.0,1361354.0,364385.0,Matched historical district,Census of India 2011 PCA
+16-0652,16,Tripura,652,Khowai,tripura|khowai,,,,,,,,,No direct historical match,Census of India 2011 PCA
+16-0653,16,Tripura,653,Sepahijala,tripura|sepahijala,,,,,,,,,No direct historical match,Census of India 2011 PCA
+16-0654,16,Tripura,654,Gomati,tripura|gomati,,,,,,,,,No direct historical match,Census of India 2011 PCA
+16-0655,16,Tripura,655,Unakoti,tripura|unakoti,,,,,,,,,No direct historical match,Census of India 2011 PCA
+17-0273,17,Meghalaya,273,East Garo Hills,meghalaya|east garo hills,317917.0,161223.0,156694.0,58071.0,509.0,305180.0,192147.0,125770.0,Matched historical district,Census of India 2011 PCA
+17-0274,17,Meghalaya,274,East Khasi Hills,meghalaya|east khasi hills,825922.0,410749.0,415173.0,139055.0,5642.0,661158.0,578030.0,247892.0,Matched historical district,Census of India 2011 PCA
+17-0275,17,Meghalaya,275,West Jaintia Hills,meghalaya|west jaintia hills,,,,,,,,,No direct historical match,Census of India 2011 PCA
+17-0276,17,Meghalaya,276,Ri Bhoi,meghalaya|ri bhoi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+17-0277,17,Meghalaya,277,South Garo Hills,meghalaya|south garo hills,142334.0,73170.0,69164.0,27909.0,319.0,134237.0,82062.0,60272.0,Matched historical district,Census of India 2011 PCA
+17-0278,17,Meghalaya,278,West Garo Hills,meghalaya|west garo hills,643291.0,324159.0,319132.0,112514.0,8810.0,474009.0,358702.0,284589.0,Matched historical district,Census of India 2011 PCA
+17-0279,17,Meghalaya,279,West Khasi Hills,meghalaya|west khasi hills,383461.0,193715.0,189746.0,87214.0,168.0,375097.0,230678.0,152783.0,Matched historical district,Census of India 2011 PCA
+17-0656,17,Meghalaya,656,North Garo Hills,meghalaya|north garo hills,,,,,,,,,No direct historical match,Census of India 2011 PCA
+17-0657,17,Meghalaya,657,East Jaintia Hills,meghalaya|east jaintia hills,,,,,,,,,No direct historical match,Census of India 2011 PCA
+17-0658,17,Meghalaya,658,South West Khasi Hills,meghalaya|south west khasi hills,,,,,,,,,No direct historical match,Census of India 2011 PCA
+17-0663,17,Meghalaya,663,South West Garo Hills,meghalaya|south west garo hills,,,,,,,,,No direct historical match,Census of India 2011 PCA
+17-0740,17,Meghalaya,740,Eastern West Khasi Hills,meghalaya|eastern west khasi hills,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0280,18,Assam,280,Barpeta,assam|barpeta,1693622.0,867004.0,826618.0,287829.0,95320.0,27344.0,897058.0,796564.0,Matched historical district,Census of India 2011 PCA
+18-0281,18,Assam,281,Bongaigaon,assam|bongaigaon,738804.0,375818.0,362986.0,116392.0,82784.0,18835.0,434078.0,304726.0,Matched historical district,Census of India 2011 PCA
+18-0282,18,Assam,282,Cachar,assam|cachar,1736617.0,886284.0,850333.0,256774.0,264897.0,17569.0,1174128.0,562489.0,Matched historical district,Census of India 2011 PCA
+18-0283,18,Assam,283,Darrang,assam|darrang,928500.0,475273.0,453227.0,156408.0,40260.0,8419.0,487039.0,441461.0,Matched historical district,Census of India 2011 PCA
+18-0284,18,Assam,284,Dhemaji,assam|dhemaji,686133.0,351249.0,334884.0,104247.0,44225.0,325560.0,423028.0,263105.0,Matched historical district,Census of India 2011 PCA
+18-0285,18,Assam,285,Dhubri,assam|dhubri,1949258.0,997848.0,951410.0,368262.0,70395.0,6332.0,922341.0,1026917.0,Matched historical district,Census of India 2011 PCA
+18-0286,18,Assam,286,Dibrugarh,assam|dibrugarh,1326335.0,676434.0,649901.0,163210.0,58876.0,102871.0,884531.0,441804.0,Matched historical district,Census of India 2011 PCA
+18-0287,18,Assam,287,Goalpara,assam|goalpara,1008183.0,513292.0,494891.0,171657.0,45094.0,231570.0,563577.0,444606.0,Matched historical district,Census of India 2011 PCA
+18-0288,18,Assam,288,Golaghat,assam|golaghat,1066888.0,543161.0,523727.0,134793.0,62298.0,111765.0,721764.0,345124.0,Matched historical district,Census of India 2011 PCA
+18-0289,18,Assam,289,Hailakandi,assam|hailakandi,659296.0,337890.0,321406.0,111278.0,70659.0,691.0,407366.0,251930.0,Matched historical district,Census of India 2011 PCA
+18-0290,18,Assam,290,Jorhat,assam|jorhat,1092256.0,556805.0,535451.0,124594.0,88665.0,139971.0,794929.0,297327.0,Matched historical district,Census of India 2011 PCA
+18-0291,18,Assam,291,Kamrup,assam|kamrup,1517542.0,778461.0,739081.0,200061.0,107827.0,182038.0,995319.0,522223.0,Matched historical district,Census of India 2011 PCA
+18-0292,18,Assam,292,Karbi Anglong,assam|karbi anglong,956313.0,490167.0,466146.0,151681.0,44961.0,538738.0,557214.0,399099.0,Matched historical district,Census of India 2011 PCA
+18-0293,18,Assam,293,Sribhumi,assam|sribhumi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0294,18,Assam,294,Kokrajhar,assam|kokrajhar,887142.0,452905.0,434237.0,136924.0,29570.0,278665.0,489305.0,397837.0,Matched historical district,Census of India 2011 PCA
+18-0295,18,Assam,295,Lakhimpur,assam|lakhimpur,1042137.0,529674.0,512463.0,156739.0,81840.0,249426.0,683486.0,358651.0,Matched historical district,Census of India 2011 PCA
+18-0296,18,Assam,296,Marigaon,assam|marigaon,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0297,18,Assam,297,Nagaon,assam|nagaon,2823768.0,1439112.0,1384656.0,459940.0,266350.0,115153.0,1710716.0,1113052.0,Matched historical district,Census of India 2011 PCA
+18-0298,18,Assam,298,Nalbari,assam|nalbari,771639.0,396006.0,375633.0,95333.0,60216.0,23364.0,531771.0,239868.0,Matched historical district,Census of India 2011 PCA
+18-0299,18,Assam,299,Dima Hasao,assam|dima hasao,214102.0,110802.0,103300.0,32414.0,4337.0,151843.0,140873.0,73229.0,Matched historical district,Census of India 2011 PCA
+18-0300,18,Assam,300,Sivasagar,assam|sivasagar,1151050.0,589216.0,561834.0,139380.0,42347.0,49039.0,813505.0,337545.0,Matched historical district,Census of India 2011 PCA
+18-0301,18,Assam,301,Sonitpur,assam|sonitpur,1924110.0,983904.0,940206.0,277862.0,109130.0,232207.0,1108572.0,815538.0,Matched historical district,Census of India 2011 PCA
+18-0302,18,Assam,302,Tinsukia,assam|tinsukia,1327929.0,680231.0,647698.0,181826.0,37688.0,82066.0,798322.0,529607.0,Matched historical district,Census of India 2011 PCA
+18-0612,18,Assam,612,Chirang,assam|chirang,482162.0,244860.0,237302.0,73215.0,35135.0,178688.0,259902.0,222260.0,Matched historical district,Census of India 2011 PCA
+18-0616,18,Assam,616,Baksa,assam|baksa,950075.0,481330.0,468745.0,122872.0,73083.0,331007.0,572837.0,377238.0,Matched historical district,Census of India 2011 PCA
+18-0617,18,Assam,617,Udalguri,assam|udalguri,831668.0,421617.0,410051.0,113274.0,37844.0,267372.0,469926.0,361742.0,Matched historical district,Census of India 2011 PCA
+18-0618,18,Assam,618,Kamrup Metro,assam|kamrup metro,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0705,18,Assam,705,Biswanath,assam|biswanath,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0706,18,Assam,706,Majuli,assam|majuli,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0707,18,Assam,707,South Salmara Mancachar,assam|south salmara mancachar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0708,18,Assam,708,Charaideo,assam|charaideo,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0709,18,Assam,709,Hojai,assam|hojai,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0710,18,Assam,710,West Karbi Anglong,assam|west karbi anglong,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0739,18,Assam,739,Bajali,assam|bajali,,,,,,,,,No direct historical match,Census of India 2011 PCA
+18-0756,18,Assam,756,Tamulpur,assam|tamulpur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0303,19,West Bengal,303,North 24 Parganas,west bengal|north 24 parganas,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0304,19,West Bengal,304,South 24 Parganas,west bengal|south 24 parganas,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0305,19,West Bengal,305,Bankura,west bengal|bankura,3596674.0,1838095.0,1758579.0,418650.0,1174447.0,368690.0,2232992.0,1363682.0,Matched historical district,Census of India 2011 PCA
+19-0306,19,West Bengal,306,Purba Bardhaman,west bengal|purba bardhaman,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0307,19,West Bengal,307,Birbhum,west bengal|birbhum,3502404.0,1790920.0,1711484.0,448485.0,1033140.0,242484.0,2158447.0,1343957.0,Matched historical district,Census of India 2011 PCA
+19-0308,19,West Bengal,308,Cooch Behar,west bengal|cooch behar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0309,19,West Bengal,309,Darjeeling,west bengal|darjeeling,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0310,19,West Bengal,310,Dakshin Dinajpur,west bengal|dakshin dinajpur,1676276.0,857199.0,819077.0,188135.0,482754.0,275366.0,1083685.0,592591.0,Matched historical district,Census of India 2011 PCA
+19-0311,19,West Bengal,311,Uttar Dinajpur,west bengal|uttar dinajpur,3007134.0,1551066.0,1456068.0,485157.0,807950.0,162816.0,1489667.0,1517467.0,Matched historical district,Census of India 2011 PCA
+19-0312,19,West Bengal,312,Hooghly,west bengal|hooghly,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0313,19,West Bengal,313,Howrah,west bengal|howrah,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0314,19,West Bengal,314,Jalpaiguri,west bengal|jalpaiguri,3872846.0,1983064.0,1889782.0,461700.0,1458278.0,731704.0,2498780.0,1374066.0,Matched historical district,Census of India 2011 PCA
+19-0316,19,West Bengal,316,Malda,west bengal|malda,3988845.0,2051541.0,1937304.0,609040.0,835430.0,313984.0,2086432.0,1902413.0,Matched historical district,Census of India 2011 PCA
+19-0317,19,West Bengal,317,Purba Medinipur,west bengal|purba medinipur,5095875.0,2629834.0,2466041.0,587654.0,745434.0,27952.0,3923194.0,1172681.0,Matched historical district,Census of India 2011 PCA
+19-0318,19,West Bengal,318,Paschim Medinipur,west bengal|paschim medinipur,5913457.0,3007885.0,2905572.0,685012.0,1128269.0,880015.0,4078412.0,1835045.0,Matched historical district,Census of India 2011 PCA
+19-0319,19,West Bengal,319,Murshidabad,west bengal|murshidabad,7103807.0,3627564.0,3476243.0,1013392.0,897534.0,91035.0,4055834.0,3047973.0,Matched historical district,Census of India 2011 PCA
+19-0320,19,West Bengal,320,Nadia,west bengal|nadia,5167600.0,2653768.0,2513832.0,525180.0,1546917.0,140700.0,3480555.0,1687045.0,Matched historical district,Census of India 2011 PCA
+19-0321,19,West Bengal,321,Purulia,west bengal|purulia,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0664,19,West Bengal,664,Alipurduar,west bengal|alipurduar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0702,19,West Bengal,702,Kalimpong,west bengal|kalimpong,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0703,19,West Bengal,703,Jhargram,west bengal|jhargram,,,,,,,,,No direct historical match,Census of India 2011 PCA
+19-0704,19,West Bengal,704,Paschim Bardhaman,west bengal|paschim bardhaman,,,,,,,,,No direct historical match,Census of India 2011 PCA
+20-0322,20,Jharkhand,322,Bokaro,jharkhand|bokaro,2062330.0,1072807.0,989523.0,293786.0,299227.0,255626.0,1273520.0,788810.0,Matched historical district,Census of India 2011 PCA
+20-0323,20,Jharkhand,323,Chatra,jharkhand|chatra,1042886.0,533935.0,508951.0,195321.0,340553.0,45563.0,510061.0,532825.0,Matched historical district,Census of India 2011 PCA
+20-0324,20,Jharkhand,324,Deoghar,jharkhand|deoghar,1492073.0,775022.0,717051.0,268453.0,190036.0,180962.0,793538.0,698535.0,Matched historical district,Census of India 2011 PCA
+20-0325,20,Jharkhand,325,Dhanbad,jharkhand|dhanbad,2684487.0,1405956.0,1278531.0,373394.0,437309.0,233119.0,1722204.0,962283.0,Matched historical district,Census of India 2011 PCA
+20-0326,20,Jharkhand,326,Dumka,jharkhand|dumka,1321442.0,668514.0,652928.0,219449.0,79614.0,571077.0,672409.0,649033.0,Matched historical district,Census of India 2011 PCA
+20-0327,20,Jharkhand,327,East Singhbum,jharkhand|east singhbum,,,,,,,,,No direct historical match,Census of India 2011 PCA
+20-0328,20,Jharkhand,328,Garhwa,jharkhand|garhwa,1322784.0,683575.0,639209.0,239664.0,319946.0,205874.0,653476.0,669308.0,Matched historical district,Census of India 2011 PCA
+20-0329,20,Jharkhand,329,Giridih,jharkhand|giridih,2445474.0,1258098.0,1187376.0,460251.0,325493.0,238188.0,1253475.0,1191999.0,Matched historical district,Census of India 2011 PCA
+20-0330,20,Jharkhand,330,Godda,jharkhand|godda,1313551.0,677927.0,635624.0,241784.0,115567.0,279208.0,604519.0,709032.0,Matched historical district,Census of India 2011 PCA
+20-0331,20,Jharkhand,331,Gumla,jharkhand|gumla,1025213.0,514390.0,510823.0,173647.0,32459.0,706754.0,559720.0,465493.0,Matched historical district,Census of India 2011 PCA
+20-0332,20,Jharkhand,332,Hazaribagh,jharkhand|hazaribagh,1734495.0,890881.0,843614.0,281863.0,303515.0,121768.0,1013249.0,721246.0,Matched historical district,Census of India 2011 PCA
+20-0333,20,Jharkhand,333,Jamtara,jharkhand|jamtara,791042.0,404830.0,386212.0,130993.0,72885.0,240489.0,426312.0,364730.0,Matched historical district,Census of India 2011 PCA
+20-0334,20,Jharkhand,334,Koderma,jharkhand|koderma,,,,,,,,,No direct historical match,Census of India 2011 PCA
+20-0335,20,Jharkhand,335,Latehar,jharkhand|latehar,726978.0,369666.0,357312.0,137699.0,154910.0,331096.0,350682.0,376296.0,Matched historical district,Census of India 2011 PCA
+20-0336,20,Jharkhand,336,Lohardaga,jharkhand|lohardaga,461790.0,232629.0,229161.0,77649.0,15330.0,262734.0,259707.0,202083.0,Matched historical district,Census of India 2011 PCA
+20-0337,20,Jharkhand,337,Pakur,jharkhand|pakur,900422.0,452661.0,447761.0,177623.0,28469.0,379054.0,352881.0,547541.0,Matched historical district,Census of India 2011 PCA
+20-0338,20,Jharkhand,338,Palamu,jharkhand|palamu,1939869.0,1006302.0,933567.0,329728.0,536382.0,181208.0,1024563.0,915306.0,Matched historical district,Census of India 2011 PCA
+20-0339,20,Jharkhand,339,Ranchi,jharkhand|ranchi,2914253.0,1494937.0,1419316.0,401214.0,152943.0,1042016.0,1911433.0,1002820.0,Matched historical district,Census of India 2011 PCA
+20-0340,20,Jharkhand,340,Sahebganj,jharkhand|sahebganj,,,,,,,,,No direct historical match,Census of India 2011 PCA
+20-0341,20,Jharkhand,341,Saraikela Kharsawan,jharkhand|saraikela kharsawan,1065056.0,544411.0,520645.0,159596.0,56195.0,374642.0,612993.0,452063.0,Matched historical district,Census of India 2011 PCA
+20-0342,20,Jharkhand,342,Simdega,jharkhand|simdega,599578.0,300309.0,299269.0,94414.0,44674.0,424407.0,343483.0,256095.0,Matched historical district,Census of India 2011 PCA
+20-0343,20,Jharkhand,343,West Singhbhum,jharkhand|west singhbhum,,,,,,,,,No direct historical match,Census of India 2011 PCA
+20-0606,20,Jharkhand,606,Khunti,jharkhand|khunti,531885.0,266335.0,265550.0,86292.0,24037.0,389626.0,284575.0,247310.0,Matched historical district,Census of India 2011 PCA
+20-0607,20,Jharkhand,607,Ramgarh,jharkhand|ramgarh,949443.0,494230.0,455213.0,134226.0,106356.0,201166.0,596497.0,352946.0,Matched historical district,Census of India 2011 PCA
+21-0344,21,Odisha,344,Angul,odisha|angul,,,,,,,,,No direct historical match,Census of India 2011 PCA
+21-0345,21,Odisha,345,Balangir,odisha|balangir,1648997.0,830097.0,818900.0,216320.0,294777.0,347164.0,927260.0,721737.0,Matched historical district,Census of India 2011 PCA
+21-0346,21,Odisha,346,Balasore,odisha|balasore,,,,,,,,,No direct historical match,Census of India 2011 PCA
+21-0347,21,Odisha,347,Bargarh,odisha|bargarh,1481255.0,749161.0,732094.0,162922.0,298780.0,281135.0,983783.0,497472.0,Matched historical district,Census of India 2011 PCA
+21-0348,21,Odisha,348,Bhadrak,odisha|bhadrak,1506337.0,760260.0,746077.0,184560.0,334896.0,30428.0,1094140.0,412197.0,Matched historical district,Census of India 2011 PCA
+21-0349,21,Odisha,349,Boudh,odisha|boudh,,,,,,,,,No direct historical match,Census of India 2011 PCA
+21-0350,21,Odisha,350,Cuttack,odisha|cuttack,2624470.0,1352760.0,1271710.0,271816.0,498633.0,93745.0,2011469.0,613001.0,Matched historical district,Census of India 2011 PCA
+21-0351,21,Odisha,351,Deogarh,odisha|deogarh,,,,,,,,,No direct historical match,Census of India 2011 PCA
+21-0352,21,Odisha,352,Dhenkanal,odisha|dhenkanal,1192811.0,612593.0,580218.0,139096.0,234079.0,162056.0,829910.0,362901.0,Matched historical district,Census of India 2011 PCA
+21-0353,21,Odisha,353,Gajapati,odisha|gajapati,577817.0,282882.0,294935.0,86984.0,39175.0,313714.0,262537.0,315280.0,Matched historical district,Census of India 2011 PCA
+21-0354,21,Odisha,354,Ganjam,odisha|ganjam,3529031.0,1779218.0,1749813.0,420158.0,688235.0,118928.0,2210050.0,1318981.0,Matched historical district,Census of India 2011 PCA
+21-0355,21,Odisha,355,Jagatsinghapur,odisha|jagatsinghapur,1136971.0,577865.0,559106.0,110249.0,248152.0,7862.0,889027.0,247944.0,Matched historical district,Census of India 2011 PCA
+21-0356,21,Odisha,356,Jajpur,odisha|jajpur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+21-0357,21,Odisha,357,Jharsuguda,odisha|jharsuguda,579505.0,296690.0,282815.0,64794.0,104620.0,176758.0,405879.0,173626.0,Matched historical district,Census of India 2011 PCA
+21-0358,21,Odisha,358,Kalahandi,odisha|kalahandi,1576869.0,787101.0,789768.0,222570.0,286580.0,449456.0,802036.0,774833.0,Matched historical district,Census of India 2011 PCA
+21-0359,21,Odisha,359,Kandhamal,odisha|kandhamal,733110.0,359945.0,373165.0,109709.0,115544.0,392820.0,399786.0,333324.0,Matched historical district,Census of India 2011 PCA
+21-0360,21,Odisha,360,Kendrapara,odisha|kendrapara,1440361.0,717814.0,722547.0,161159.0,309780.0,9484.0,1089265.0,351096.0,Matched historical district,Census of India 2011 PCA
+21-0361,21,Odisha,361,Keonjhar,odisha|keonjhar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+21-0362,21,Odisha,362,Khordha,odisha|khordha,2251673.0,1167137.0,1084536.0,237394.0,297472.0,115051.0,1749936.0,501737.0,Matched historical district,Census of India 2011 PCA
+21-0363,21,Odisha,363,Koraput,odisha|koraput,1379647.0,678809.0,700838.0,225126.0,196540.0,697583.0,568090.0,811557.0,Matched historical district,Census of India 2011 PCA
+21-0364,21,Odisha,364,Malkangiri,odisha|malkangiri,613192.0,303624.0,309568.0,109092.0,138295.0,354614.0,244706.0,368486.0,Matched historical district,Census of India 2011 PCA
+21-0365,21,Odisha,365,Mayurbhanj,odisha|mayurbhanj,2519738.0,1256213.0,1263525.0,351834.0,184682.0,1479576.0,1369397.0,1150341.0,Matched historical district,Census of India 2011 PCA
+21-0366,21,Odisha,366,Nabarangpur,odisha|nabarangpur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+21-0367,21,Odisha,367,Nayagarh,odisha|nayagarh,962789.0,502636.0,460153.0,106871.0,136399.0,58691.0,688362.0,274427.0,Matched historical district,Census of India 2011 PCA
+21-0368,21,Odisha,368,Nuapada,odisha|nuapada,610382.0,301962.0,308420.0,88344.0,82159.0,206327.0,299383.0,310999.0,Matched historical district,Census of India 2011 PCA
+21-0369,21,Odisha,369,Puri,odisha|puri,1698730.0,865380.0,833350.0,172888.0,325133.0,6129.0,1291939.0,406791.0,Matched historical district,Census of India 2011 PCA
+21-0370,21,Odisha,370,Rayagada,odisha|rayagada,967911.0,471960.0,495951.0,148522.0,139514.0,541905.0,407735.0,560176.0,Matched historical district,Census of India 2011 PCA
+21-0371,21,Odisha,371,Sambalpur,odisha|sambalpur,1041099.0,526877.0,514222.0,117848.0,191827.0,355261.0,703691.0,337408.0,Matched historical district,Census of India 2011 PCA
+21-0372,21,Odisha,372,Sonepur,odisha|sonepur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+21-0373,21,Odisha,373,Sundargarh,odisha|sundargarh,2093437.0,1061147.0,1032290.0,263160.0,191660.0,1062349.0,1342322.0,751115.0,Matched historical district,Census of India 2011 PCA
+22-0374,22,Chhattisgarh,374,Bastar,chhattisgarh|bastar,1413199.0,698487.0,714712.0,216713.0,37963.0,931780.0,650863.0,762336.0,Matched historical district,Census of India 2011 PCA
+22-0375,22,Chhattisgarh,375,Bilaspur,chhattisgarh|bilaspur,2663629.0,1351574.0,1312055.0,407835.0,552992.0,498469.0,1596560.0,1067069.0,Matched historical district,Census of India 2011 PCA
+22-0376,22,Chhattisgarh,376,Dakshin Bastar Dantewada,chhattisgarh|dakshin bastar dantewada,533638.0,264142.0,269496.0,79637.0,12996.0,410255.0,191237.0,342401.0,Matched historical district,Census of India 2011 PCA
+22-0377,22,Chhattisgarh,377,Dhamtari,chhattisgarh|dhamtari,799781.0,397897.0,401884.0,101909.0,58581.0,207633.0,546833.0,252948.0,Matched historical district,Census of India 2011 PCA
+22-0378,22,Chhattisgarh,378,Durg,chhattisgarh|durg,3343872.0,1682101.0,1661771.0,430536.0,458040.0,397416.0,2303378.0,1040494.0,Matched historical district,Census of India 2011 PCA
+22-0379,22,Chhattisgarh,379,Janjgir-Champa,chhattisgarh|janjgir champa,1619707.0,815717.0,803990.0,224218.0,397908.0,187196.0,1019634.0,600073.0,Matched historical district,Census of India 2011 PCA
+22-0380,22,Chhattisgarh,380,Jashpur,chhattisgarh|jashpur,851669.0,424747.0,426922.0,122266.0,48844.0,530378.0,495415.0,356254.0,Matched historical district,Census of India 2011 PCA
+22-0381,22,Chhattisgarh,381,Uttar Bastar Kanker,chhattisgarh|uttar bastar kanker,748941.0,373338.0,375603.0,100099.0,31543.0,414770.0,456042.0,292899.0,Matched historical district,Census of India 2011 PCA
+22-0382,22,Chhattisgarh,382,Kabeerdham,chhattisgarh|kabeerdham,822526.0,412058.0,410468.0,141904.0,119798.0,167043.0,414167.0,408359.0,Matched historical district,Census of India 2011 PCA
+22-0383,22,Chhattisgarh,383,Korba,chhattisgarh|korba,1206640.0,612915.0,593725.0,172016.0,124679.0,493559.0,748759.0,457881.0,Matched historical district,Census of India 2011 PCA
+22-0384,22,Chhattisgarh,384,Korea,chhattisgarh|korea,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0385,22,Chhattisgarh,385,Mahasamund,chhattisgarh|mahasamund,1032754.0,511967.0,520787.0,134448.0,139581.0,279896.0,637963.0,394791.0,Matched historical district,Census of India 2011 PCA
+22-0386,22,Chhattisgarh,386,Raigarh,chhattisgarh|raigarh,1493984.0,750278.0,743706.0,195069.0,224942.0,505609.0,951639.0,542345.0,Matched historical district,Census of India 2011 PCA
+22-0387,22,Chhattisgarh,387,Raipur,chhattisgarh|raipur,4063872.0,2048186.0,2015686.0,583382.0,724250.0,476446.0,2629749.0,1434123.0,Matched historical district,Census of India 2011 PCA
+22-0388,22,Chhattisgarh,388,Rajnandgaon,chhattisgarh|rajnandgaon,1537133.0,762855.0,774278.0,209575.0,156623.0,405194.0,1008379.0,528754.0,Matched historical district,Census of India 2011 PCA
+22-0389,22,Chhattisgarh,389,Surguja,chhattisgarh|surguja,2359886.0,1193129.0,1166757.0,380445.0,115652.0,1300628.0,1187941.0,1171945.0,Matched historical district,Census of India 2011 PCA
+22-0636,22,Chhattisgarh,636,Bijapur,chhattisgarh|bijapur,255230.0,128663.0,126567.0,42495.0,10122.0,204189.0,86919.0,168311.0,Matched historical district,Census of India 2011 PCA
+22-0637,22,Chhattisgarh,637,Narayanpur,chhattisgarh|narayanpur,139820.0,70104.0,69716.0,23358.0,4979.0,108161.0,56621.0,83199.0,Matched historical district,Census of India 2011 PCA
+22-0642,22,Chhattisgarh,642,Sukma,chhattisgarh|sukma,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0643,22,Chhattisgarh,643,Kondagaon,chhattisgarh|kondagaon,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0644,22,Chhattisgarh,644,Balodabazar-Bhatapara,chhattisgarh|balodabazar bhatapara,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0645,22,Chhattisgarh,645,Gariyaband,chhattisgarh|gariyaband,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0646,22,Chhattisgarh,646,Balod,chhattisgarh|balod,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0647,22,Chhattisgarh,647,Mungeli,chhattisgarh|mungeli,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0648,22,Chhattisgarh,648,Surajpur,chhattisgarh|surajpur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0649,22,Chhattisgarh,649,Balrampur-Ramanujganj,chhattisgarh|balrampur ramanujganj,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0650,22,Chhattisgarh,650,Bemetara,chhattisgarh|bemetara,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0734,22,Chhattisgarh,734,Gaurela-Pendra-Marwahi,chhattisgarh|gaurela pendra marwahi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0759,22,Chhattisgarh,759,Khairagarh-Chhuikhadan-Gandai,chhattisgarh|khairagarh chhuikhadan gandai,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0760,22,Chhattisgarh,760,Manendragarh-Chirmiri-Bharatpur(M C B),chhattisgarh|manendragarh chirmiri bharatpur m c b,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0761,22,Chhattisgarh,761,Mohla-Manpur-Ambagarh Chouki,chhattisgarh|mohla manpur ambagarh chouki,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0762,22,Chhattisgarh,762,Sakti,chhattisgarh|sakti,,,,,,,,,No direct historical match,Census of India 2011 PCA
+22-0763,22,Chhattisgarh,763,Sarangarh-Bilaigarh,chhattisgarh|sarangarh bilaigarh,,,,,,,,,No direct historical match,Census of India 2011 PCA
+23-0390,23,Madhya Pradesh,390,Anuppur,madhya pradesh|anuppur,749237.0,379114.0,370123.0,106071.0,74385.0,358543.0,436595.0,312642.0,Matched historical district,Census of India 2011 PCA
+23-0391,23,Madhya Pradesh,391,Ashoknagar,madhya pradesh|ashoknagar,845071.0,443837.0,401234.0,138787.0,175764.0,82072.0,469109.0,375962.0,Matched historical district,Census of India 2011 PCA
+23-0392,23,Madhya Pradesh,392,Balaghat,madhya pradesh|balaghat,1701698.0,842178.0,859520.0,212931.0,125426.0,383026.0,1147623.0,554075.0,Matched historical district,Census of India 2011 PCA
+23-0393,23,Madhya Pradesh,393,Barwani,madhya pradesh|barwani,1385881.0,699340.0,686541.0,265299.0,87991.0,962145.0,549926.0,835955.0,Matched historical district,Census of India 2011 PCA
+23-0394,23,Madhya Pradesh,394,Betul,madhya pradesh|betul,1575362.0,799236.0,776126.0,211433.0,159296.0,667018.0,939769.0,635593.0,Matched historical district,Census of India 2011 PCA
+23-0395,23,Madhya Pradesh,395,Bhind,madhya pradesh|bhind,1703005.0,926843.0,776162.0,248230.0,374799.0,6131.0,1094917.0,608088.0,Matched historical district,Census of India 2011 PCA
+23-0396,23,Madhya Pradesh,396,Bhopal,madhya pradesh|bhopal,2371061.0,1236130.0,1134931.0,304713.0,357516.0,69429.0,1660690.0,710371.0,Matched historical district,Census of India 2011 PCA
+23-0397,23,Madhya Pradesh,397,Burhanpur,madhya pradesh|burhanpur,757847.0,388504.0,369343.0,122869.0,64254.0,230095.0,408679.0,349168.0,Matched historical district,Census of India 2011 PCA
+23-0398,23,Madhya Pradesh,398,Chhatarpur,madhya pradesh|chhatarpur,1762375.0,936121.0,826254.0,282794.0,405313.0,73597.0,943033.0,819342.0,Matched historical district,Census of India 2011 PCA
+23-0399,23,Madhya Pradesh,399,Chhindwara,madhya pradesh|chhindwara,2090922.0,1064468.0,1026454.0,272289.0,232244.0,769778.0,1294198.0,796724.0,Matched historical district,Census of India 2011 PCA
+23-0400,23,Madhya Pradesh,400,Damoh,madhya pradesh|damoh,1264219.0,661873.0,602346.0,191968.0,246337.0,166295.0,747715.0,516504.0,Matched historical district,Census of India 2011 PCA
+23-0401,23,Madhya Pradesh,401,Datia,madhya pradesh|datia,786754.0,420157.0,366597.0,110114.0,200270.0,15061.0,491445.0,295309.0,Matched historical district,Census of India 2011 PCA
+23-0402,23,Madhya Pradesh,402,Dewas,madhya pradesh|dewas,1563715.0,805359.0,758356.0,229339.0,292007.0,272701.0,925369.0,638346.0,Matched historical district,Census of India 2011 PCA
+23-0403,23,Madhya Pradesh,403,Dhar,madhya pradesh|dhar,2185793.0,1112725.0,1073068.0,359949.0,145436.0,1222814.0,1077338.0,1108455.0,Matched historical district,Census of India 2011 PCA
+23-0404,23,Madhya Pradesh,404,Dindori,madhya pradesh|dindori,704524.0,351913.0,352611.0,111820.0,39782.0,455789.0,378714.0,325810.0,Matched historical district,Census of India 2011 PCA
+23-0405,23,Madhya Pradesh,405,Khandwa (East Nimar),madhya pradesh|khandwa east nimar,1310061.0,674329.0,635732.0,208140.0,156601.0,459122.0,731615.0,578446.0,Matched historical district,Census of India 2011 PCA
+23-0406,23,Madhya Pradesh,406,Guna,madhya pradesh|guna,1241519.0,649362.0,592157.0,207177.0,193115.0,190819.0,653980.0,587539.0,Matched historical district,Census of India 2011 PCA
+23-0407,23,Madhya Pradesh,407,Gwalior,madhya pradesh|gwalior,2032036.0,1090327.0,941709.0,261418.0,393068.0,72133.0,1357210.0,674826.0,Matched historical district,Census of India 2011 PCA
+23-0408,23,Madhya Pradesh,408,Harda,madhya pradesh|harda,570465.0,294838.0,275627.0,84191.0,92865.0,159678.0,352550.0,217915.0,Matched historical district,Census of India 2011 PCA
+23-0409,23,Madhya Pradesh,409,Narmadapuram,madhya pradesh|narmadapuram,,,,,,,,,No direct historical match,Census of India 2011 PCA
+23-0410,23,Madhya Pradesh,410,Indore,madhya pradesh|indore,3276697.0,1699627.0,1577070.0,421380.0,545239.0,217679.0,2309130.0,967567.0,Matched historical district,Census of India 2011 PCA
+23-0411,23,Madhya Pradesh,411,Jabalpur,madhya pradesh|jabalpur,2463289.0,1277278.0,1186011.0,296565.0,348029.0,375231.0,1756468.0,706821.0,Matched historical district,Census of India 2011 PCA
+23-0412,23,Madhya Pradesh,412,Jhabua,madhya pradesh|jhabua,1025048.0,515023.0,510025.0,211869.0,17427.0,891818.0,352081.0,672967.0,Matched historical district,Census of India 2011 PCA
+23-0413,23,Madhya Pradesh,413,Katni,madhya pradesh|katni,1292042.0,662013.0,630029.0,193395.0,155717.0,317699.0,790773.0,501269.0,Matched historical district,Census of India 2011 PCA
+23-0414,23,Madhya Pradesh,414,Khargone (West Nimar),madhya pradesh|khargone west nimar,1873046.0,953121.0,919925.0,299990.0,209091.0,730169.0,986234.0,886812.0,Matched historical district,Census of India 2011 PCA
+23-0415,23,Madhya Pradesh,415,Mandla,madhya pradesh|mandla,1054905.0,525272.0,529633.0,150263.0,48425.0,610528.0,604962.0,449943.0,Matched historical district,Census of India 2011 PCA
+23-0416,23,Madhya Pradesh,416,Mandsaur,madhya pradesh|mandsaur,1340411.0,682851.0,657560.0,177659.0,249024.0,33092.0,834591.0,505820.0,Matched historical district,Census of India 2011 PCA
+23-0417,23,Madhya Pradesh,417,Morena,madhya pradesh|morena,1965970.0,1068417.0,897553.0,305156.0,421519.0,17030.0,1179685.0,786285.0,Matched historical district,Census of India 2011 PCA
+23-0418,23,Madhya Pradesh,418,Narsimhapur,madhya pradesh|narsimhapur,1091854.0,568810.0,523044.0,142250.0,184155.0,145879.0,718785.0,373069.0,Matched historical district,Census of India 2011 PCA
+23-0419,23,Madhya Pradesh,419,Neemuch,madhya pradesh|neemuch,826067.0,422653.0,403414.0,107384.0,111162.0,71441.0,508834.0,317233.0,Matched historical district,Census of India 2011 PCA
+23-0420,23,Madhya Pradesh,420,Panna,madhya pradesh|panna,1016520.0,533480.0,483040.0,163620.0,207990.0,170879.0,552559.0,463961.0,Matched historical district,Census of India 2011 PCA
+23-0421,23,Madhya Pradesh,421,Raisen,madhya pradesh|raisen,1331597.0,700358.0,631239.0,207699.0,225891.0,205006.0,820220.0,511377.0,Matched historical district,Census of India 2011 PCA
+23-0422,23,Madhya Pradesh,422,Rajgarh,madhya pradesh|rajgarh,1545814.0,790212.0,755602.0,231987.0,295718.0,53751.0,804245.0,741569.0,Matched historical district,Census of India 2011 PCA
+23-0423,23,Madhya Pradesh,423,Ratlam,madhya pradesh|ratlam,1455069.0,738241.0,716828.0,218354.0,198612.0,409865.0,825880.0,629189.0,Matched historical district,Census of India 2011 PCA
+23-0424,23,Madhya Pradesh,424,Rewa,madhya pradesh|rewa,2365106.0,1225100.0,1140006.0,351983.0,383508.0,311985.0,1441757.0,923349.0,Matched historical district,Census of India 2011 PCA
+23-0425,23,Madhya Pradesh,425,Sagar,madhya pradesh|sagar,2378458.0,1256257.0,1122201.0,356903.0,501630.0,221936.0,1545719.0,832739.0,Matched historical district,Census of India 2011 PCA
+23-0426,23,Madhya Pradesh,426,Satna,madhya pradesh|satna,2228935.0,1157495.0,1071440.0,330661.0,398569.0,319975.0,1371781.0,857154.0,Matched historical district,Census of India 2011 PCA
+23-0427,23,Madhya Pradesh,427,Sehore,madhya pradesh|sehore,1311332.0,683743.0,627589.0,197429.0,271281.0,145512.0,780362.0,530970.0,Matched historical district,Census of India 2011 PCA
+23-0428,23,Madhya Pradesh,428,Seoni,madhya pradesh|seoni,1379131.0,695879.0,683252.0,180784.0,130797.0,519856.0,864194.0,514937.0,Matched historical district,Census of India 2011 PCA
+23-0429,23,Madhya Pradesh,429,Shahdol,madhya pradesh|shahdol,1066063.0,540021.0,526042.0,159806.0,89733.0,476008.0,604194.0,461869.0,Matched historical district,Census of India 2011 PCA
+23-0430,23,Madhya Pradesh,430,Shajapur,madhya pradesh|shajapur,1512681.0,780520.0,732161.0,217759.0,353914.0,37836.0,894612.0,618069.0,Matched historical district,Census of India 2011 PCA
+23-0431,23,Madhya Pradesh,431,Sheopur,madhya pradesh|sheopur,687861.0,361784.0,326077.0,116639.0,108391.0,161448.0,328025.0,359836.0,Matched historical district,Census of India 2011 PCA
+23-0432,23,Madhya Pradesh,432,Shivpuri,madhya pradesh|shivpuri,1726050.0,919795.0,806255.0,285770.0,321515.0,227802.0,900846.0,825204.0,Matched historical district,Census of India 2011 PCA
+23-0433,23,Madhya Pradesh,433,Sidhi,madhya pradesh|sidhi,1127033.0,575912.0,551121.0,194528.0,130202.0,313304.0,600785.0,526248.0,Matched historical district,Census of India 2011 PCA
+23-0434,23,Madhya Pradesh,434,Tikamgarh,madhya pradesh|tikamgarh,1445166.0,760355.0,684811.0,227564.0,361604.0,67857.0,747940.0,697226.0,Matched historical district,Census of India 2011 PCA
+23-0435,23,Madhya Pradesh,435,Ujjain,madhya pradesh|ujjain,1986864.0,1016289.0,970575.0,271306.0,523869.0,48730.0,1240990.0,745874.0,Matched historical district,Census of India 2011 PCA
+23-0436,23,Madhya Pradesh,436,Umaria,madhya pradesh|umaria,644758.0,330674.0,314084.0,103414.0,58147.0,300687.0,356672.0,288086.0,Matched historical district,Census of India 2011 PCA
+23-0437,23,Madhya Pradesh,437,Vidisha,madhya pradesh|vidisha,1458875.0,769568.0,689307.0,235391.0,292144.0,67603.0,862918.0,595957.0,Matched historical district,Census of India 2011 PCA
+23-0638,23,Madhya Pradesh,638,Singrauli,madhya pradesh|singrauli,1178273.0,613637.0,564636.0,209792.0,150664.0,383994.0,585054.0,593219.0,Matched historical district,Census of India 2011 PCA
+23-0639,23,Madhya Pradesh,639,Alirajpur,madhya pradesh|alirajpur,728999.0,362542.0,366457.0,147961.0,26877.0,648638.0,209754.0,519245.0,Matched historical district,Census of India 2011 PCA
+23-0667,23,Madhya Pradesh,667,Agar-Malwa,madhya pradesh|agar malwa,,,,,,,,,No direct historical match,Census of India 2011 PCA
+23-0722,23,Madhya Pradesh,722,Niwari,madhya pradesh|niwari,,,,,,,,,No direct historical match,Census of India 2011 PCA
+23-0766,23,Madhya Pradesh,766,MAUGANJ,madhya pradesh|mauganj,,,,,,,,,No direct historical match,Census of India 2011 PCA
+23-0784,23,Madhya Pradesh,784,Maihar,madhya pradesh|maihar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+23-0785,23,Madhya Pradesh,785,Pandhurna,madhya pradesh|pandhurna,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0438,24,Gujarat,438,Ahmedabad,gujarat|ahmedabad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0439,24,Gujarat,439,Amreli,gujarat|amreli,1514190.0,771049.0,743141.0,173555.0,132915.0,7322.0,995459.0,518731.0,Matched historical district,Census of India 2011 PCA
+24-0440,24,Gujarat,440,Anand,gujarat|anand,2092745.0,1087224.0,1005521.0,254008.0,104465.0,24824.0,1551253.0,541492.0,Matched historical district,Census of India 2011 PCA
+24-0441,24,Gujarat,441,Banas Kantha,gujarat|banas kantha,3120506.0,1610379.0,1510127.0,510310.0,327460.0,284155.0,1704923.0,1415583.0,Matched historical district,Census of India 2011 PCA
+24-0442,24,Gujarat,442,Bharuch,gujarat|bharuch,1551019.0,805707.0,745312.0,179103.0,62235.0,488194.0,1118276.0,432743.0,Matched historical district,Census of India 2011 PCA
+24-0443,24,Gujarat,443,Bhavnagar,gujarat|bhavnagar,2880365.0,1490201.0,1390164.0,381470.0,157034.0,9110.0,1887255.0,993110.0,Matched historical district,Census of India 2011 PCA
+24-0444,24,Gujarat,444,Dangs,gujarat|dangs,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0445,24,Gujarat,445,Dahod,gujarat|dahod,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0446,24,Gujarat,446,Gandhinagar,gujarat|gandhinagar,1391753.0,723864.0,667889.0,167377.0,108608.0,18204.0,1030494.0,361259.0,Matched historical district,Census of India 2011 PCA
+24-0447,24,Gujarat,447,Jamnagar,gujarat|jamnagar,2160119.0,1114192.0,1045927.0,263972.0,173895.0,24187.0,1396534.0,763585.0,Matched historical district,Census of India 2011 PCA
+24-0448,24,Gujarat,448,Junagadh,gujarat|junagadh,2743082.0,1404356.0,1338726.0,311930.0,265793.0,55571.0,1842818.0,900264.0,Matched historical district,Census of India 2011 PCA
+24-0449,24,Gujarat,449,Kachchh,gujarat|kachchh,2092371.0,1096737.0,995634.0,318412.0,258859.0,24228.0,1252319.0,840052.0,Matched historical district,Census of India 2011 PCA
+24-0450,24,Gujarat,450,Kheda,gujarat|kheda,2299885.0,1185727.0,1114158.0,291133.0,115631.0,40336.0,1660243.0,639642.0,Matched historical district,Census of India 2011 PCA
+24-0451,24,Gujarat,451,Mahesana,gujarat|mahesana,2035064.0,1056520.0,978544.0,237932.0,162288.0,9392.0,1502645.0,532419.0,Matched historical district,Census of India 2011 PCA
+24-0452,24,Gujarat,452,Narmada,gujarat|narmada,590297.0,301086.0,289211.0,78123.0,8733.0,481392.0,370336.0,219961.0,Matched historical district,Census of India 2011 PCA
+24-0453,24,Gujarat,453,Navsari,gujarat|navsari,1329672.0,678165.0,651507.0,135170.0,35464.0,639659.0,1001909.0,327763.0,Matched historical district,Census of India 2011 PCA
+24-0454,24,Gujarat,454,Panch Mahals,gujarat|panch mahals,2390776.0,1226961.0,1163815.0,361311.0,100446.0,721604.0,1440805.0,949971.0,Matched historical district,Census of India 2011 PCA
+24-0455,24,Gujarat,455,Patan,gujarat|patan,1343734.0,694397.0,649337.0,184779.0,123408.0,13303.0,837913.0,505821.0,Matched historical district,Census of India 2011 PCA
+24-0456,24,Gujarat,456,Porbandar,gujarat|porbandar,585449.0,300209.0,285240.0,65926.0,51830.0,13039.0,393678.0,191771.0,Matched historical district,Census of India 2011 PCA
+24-0457,24,Gujarat,457,Rajkot,gujarat|rajkot,3804558.0,1974445.0,1830113.0,438580.0,290169.0,24017.0,2725056.0,1079502.0,Matched historical district,Census of India 2011 PCA
+24-0458,24,Gujarat,458,Sabar Kantha,gujarat|sabar kantha,2428589.0,1244231.0,1184358.0,345490.0,187685.0,542156.0,1578734.0,849855.0,Matched historical district,Census of India 2011 PCA
+24-0459,24,Gujarat,459,Surat,gujarat|surat,6081322.0,3402224.0,2679098.0,736286.0,158115.0,856952.0,4571410.0,1509912.0,Matched historical district,Census of India 2011 PCA
+24-0460,24,Gujarat,460,Surendranagar,gujarat|surendranagar,1756268.0,909917.0,846351.0,240011.0,179461.0,21453.0,1093626.0,662642.0,Matched historical district,Census of India 2011 PCA
+24-0461,24,Gujarat,461,Vadodara,gujarat|vadodara,4165626.0,2153736.0,2011890.0,499811.0,221629.0,1149901.0,2893080.0,1272546.0,Matched historical district,Census of India 2011 PCA
+24-0462,24,Gujarat,462,Valsad,gujarat|valsad,1705678.0,887222.0,818456.0,215439.0,38237.0,902794.0,1170657.0,535021.0,Matched historical district,Census of India 2011 PCA
+24-0641,24,Gujarat,641,Tapi,gujarat|tapi,807022.0,402188.0,404834.0,89075.0,8168.0,679320.0,490036.0,316986.0,Matched historical district,Census of India 2011 PCA
+24-0668,24,Gujarat,668,Chhotaudepur,gujarat|chhotaudepur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0669,24,Gujarat,669,Mahisagar,gujarat|mahisagar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0672,24,Gujarat,672,Arvalli,gujarat|arvalli,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0673,24,Gujarat,673,Morbi,gujarat|morbi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0674,24,Gujarat,674,Devbhumi Dwarka,gujarat|devbhumi dwarka,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0675,24,Gujarat,675,Gir Somnath,gujarat|gir somnath,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0676,24,Gujarat,676,Botad,gujarat|botad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+24-0789,24,Gujarat,789,Vav-Tharad,gujarat|vav tharad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+27-0466,27,Maharashtra,466,Ahilyanagar,maharashtra|ahilyanagar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+27-0467,27,Maharashtra,467,Akola,maharashtra|akola,1813906.0,932334.0,881572.0,211080.0,364059.0,100280.0,1411281.0,402625.0,Matched historical district,Census of India 2011 PCA
+27-0468,27,Maharashtra,468,Amravati,maharashtra|amravati,2888445.0,1480768.0,1407677.0,311391.0,506374.0,404128.0,2251875.0,636570.0,Matched historical district,Census of India 2011 PCA
+27-0469,27,Maharashtra,469,Chhatrapati Sambhajinagar,maharashtra|chhatrapati sambhajinagar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+27-0470,27,Maharashtra,470,Beed,maharashtra|beed,,,,,,,,,No direct historical match,Census of India 2011 PCA
+27-0471,27,Maharashtra,471,Bhandara,maharashtra|bhandara,1200334.0,605520.0,594814.0,126025.0,200372.0,88886.0,899860.0,300474.0,Matched historical district,Census of India 2011 PCA
+27-0472,27,Maharashtra,472,Buldhana,maharashtra|buldhana,,,,,,,,,No direct historical match,Census of India 2011 PCA
+27-0473,27,Maharashtra,473,Chandrapur,maharashtra|chandrapur,2204307.0,1123834.0,1080473.0,231316.0,348365.0,389441.0,1578615.0,625692.0,Matched historical district,Census of India 2011 PCA
+27-0474,27,Maharashtra,474,Dhule,maharashtra|dhule,2050862.0,1054031.0,996831.0,273507.0,127571.0,647315.0,1293916.0,756946.0,Matched historical district,Census of India 2011 PCA
+27-0475,27,Maharashtra,475,Gadchiroli,maharashtra|gadchiroli,1072942.0,541328.0,531614.0,120272.0,120745.0,415306.0,708365.0,364577.0,Matched historical district,Census of India 2011 PCA
+27-0476,27,Maharashtra,476,Gondia,maharashtra|gondia,,,,,,,,,No direct historical match,Census of India 2011 PCA
+27-0477,27,Maharashtra,477,Hingoli,maharashtra|hingoli,1177345.0,606294.0,571051.0,165716.0,182565.0,111954.0,790743.0,386602.0,Matched historical district,Census of India 2011 PCA
+27-0478,27,Maharashtra,478,Jalgaon,maharashtra|jalgaon,4229917.0,2197365.0,2032552.0,532005.0,389273.0,604367.0,2891882.0,1338035.0,Matched historical district,Census of India 2011 PCA
+27-0479,27,Maharashtra,479,Jalna,maharashtra|jalna,1959046.0,1011473.0,947573.0,287338.0,272266.0,42263.0,1195523.0,763523.0,Matched historical district,Census of India 2011 PCA
+27-0480,27,Maharashtra,480,Kolhapur,maharashtra|kolhapur,3876001.0,1980658.0,1895343.0,408942.0,504461.0,30206.0,2825845.0,1050156.0,Matched historical district,Census of India 2011 PCA
+27-0481,27,Maharashtra,481,Latur,maharashtra|latur,2454196.0,1273140.0,1181056.0,317811.0,480913.0,57488.0,1650672.0,803524.0,Matched historical district,Census of India 2011 PCA
+27-0483,27,Maharashtra,483,Mumbai Suburban,maharashtra|mumbai suburban,9356962.0,5031323.0,4325639.0,930884.0,583302.0,104560.0,7575485.0,1781477.0,Matched historical district,Census of India 2011 PCA
+27-0484,27,Maharashtra,484,Nagpur,maharashtra|nagpur,4653570.0,2384975.0,2268595.0,497087.0,867713.0,437571.0,3673808.0,979762.0,Matched historical district,Census of India 2011 PCA
+27-0485,27,Maharashtra,485,Nanded,maharashtra|nanded,3361292.0,1730075.0,1631217.0,459572.0,640483.0,281695.0,2189425.0,1171867.0,Matched historical district,Census of India 2011 PCA
+27-0486,27,Maharashtra,486,Nandurbar,maharashtra|nandurbar,1648295.0,833170.0,815125.0,240222.0,47985.0,1141933.0,906509.0,741786.0,Matched historical district,Census of India 2011 PCA
+27-0487,27,Maharashtra,487,Nashik,maharashtra|nashik,6107187.0,3157186.0,2950001.0,827935.0,554687.0,1564369.0,4345366.0,1761821.0,Matched historical district,Census of India 2011 PCA
+27-0488,27,Maharashtra,488,Dharashiv,maharashtra|dharashiv,,,,,,,,,No direct historical match,Census of India 2011 PCA
+27-0489,27,Maharashtra,489,Parbhani,maharashtra|parbhani,1836086.0,942870.0,893216.0,257320.0,247308.0,40514.0,1157814.0,678272.0,Matched historical district,Census of India 2011 PCA
+27-0490,27,Maharashtra,490,Pune,maharashtra|pune,9429408.0,4924105.0,4505303.0,1104959.0,1180703.0,348876.0,7171723.0,2257685.0,Matched historical district,Census of India 2011 PCA
+27-0491,27,Maharashtra,491,Raigad,maharashtra|raigad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+27-0492,27,Maharashtra,492,Ratnagiri,maharashtra|ratnagiri,1615069.0,761121.0,853948.0,155560.0,66948.0,20374.0,1199392.0,415677.0,Matched historical district,Census of India 2011 PCA
+27-0493,27,Maharashtra,493,Sangli,maharashtra|sangli,2822143.0,1435728.0,1386415.0,306777.0,353093.0,18333.0,2049467.0,772676.0,Matched historical district,Census of India 2011 PCA
+27-0494,27,Maharashtra,494,Satara,maharashtra|satara,3003741.0,1510842.0,1492899.0,317885.0,323236.0,29635.0,2225694.0,778047.0,Matched historical district,Census of India 2011 PCA
+27-0495,27,Maharashtra,495,Sindhudurg,maharashtra|sindhudurg,849651.0,417332.0,432319.0,71193.0,55586.0,6976.0,666067.0,183584.0,Matched historical district,Census of India 2011 PCA
+27-0496,27,Maharashtra,496,Solapur,maharashtra|solapur,4317756.0,2227852.0,2089904.0,538453.0,649745.0,77592.0,2910676.0,1407080.0,Matched historical district,Census of India 2011 PCA
+27-0497,27,Maharashtra,497,Thane,maharashtra|thane,11060148.0,5865078.0,5195070.0,1327146.0,730089.0,1542451.0,8227161.0,2832987.0,Matched historical district,Census of India 2011 PCA
+27-0498,27,Maharashtra,498,Wardha,maharashtra|wardha,1300774.0,668385.0,632389.0,128901.0,188830.0,149507.0,1019458.0,281316.0,Matched historical district,Census of India 2011 PCA
+27-0499,27,Maharashtra,499,Washim,maharashtra|washim,1197160.0,620302.0,576858.0,152190.0,229462.0,80471.0,869917.0,327243.0,Matched historical district,Census of India 2011 PCA
+27-0500,27,Maharashtra,500,Yavatmal,maharashtra|yavatmal,2772348.0,1419965.0,1352383.0,330180.0,328518.0,514057.0,2022574.0,749774.0,Matched historical district,Census of India 2011 PCA
+27-0665,27,Maharashtra,665,Palghar,maharashtra|palghar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0502,28,Andhra Pradesh,502,Ananthapuramu,andhra pradesh|ananthapuramu,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0503,28,Andhra Pradesh,503,Chittoor,andhra pradesh|chittoor,4174064.0,2090204.0,2083860.0,444572.0,785760.0,159165.0,2667878.0,1506186.0,Matched historical district,Census of India 2011 PCA
+28-0504,28,Andhra Pradesh,504,Y.S.R. Kadapa,andhra pradesh|y s r kadapa,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0505,28,Andhra Pradesh,505,East Godavari,andhra pradesh|east godavari,5154296.0,2569688.0,2584608.0,522054.0,945269.0,213195.0,3288577.0,1865719.0,Matched historical district,Census of India 2011 PCA
+28-0506,28,Andhra Pradesh,506,Guntur,andhra pradesh|guntur,4887813.0,2440521.0,2447292.0,495729.0,957407.0,247089.0,2960441.0,1927372.0,Matched historical district,Census of India 2011 PCA
+28-0510,28,Andhra Pradesh,510,Krishna,andhra pradesh|krishna,4517398.0,2267375.0,2250023.0,435884.0,871063.0,132464.0,3009718.0,1507680.0,Matched historical district,Census of India 2011 PCA
+28-0511,28,Andhra Pradesh,511,Kurnool,andhra pradesh|kurnool,4053463.0,2039227.0,2014236.0,506239.0,737945.0,82831.0,2127161.0,1926302.0,Matched historical district,Census of India 2011 PCA
+28-0515,28,Andhra Pradesh,515,Sri Potti Sriramulu Nellore,andhra pradesh|sri potti sriramulu nellore,2963557.0,1492974.0,1470583.0,304309.0,666588.0,285997.0,1832189.0,1131368.0,Matched historical district,Census of India 2011 PCA
+28-0517,28,Andhra Pradesh,517,Prakasam,andhra pradesh|prakasam,3397448.0,1714764.0,1682684.0,378261.0,787861.0,151145.0,1904435.0,1493013.0,Matched historical district,Census of India 2011 PCA
+28-0519,28,Andhra Pradesh,519,Srikakulam,andhra pradesh|srikakulam,2703114.0,1341738.0,1361376.0,281037.0,255664.0,166118.0,1495381.0,1207733.0,Matched historical district,Census of India 2011 PCA
+28-0520,28,Andhra Pradesh,520,Visakhapatnam,andhra pradesh|visakhapatnam,4290589.0,2138910.0,2151679.0,452213.0,329486.0,618500.0,2568249.0,1722340.0,Matched historical district,Census of India 2011 PCA
+28-0521,28,Andhra Pradesh,521,Vizianagaram,andhra pradesh|vizianagaram,2344474.0,1161477.0,1182997.0,241657.0,247728.0,235556.0,1238388.0,1106086.0,Matched historical district,Census of India 2011 PCA
+28-0523,28,Andhra Pradesh,523,West Godavari,andhra pradesh|west godavari,3936966.0,1964918.0,1972048.0,382887.0,811698.0,109072.0,2652389.0,1284577.0,Matched historical district,Census of India 2011 PCA
+28-0743,28,Andhra Pradesh,743,Parvathipuram Manyam,andhra pradesh|parvathipuram manyam,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0744,28,Andhra Pradesh,744,Anakapalli,andhra pradesh|anakapalli,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0745,28,Andhra Pradesh,745,Alluri Sitharama Raju,andhra pradesh|alluri sitharama raju,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0746,28,Andhra Pradesh,746,Kakinada,andhra pradesh|kakinada,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0747,28,Andhra Pradesh,747,Dr. B.R. Ambedkar Konaseema,andhra pradesh|dr b r ambedkar konaseema,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0748,28,Andhra Pradesh,748,Eluru,andhra pradesh|eluru,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0749,28,Andhra Pradesh,749,Ntr,andhra pradesh|ntr,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0750,28,Andhra Pradesh,750,Bapatla,andhra pradesh|bapatla,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0751,28,Andhra Pradesh,751,Palnadu,andhra pradesh|palnadu,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0752,28,Andhra Pradesh,752,Tirupati,andhra pradesh|tirupati,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0753,28,Andhra Pradesh,753,Annamayya,andhra pradesh|annamayya,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0754,28,Andhra Pradesh,754,Sri Sathya Sai,andhra pradesh|sri sathya sai,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0755,28,Andhra Pradesh,755,Nandyal,andhra pradesh|nandyal,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0790,28,Andhra Pradesh,790,Markapuram,andhra pradesh|markapuram,,,,,,,,,No direct historical match,Census of India 2011 PCA
+28-0791,28,Andhra Pradesh,791,Polavaram,andhra pradesh|polavaram,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0524,29,Karnataka,524,Bagalkote,karnataka|bagalkote,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0525,29,Karnataka,525,Bengaluru Urban,karnataka|bengaluru urban,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0526,29,Karnataka,526,Bengaluru Rural,karnataka|bengaluru rural,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0527,29,Karnataka,527,Belagavi,karnataka|belagavi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0528,29,Karnataka,528,Ballari,karnataka|ballari,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0529,29,Karnataka,529,Bidar,karnataka|bidar,1703300.0,870665.0,832635.0,224442.0,399785.0,235822.0,1042673.0,660627.0,Matched historical district,Census of India 2011 PCA
+29-0530,29,Karnataka,530,Vijayapura,karnataka|vijayapura,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0531,29,Karnataka,531,Chamarajanagar,karnataka|chamarajanagar,1020791.0,512231.0,508560.0,100648.0,259445.0,120219.0,565279.0,455512.0,Matched historical district,Census of India 2011 PCA
+29-0532,29,Karnataka,532,Chikkamagaluru,karnataka|chikkamagaluru,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0533,29,Karnataka,533,Chitradurga,karnataka|chitradurga,1659456.0,840843.0,818613.0,184280.0,389117.0,302554.0,1087392.0,572064.0,Matched historical district,Census of India 2011 PCA
+29-0534,29,Karnataka,534,Dakshina Kannada,karnataka|dakshina kannada,2089649.0,1034714.0,1054935.0,208297.0,148178.0,82268.0,1666323.0,423326.0,Matched historical district,Census of India 2011 PCA
+29-0535,29,Karnataka,535,Davanagere,karnataka|davanagere,1945497.0,986400.0,959097.0,217731.0,392595.0,233112.0,1308540.0,636957.0,Matched historical district,Census of India 2011 PCA
+29-0536,29,Karnataka,536,Dharwad,karnataka|dharwad,1847023.0,937206.0,909817.0,219942.0,177855.0,87548.0,1301664.0,545359.0,Matched historical district,Census of India 2011 PCA
+29-0537,29,Karnataka,537,Gadag,karnataka|gadag,1064570.0,537147.0,527423.0,132442.0,174196.0,61654.0,700177.0,364393.0,Matched historical district,Census of India 2011 PCA
+29-0538,29,Karnataka,538,Kalaburagi,karnataka|kalaburagi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0539,29,Karnataka,539,Hassan,karnataka|hassan,1776421.0,883667.0,892754.0,165637.0,345031.0,32329.0,1225256.0,551165.0,Matched historical district,Census of India 2011 PCA
+29-0540,29,Karnataka,540,Haveri,karnataka|haveri,1597668.0,819128.0,778540.0,195317.0,219976.0,141380.0,1085443.0,512225.0,Matched historical district,Census of India 2011 PCA
+29-0541,29,Karnataka,541,Kodagu,karnataka|kodagu,554519.0,274608.0,279911.0,54733.0,73584.0,58054.0,412877.0,141642.0,Matched historical district,Census of India 2011 PCA
+29-0542,29,Karnataka,542,Kolar,karnataka|kolar,1536401.0,776396.0,760005.0,170423.0,465867.0,78875.0,1016219.0,520182.0,Matched historical district,Census of India 2011 PCA
+29-0543,29,Karnataka,543,Koppal,karnataka|koppal,1389920.0,699926.0,689994.0,201654.0,258608.0,164271.0,809085.0,580835.0,Matched historical district,Census of India 2011 PCA
+29-0544,29,Karnataka,544,Mandya,karnataka|mandya,1805769.0,905085.0,900684.0,172685.0,265294.0,22402.0,1149649.0,656120.0,Matched historical district,Census of India 2011 PCA
+29-0545,29,Karnataka,545,Mysuru,karnataka|mysuru,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0546,29,Karnataka,546,Raichur,karnataka|raichur,1928812.0,964511.0,964301.0,283733.0,400933.0,367071.0,979769.0,949043.0,Matched historical district,Census of India 2011 PCA
+29-0547,29,Karnataka,547,Shivamogga,karnataka|shivamogga,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0548,29,Karnataka,548,Tumakuru,karnataka|tumakuru,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0549,29,Karnataka,549,Udupi,karnataka|udupi,1177361.0,562131.0,615230.0,103160.0,75429.0,52897.0,926429.0,250932.0,Matched historical district,Census of India 2011 PCA
+29-0550,29,Karnataka,550,Uttara Kannada,karnataka|uttara kannada,1437169.0,726256.0,710913.0,150115.0,116431.0,34239.0,1081906.0,355263.0,Matched historical district,Census of India 2011 PCA
+29-0630,29,Karnataka,630,Chikkaballapura,karnataka|chikkaballapura,1255104.0,636437.0,618667.0,132286.0,312565.0,156487.0,783222.0,471882.0,Matched historical district,Census of India 2011 PCA
+29-0631,29,Karnataka,631,Bengaluru South,karnataka|bengaluru south,,,,,,,,,No direct historical match,Census of India 2011 PCA
+29-0635,29,Karnataka,635,Yadgir,karnataka|yadgir,1174271.0,590329.0,583942.0,190279.0,273315.0,146849.0,510003.0,664268.0,Matched historical district,Census of India 2011 PCA
+29-0738,29,Karnataka,738,Vijayanagara,karnataka|vijayanagara,,,,,,,,,No direct historical match,Census of India 2011 PCA
+30-0551,30,Goa,551,North Goa,goa|north goa,818008.0,416677.0,401331.0,77705.0,17606.0,56606.0,663060.0,154948.0,Matched historical district,Census of India 2011 PCA
+30-0552,30,Goa,552,South Goa,goa|south goa,640537.0,322463.0,318074.0,66906.0,7843.0,92669.0,502427.0,138110.0,Matched historical district,Census of India 2011 PCA
+30-0793,30,Goa,793,Kushavati,goa|kushavati,,,,,,,,,No direct historical match,Census of India 2011 PCA
+31-0553,31,Lakshadweep,553,Lakshadweep District,lakshadweep|lakshadweep,64473.0,33123.0,31350.0,7255.0,0.0,61120.0,52553.0,11920.0,Matched historical district,Census of India 2011 PCA
+32-0554,32,Kerala,554,Alappuzha,kerala|alappuzha,2127789.0,1013142.0,1114647.0,192046.0,201211.0,6574.0,1852797.0,274992.0,Matched historical district,Census of India 2011 PCA
+32-0555,32,Kerala,555,Ernakulam,kerala|ernakulam,3282388.0,1619557.0,1662831.0,304242.0,268411.0,16559.0,2855676.0,426712.0,Matched historical district,Census of India 2011 PCA
+32-0556,32,Kerala,556,Idukki,kerala|idukki,1108974.0,552808.0,556166.0,105641.0,145486.0,55815.0,923010.0,185964.0,Matched historical district,Census of India 2011 PCA
+32-0557,32,Kerala,557,Kannur,kerala|kannur,2523003.0,1181446.0,1341557.0,274318.0,83350.0,41371.0,2138434.0,384569.0,Matched historical district,Census of India 2011 PCA
+32-0558,32,Kerala,558,Kasaragod,kerala|kasaragod,1307375.0,628613.0,678762.0,155807.0,53283.0,48857.0,1037492.0,269883.0,Matched historical district,Census of India 2011 PCA
+32-0559,32,Kerala,559,Kollam,kerala|kollam,2635375.0,1246968.0,1388407.0,254260.0,328263.0,10761.0,2240273.0,395102.0,Matched historical district,Census of India 2011 PCA
+32-0560,32,Kerala,560,Kottayam,kerala|kottayam,1974551.0,968289.0,1006262.0,174486.0,153909.0,21972.0,1749798.0,224753.0,Matched historical district,Census of India 2011 PCA
+32-0561,32,Kerala,561,Kozhikode,kerala|kozhikode,3086293.0,1470942.0,1615351.0,335645.0,199191.0,15228.0,2615443.0,470850.0,Matched historical district,Census of India 2011 PCA
+32-0562,32,Kerala,562,Malappuram,kerala|malappuram,4112920.0,1960328.0,2152592.0,574041.0,308266.0,22990.0,3311315.0,801605.0,Matched historical district,Census of India 2011 PCA
+32-0563,32,Kerala,563,Palakkad,kerala|palakkad,2809934.0,1359478.0,1450456.0,302297.0,403833.0,48972.0,2239492.0,570442.0,Matched historical district,Census of India 2011 PCA
+32-0564,32,Kerala,564,Pathanamthitta,kerala|pathanamthitta,1197412.0,561716.0,635696.0,96837.0,164465.0,8108.0,1062553.0,134859.0,Matched historical district,Census of India 2011 PCA
+32-0565,32,Kerala,565,Thiruvananthapuram,kerala|thiruvananthapuram,3301427.0,1581678.0,1719749.0,307061.0,372977.0,26759.0,2785408.0,516019.0,Matched historical district,Census of India 2011 PCA
+32-0566,32,Kerala,566,Thrissur,kerala|thrissur,3121200.0,1480763.0,1640437.0,303950.0,324350.0,9430.0,2678548.0,442652.0,Matched historical district,Census of India 2011 PCA
+32-0567,32,Kerala,567,Wayanad,kerala|wayanad,817420.0,401684.0,415736.0,92324.0,32578.0,151443.0,645585.0,171835.0,Matched historical district,Census of India 2011 PCA
+33-0568,33,Tamil Nadu,568,Chennai,tamil nadu|chennai,4646732.0,2335844.0,2310888.0,459324.0,779667.0,10061.0,3776276.0,870456.0,Matched historical district,Census of India 2011 PCA
+33-0569,33,Tamil Nadu,569,Coimbatore,tamil nadu|coimbatore,3458045.0,1729297.0,1728748.0,319332.0,535911.0,28342.0,2635907.0,822138.0,Matched historical district,Census of India 2011 PCA
+33-0570,33,Tamil Nadu,570,Cuddalore,tamil nadu|cuddalore,2605914.0,1311697.0,1294217.0,279950.0,763944.0,15702.0,1815281.0,790633.0,Matched historical district,Census of India 2011 PCA
+33-0571,33,Tamil Nadu,571,Dharmapuri,tamil nadu|dharmapuri,1506843.0,774303.0,732540.0,167940.0,245392.0,63044.0,917709.0,589134.0,Matched historical district,Census of India 2011 PCA
+33-0572,33,Tamil Nadu,572,Dindigul,tamil nadu|dindigul,2159775.0,1080938.0,1078837.0,216576.0,452376.0,8064.0,1481834.0,677941.0,Matched historical district,Census of India 2011 PCA
+33-0573,33,Tamil Nadu,573,Erode,tamil nadu|erode,2251744.0,1129868.0,1121876.0,195213.0,369483.0,21880.0,1492662.0,759082.0,Matched historical district,Census of India 2011 PCA
+33-0574,33,Tamil Nadu,574,Kancheepuram,tamil nadu|kancheepuram,3998252.0,2012958.0,1985294.0,431574.0,948081.0,41210.0,3013382.0,984870.0,Matched historical district,Census of India 2011 PCA
+33-0575,33,Tamil Nadu,575,Kanniyakumari,tamil nadu|kanniyakumari,1870374.0,926345.0,944029.0,182350.0,74249.0,7282.0,1548738.0,321636.0,Matched historical district,Census of India 2011 PCA
+33-0576,33,Tamil Nadu,576,Karur,tamil nadu|karur,1064493.0,528184.0,536309.0,102731.0,221385.0,575.0,727044.0,337449.0,Matched historical district,Census of India 2011 PCA
+33-0577,33,Tamil Nadu,577,Krishnagiri,tamil nadu|krishnagiri,1879809.0,960232.0,919577.0,217323.0,267386.0,22388.0,1187958.0,691851.0,Matched historical district,Census of India 2011 PCA
+33-0578,33,Tamil Nadu,578,Madurai,tamil nadu|madurai,3038252.0,1526475.0,1511777.0,313978.0,408976.0,11096.0,2273430.0,764822.0,Matched historical district,Census of India 2011 PCA
+33-0579,33,Tamil Nadu,579,Nagapattinam,tamil nadu|nagapattinam,1616450.0,798127.0,818323.0,165245.0,509767.0,3756.0,1213008.0,403442.0,Matched historical district,Census of India 2011 PCA
+33-0580,33,Tamil Nadu,580,Namakkal,tamil nadu|namakkal,1726601.0,869280.0,857321.0,150699.0,345392.0,57059.0,1176131.0,550470.0,Matched historical district,Census of India 2011 PCA
+33-0581,33,Tamil Nadu,581,Perambalur,tamil nadu|perambalur,565223.0,282157.0,283066.0,59567.0,175289.0,2584.0,375823.0,189400.0,Matched historical district,Census of India 2011 PCA
+33-0582,33,Tamil Nadu,582,Pudukkottai,tamil nadu|pudukkottai,1618345.0,803188.0,815157.0,179688.0,284804.0,1283.0,1110545.0,507800.0,Matched historical district,Census of India 2011 PCA
+33-0583,33,Tamil Nadu,583,Ramanathapuram,tamil nadu|ramanathapuram,1353445.0,682658.0,670787.0,140644.0,249008.0,1105.0,978946.0,374499.0,Matched historical district,Census of India 2011 PCA
+33-0584,33,Tamil Nadu,584,Salem,tamil nadu|salem,3482056.0,1781571.0,1700485.0,344960.0,580512.0,119369.0,2285562.0,1196494.0,Matched historical district,Census of India 2011 PCA
+33-0585,33,Tamil Nadu,585,Sivaganga,tamil nadu|sivaganga,1339101.0,668672.0,670429.0,137235.0,227746.0,790.0,959744.0,379357.0,Matched historical district,Census of India 2011 PCA
+33-0586,33,Tamil Nadu,586,Thanjavur,tamil nadu|thanjavur,2405890.0,1182416.0,1223474.0,238598.0,455062.0,3561.0,1790998.0,614892.0,Matched historical district,Census of India 2011 PCA
+33-0587,33,Tamil Nadu,587,The Nilgiris,tamil nadu|the nilgiris,735394.0,360143.0,375251.0,66799.0,235878.0,32813.0,569647.0,165747.0,Matched historical district,Census of India 2011 PCA
+33-0588,33,Tamil Nadu,588,Theni,tamil nadu|theni,1245899.0,625683.0,620216.0,119661.0,258200.0,1835.0,870080.0,375819.0,Matched historical district,Census of India 2011 PCA
+33-0589,33,Tamil Nadu,589,Thiruvallur,tamil nadu|thiruvallur,3728104.0,1876062.0,1852042.0,405669.0,821646.0,47243.0,2791721.0,936383.0,Matched historical district,Census of India 2011 PCA
+33-0590,33,Tamil Nadu,590,Thiruvarur,tamil nadu|thiruvarur,1264277.0,626693.0,637584.0,121973.0,430927.0,3034.0,946471.0,317806.0,Matched historical district,Census of India 2011 PCA
+33-0591,33,Tamil Nadu,591,Tiruchirappalli,tamil nadu|tiruchirappalli,2722290.0,1352284.0,1370006.0,272456.0,466561.0,18198.0,2038981.0,683309.0,Matched historical district,Census of India 2011 PCA
+33-0592,33,Tamil Nadu,592,Tirunelveli,tamil nadu|tirunelveli,3077233.0,1520912.0,1556321.0,321687.0,569714.0,10270.0,2273457.0,803776.0,Matched historical district,Census of India 2011 PCA
+33-0593,33,Tamil Nadu,593,Tiruvannamalai,tamil nadu|tiruvannamalai,2464875.0,1235889.0,1228986.0,272569.0,565329.0,90954.0,1626813.0,838062.0,Matched historical district,Census of India 2011 PCA
+33-0594,33,Tamil Nadu,594,Thoothukkudi,tamil nadu|thoothukkudi,1750176.0,865021.0,885155.0,183763.0,347895.0,4911.0,1349697.0,400479.0,Matched historical district,Census of India 2011 PCA
+33-0595,33,Tamil Nadu,595,Vellore,tamil nadu|vellore,3936331.0,1961688.0,1974643.0,432550.0,860212.0,72955.0,2773928.0,1162403.0,Matched historical district,Census of India 2011 PCA
+33-0596,33,Tamil Nadu,596,Viluppuram,tamil nadu|viluppuram,3458873.0,1740819.0,1718054.0,404106.0,1015716.0,74859.0,2195776.0,1263097.0,Matched historical district,Census of India 2011 PCA
+33-0597,33,Tamil Nadu,597,Virudhunagar,tamil nadu|virudhunagar,1942288.0,967709.0,974579.0,197134.0,399831.0,2294.0,1398788.0,543500.0,Matched historical district,Census of India 2011 PCA
+33-0610,33,Tamil Nadu,610,Ariyalur,tamil nadu|ariyalur,754894.0,374703.0,380191.0,81187.0,176230.0,10722.0,480604.0,274290.0,Matched historical district,Census of India 2011 PCA
+33-0634,33,Tamil Nadu,634,Tiruppur,tamil nadu|tiruppur,2479052.0,1246159.0,1232893.0,241351.0,395876.0,5458.0,1760566.0,718486.0,Matched historical district,Census of India 2011 PCA
+33-0729,33,Tamil Nadu,729,Kallakurichi,tamil nadu|kallakurichi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+33-0730,33,Tamil Nadu,730,Chengalpattu,tamil nadu|chengalpattu,,,,,,,,,No direct historical match,Census of India 2011 PCA
+33-0731,33,Tamil Nadu,731,Ranipet,tamil nadu|ranipet,,,,,,,,,No direct historical match,Census of India 2011 PCA
+33-0732,33,Tamil Nadu,732,Tirupathur,tamil nadu|tirupathur,,,,,,,,,No direct historical match,Census of India 2011 PCA
+33-0733,33,Tamil Nadu,733,Tenkasi,tamil nadu|tenkasi,,,,,,,,,No direct historical match,Census of India 2011 PCA
+33-0735,33,Tamil Nadu,735,Mayiladuthurai,tamil nadu|mayiladuthurai,,,,,,,,,No direct historical match,Census of India 2011 PCA
+34-0598,34,Puducherry,598,Karaikal,puducherry|karaikal,200222.0,97809.0,102413.0,22263.0,35348.0,0.0,154916.0,45306.0,Matched historical district,Census of India 2011 PCA
+34-0600,34,Puducherry,600,Puducherry,puducherry|puducherry,950289.0,468258.0,482031.0,99838.0,152406.0,0.0,726649.0,223640.0,Matched historical district,Census of India 2011 PCA
+35-0602,35,Andaman And Nicobar Islands,602,South Andamans,andaman and nicobar islands|south andaman,238142.0,127283.0,110859.0,24661.0,0.0,4091.0,190266.0,47876.0,Matched historical district,Census of India 2011 PCA
+35-0603,35,Andaman And Nicobar Islands,603,Nicobars,andaman and nicobar islands|nicobars,36842.0,20727.0,16115.0,4389.0,0.0,23681.0,25332.0,11510.0,Matched historical district,Census of India 2011 PCA
+35-0632,35,Andaman And Nicobar Islands,632,North And Middle Andaman,andaman and nicobar islands|north and middle andaman,105597.0,54861.0,50736.0,11828.0,0.0,758.0,78683.0,26914.0,Matched historical district,Census of India 2011 PCA
+36-0501,36,Telangana,501,Adilabad,telangana|adilabad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0507,36,Telangana,507,Hyderabad,telangana|hyderabad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0508,36,Telangana,508,Karimnagar,telangana|karimnagar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0509,36,Telangana,509,Khammam,telangana|khammam,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0512,36,Telangana,512,Mahabubnagar,telangana|mahabubnagar,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0513,36,Telangana,513,Medak,telangana|medak,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0514,36,Telangana,514,Nalgonda,telangana|nalgonda,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0516,36,Telangana,516,Nizamabad,telangana|nizamabad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0518,36,Telangana,518,Ranga Reddy,telangana|ranga reddy,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0522,36,Telangana,522,Warangal,telangana|warangal,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0680,36,Telangana,680,Nirmal,telangana|nirmal,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0681,36,Telangana,681,Jagitial,telangana|jagitial,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0682,36,Telangana,682,Peddapalli,telangana|peddapalli,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0683,36,Telangana,683,Rajanna Sircilla,telangana|rajanna sircilla,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0684,36,Telangana,684,Mancherial,telangana|mancherial,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0685,36,Telangana,685,Kamareddy,telangana|kamareddy,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0686,36,Telangana,686,Hanumakonda,telangana|hanumakonda,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0687,36,Telangana,687,Jayashankar Bhupalapally,telangana|jayashankar bhupalapally,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0688,36,Telangana,688,Mahabubabad,telangana|mahabubabad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0689,36,Telangana,689,Jangoan,telangana|jangoan,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0690,36,Telangana,690,Bhadradri Kothagudem,telangana|bhadradri kothagudem,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0691,36,Telangana,691,Sangareddy,telangana|sangareddy,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0692,36,Telangana,692,Siddipet,telangana|siddipet,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0693,36,Telangana,693,Wanaparthy,telangana|wanaparthy,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0694,36,Telangana,694,Nagarkurnool,telangana|nagarkurnool,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0695,36,Telangana,695,Jogulamba Gadwal,telangana|jogulamba gadwal,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0696,36,Telangana,696,Suryapet,telangana|suryapet,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0697,36,Telangana,697,Yadadri Bhuvanagiri,telangana|yadadri bhuvanagiri,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0698,36,Telangana,698,Vikarabad,telangana|vikarabad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0699,36,Telangana,699,Kumuram Bheem Asifabad,telangana|kumuram bheem asifabad,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0700,36,Telangana,700,Medchal Malkajgiri,telangana|medchal malkajgiri,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0720,36,Telangana,720,Mulugu,telangana|mulugu,,,,,,,,,No direct historical match,Census of India 2011 PCA
+36-0721,36,Telangana,721,Narayanpet,telangana|narayanpet,,,,,,,,,No direct historical match,Census of India 2011 PCA
+37-0006,37,Ladakh,6,Kargil,ladakh|kargil,,,,,,,,,No direct historical match,Census of India 2011 PCA
+37-0009,37,Ladakh,9,Leh Ladakh,ladakh|leh ladakh,,,,,,,,,No direct historical match,Census of India 2011 PCA
+38-0463,38,The Dadra And Nagar Haveli And Daman And Diu,463,Daman,the dadra and nagar haveli and daman and diu|daman,,,,,,,,,No direct historical match,Census of India 2011 PCA
+38-0464,38,The Dadra And Nagar Haveli And Daman And Diu,464,Diu,the dadra and nagar haveli and daman and diu|diu,,,,,,,,,No direct historical match,Census of India 2011 PCA
+38-0465,38,The Dadra And Nagar Haveli And Daman And Diu,465,Dadra And Nagar Haveli,the dadra and nagar haveli and daman and diu|dadra and nagar haveli,,,,,,,,,No direct historical match,Census of India 2011 PCA

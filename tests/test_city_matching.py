@@ -63,10 +63,24 @@ def test_structured_features_keys():
     """Structured feature extraction must return the expected feature keys."""
     profile = get_city_profile("kalahandi")
     features = extract_structured_features(profile)
-    expected_keys = {"literacy_rate", "infrastructure_index", "health_index", "education_index", "population_log"}
+
+    expected_keys = {
+        "population_log",
+        "rural_pct",
+        "urban_pct",
+        "literacy_rate",
+        "area_log",
+        "density_log",
+        "age_0_6_pct",
+        "male_pct",
+        "female_pct",
+        "sc_pct",
+        "st_pct",
+    }
+
     assert set(features.keys()) == expected_keys
 
-
+    
 def test_structured_features_in_unit_range():
     """All structured feature values must be normalized to [0, 1]."""
     for city_id in list(DEVELOPING_CITY_IDS) + list(BENCHMARK_CITY_IDS):
